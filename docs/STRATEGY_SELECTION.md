@@ -15,6 +15,7 @@ Periods: **D** (discovery) 2004–2014, **V** (validation) 2015–2019, **O** (o
 | Pairwise combos | 51,116 ordered pairs (A taken only if B is in a same-direction position) | 173 passed the pre-registered rule | |
 | Account simulation | top combos + near-miss singles | 4 finalists | year-by-year tables below |
 | DEMO forward test | 1 | **sr_break_retest + ESP H4** | running on the MT5 DEMO account |
+| PAPER shadow forward test | 4 finalists | from 2026-12-14 | log only, exact study rules, `production/agents/shadow_forward.py`; no verdict before 30 closed trades each |
 
 ## 2. Finalists (account simulation, 2004–2026*)
 

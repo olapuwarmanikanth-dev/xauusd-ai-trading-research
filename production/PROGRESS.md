@@ -947,3 +947,13 @@ trade_mode; which demo account (production bots already use <DEMO_LOGIN_2>) is d
 - Telegram: only DEMO trade lines (PAPER opened / closed / old_signal -> ALERTS.md). Personal setup OFF ([personal_setup] enabled=false, PERSONAL_STOP flag kept, task XAU_AI_PersonalSetup disabled).
 - Production C-checks (C1 news, C2 regime, C7 RR, C9 discipline, C10 risk, C11 if enabled) still apply on top of the combo - the backtest had none of them (documented difference).
 - Backup backups/2026-12-14_combo_switch. Tests 253 passed (tests/test_combo_demo.py new). DEMO pid 14688 (guard ok, cycles running, eligible = [sr_break_retest H4 + confirm ESP H4]), PAPER pid 17600.
+
+### 2026-12-14 PRODUCTION: PAPER SHADOW forward test of the 4 post-hoc candidates (operator: "permission granted")
+- Candidates ([shadow] in config/settings.toml): ema_stack_pullback|force_index H4, sr_break_retest|ema_stack_pullback H4, atr_breakout H4, macd_cross H4. Start 2026-12-14 00:00 UTC (first market day after the study data).
+- agents/shadow_forward.py: exactly the study rules - BacktestAgent.trades (DEFAULT params, grand-sweep costs), combo = confirming strategy in a same-direction position (combos.py), singles = H4+H1 bias with ADX >= 20 (grand_sweep analyze.py), ONE position per candidate, $ = R x $100 (1 % of $10k, fixed; 15 % latch not modelled). No production C-checks (the DEMO has them).
+- LOG ONLY: no orders, no Telegram. Hooked into the PAPER loop; recomputed only when a NEW H4 bar closes (~6x a day, ~2-3 s each); never raises into the trader. Output reports/SHADOW_FORWARD.md, data/shadow/forward_trades.csv + forward_summary.json.
+- Parity vs the study trade files (2026-01-05 .. 2026-12-01): 87 / 87 trades identical incl. R (ESP|FI 28, SR|ESP 16, ATR 19, MACD 24).
+- Tests: tests/test_shadow_forward.py 8 passed; full regression 261 passed (logs/regression_shadow_forward.log). Backup backups/2026-12-14_shadow_forward (SHA256SUMS).
+- PAPER restarted via PAPER_STOP (flag removed), restored open=1; first shadow update OK (0 trades so far). DEMO untouched.
+- Decision rule: none before >= 30 closed trades per candidate (post-hoc picks from ~53k tests).
+- Load reduction (operator: "sadhyam ainantha load thagginchu"): research scheduler PAUSED (`python main.py scheduler resume` restores; Doctor leaves a paused scheduler alone) - research finished, only 4 video jobs left that loop on low RAM, and the 4-hourly analyst report was the main CPU cost; background Edge (no window) and Ollama (no further use) stopped. Trading processes untouched.

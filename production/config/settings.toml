@@ -153,3 +153,10 @@ max_streak = 0                    # operator 2026-12-11: Q2 loss-streak quaranti
 # "proven" is empty -> every new entry is WAIT. Open positions are still managed (manage() runs before decide()).
 allow_unproven_in_paper = false
 d1_trend_gate = true             # operator 2026-12-11: C11 no entry against the D1 trend (research esp_indicators, prereg cc8fefd8)
+
+[shadow]                          # operator 2026-12-14 "permission granted": PAPER SHADOW forward test of the 4 post-hoc
+                                  # candidates (agents/shadow_forward.py). LOG ONLY: no orders, no Telegram. Recomputed only
+                                  # when a new H4 bar closes. Output reports/SHADOW_FORWARD.md + data/shadow/.
+enabled = true
+start = "2026-12-14T00:00:00Z"    # first market day after the study data (ends 2026-12-11)
+candidates = ["ema_stack_pullback|force_index H4", "sr_break_retest|ema_stack_pullback H4", "atr_breakout H4", "macd_cross H4"]

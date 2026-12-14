@@ -788,6 +788,8 @@ def run_paper(settings, db, cycles: int = None, sleep_s: int = 60, feed=None) ->
         lock.close()
         return {"error": "another paper trader is already running (lock held)"}
     trader, spec, store = build_paper(settings, db)
+    from agents.shadow_forward import ShadowForward
+    shadow = ShadowForward(settings, store, db)          # operator 2026-12-14: PAPER SHADOW forward test (log only)
     c = settings["costs"]
     out = {"cycles": 0, "decisions": [], "errors": 0}
     started = False          # 2026-12-10 D1: nothing is saved unless this process really restored the broker
@@ -861,6 +863,9 @@ def run_paper(settings, db, cycles: int = None, sleep_s: int = 60, feed=None) ->
                                "alerts": hc["alerts"], **({"review": rv} if rv else {})}
                         out["decisions"].append(rec)
                         log.info(json.dumps(rec, default=str))
+                        sh = shadow.maybe_update(now)          # operator 2026-12-14: log-only shadow, new H4 bar only
+                        if "skipped" not in sh:
+                            log.info("shadow " + json.dumps(sh, default=str)[:600])
                     trader.update_state(last_m1=str(last_m1) if last_m1 is not None else None, last_m15=last_m15,
                                         heartbeat_utc=_now(), feed="ok", account=trader.broker.account())
                 if errors_in_row >= 3:
