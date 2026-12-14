@@ -1,0 +1,147 @@
+{"final_balance": 497.93, "final_equity": 497.93, "return_pct_balance": -0.41, "max_dd_usd": 2.07, "max_dd_pct": 0.41}
+{"trades": 1, "wins": 0, "losses": 1, "win_rate": 0.0, "net_usd": -2.07, "gross_profit": 0.0, "gross_loss": -2.07, "profit_factor": 0.0, "avg_win": null, "avg_loss": -2.07, "exp_usd": -2.07, "exp_r": -1.051, "max_dd_usd_closed": 2.07}
+{"agent_price_pnl_resimulated_usd": -2.12, "agent_journal_price_pnl_usd": -2.07, "random_runs": 0, "random_mean_usd": null, "random_p5_usd": null, "random_p95_usd": null, "p_value_random_ge_agent": null, "random_trades_per_run": 1, "random_overlapping_trades_mean": null, "exact_level_reconciliation": {"trades": 1, "exit_match": 1, "engine_price_pnl_usd": -2.07}, "note": "same entry times, same stop / target distances and expiry as the agent, random direction; price P/L only (no swap) with backtest base costs", "seconds": 0}
+{
+ "policy": "risk_pct",
+ "risk_pct": 0.5,
+ "trades": 1,
+ "expected_basis": "0.5% of balance",
+ "actual_risk_usd": {
+  "mean": 2.32,
+  "median": 2.32,
+  "p90": 2.32,
+  "max": 2.32,
+  "min": 2.32
+ },
+ "actual_risk_pct_of_balance": {
+  "mean": 0.46,
+  "median": 0.46,
+  "max": 0.46
+ },
+ "stop_distance_price": {
+  "mean": 1.97,
+  "median": 1.97,
+  "max": 1.97
+ },
+ "trades_above_expected": 0,
+ "trades_above_2x_expected": 0,
+ "trades_above_5pct_of_balance": 0,
+ "sl_exits": 1,
+ "avg_sl_loss_usd": -2.07,
+ "largest_single_loss_usd": -2.07
+}
+ year  Trades  Start Balance  Expected Risk avg $  1% Ref avg $  SL Distance avg $/oz  Actual Risk avg $  Actual Risk max $  Actual Risk avg %  Actual Risk max %  Trades > Expected  Avg SL Loss $   P/L
+ 2019     1.0          500.0                  2.5           5.0                  1.97               2.32               2.32               0.46               0.46                0.0          -2.07 -2.07
+{
+ "1_trades": {
+  "orders": 1,
+  "orders_by_status": {
+   "closed": 1
+  },
+  "journal_opened": 1,
+  "journal_closed": 1,
+  "csv_trades": 1,
+  "open_at_end": 0,
+  "row_mismatches": [],
+  "orders_lots": {
+   "0.01": 1
+  },
+  "duplicate_client_ids": 0,
+  "balance_snapshot": 497.92999999999984,
+  "balance_rebuilt_500_plus_closed_pnl": 497.93,
+  "duplicate_strategy_signal": 0
+ },
+ "2_engine_reconciliation": {
+  "trades": 1,
+  "exit_reason_and_price_match": 1,
+  "agent_price_pnl": -2.07,
+  "engine_exact_levels_pnl": -2.07,
+  "anchored_benchmark_pnl": -2.12,
+  "entry_diff_mean": 0.0,
+  "entry_diff_abs_p95": 0.0,
+  "non_matching": []
+ },
+ "3_cycles": {
+  "cycles_total": 24902,
+  "decide_calls": 24901,
+  "skipped_position_open": 1,
+  "skipped_account_halted": 0,
+  "calls_plus_skips": 24902,
+  "decision_rows": 24901,
+  "duplicate_decision_times": 0,
+  "errors_in_stdout": 0,
+  "restarts_in_progress_log": 2,
+  "finished": "2026-12-08 14:07:42.220459+00:00",
+  "end_bar": "2026-12-06 23:59:00+00:00",
+  "last_cycle_index_done": 4530666
+ },
+ "4_6_account": {
+  "first_equity_row": {
+   "time": "2014-01-02 10:01:00+00:00",
+   "balance": 500.0,
+   "equity": 500.0,
+   "open_positions": 0
+  },
+  "capital_baseline": 500.0,
+  "risk_mode_baseline_500": true,
+  "last_equity_row": {
+   "time": "2026-12-04 18:16:00+00:00",
+   "balance": 497.93,
+   "equity": 497.93,
+   "open_positions": 0
+  },
+  "open_positions_snapshot": [],
+  "unrealized_recomputed_at_last_m1_close": null,
+  "final_equity_minus_balance": 0.0,
+  "intrabar_worst_equity_from_m1": 497.92,
+  "intrabar_worst_time": "2019-05-28 08:36:00+00:00",
+  "sampled_min_equity": 497.93
+ },
+ "7_production": {
+  "research_db_counts": {
+   "backtest_runs": 9126,
+   "trades": 426886,
+   "validations": 3003,
+   "edge_proofs": 20,
+   "walkforward_runs": 35,
+   "orders": 1
+  },
+  "xr_paper_7": [
+   "xr-paper-7",
+   -1,
+   0.01,
+   3750.81,
+   3858.37,
+   3327.44,
+   "open"
+  ],
+  "files_modified_after_replay_start": [],
+  "file_mtimes": {
+   "xr/risk.py": "2026-12-07 17:55:36.307366133+00:00",
+   "xr/broker.py": "2026-12-07 18:27:37.439360142+00:00",
+   "xr/engine.py": "2026-12-07 12:46:12.976174831+00:00",
+   "agents/decision_engine.py": "2026-12-07 18:37:00.499634743+00:00",
+   "agents/trader_agent.py": "2026-12-07 18:37:39.923234701+00:00",
+   "agents/health_agent.py": "2026-12-07 13:05:18.270169497+00:00",
+   "config/settings.toml": "2026-12-07 18:14:29.692696571+00:00",
+   "execution/demo_broker.py": "2026-12-07 17:56:16.782352209+00:00",
+   "xr/data/context.py": "2026-12-07 18:37:00.497853041+00:00",
+   "main.py": "2026-12-07 17:55:36.307366133+00:00"
+  },
+  "file_sha256": {
+   "xr/risk.py": "9326aad36754a1dd",
+   "xr/broker.py": "57940838406541fe",
+   "xr/engine.py": "1c7ca840e7075ffc",
+   "agents/decision_engine.py": "8a628d4662dc4e3f",
+   "agents/trader_agent.py": "70b489ba83f490b4",
+   "agents/health_agent.py": "f45a2590ea79e01d",
+   "config/settings.toml": "ddd1e9e24e28af85",
+   "execution/demo_broker.py": "3bcb7e3f4cda0ed3",
+   "xr/data/context.py": "61d2db077c56758b",
+   "main.py": "38448e9d38918c29"
+  },
+  "parquet_files": 174,
+  "settings_live_trading_false": true
+ },
+ "problems": []
+}

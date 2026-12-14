@@ -1,0 +1,47 @@
+TRAIN_SEL: ['atr_breakout H4', 'bos_choch H4', 'ema_pullback H4', 'ema_stack_pullback H4', 'trend_rider H4'] | trades to simulate: 11714
+recon: {'simulated': 11714, 'dropped_no_fill': 0, 'sign_agreement_vs_lab_pct': 99.6, 'mean_r_resim': 0.1569, 'mean_r_lab': 0.1616}
+E6_3 P1 ONE|NONE: net 3351.28 taken 399 DD 15.1 latch True p 0.0809 (9s)
+E6_3 P1 ONE|STREAK8: net -1022.04 taken 76 DD 10.9 latch False p 0.6783 (16s)
+E6_3 P1 SPLIT3|NONE: net 3091.86 taken 1022 DD 9.7 latch False p 0.0220 (35s)
+E6_3 P1 SPLIT3|STREAK8: net -293.7 taken 102 DD 3.8 latch False p 0.7443 (43s)
+E6_3 P2 ONE|NONE: net 2820.94 taken 226 DD 15.3 latch True p 0.1419 (52s)
+E6_3 P2 ONE|STREAK8: net 543.94 taken 114 DD 15.2 latch True p 0.3706 (61s)
+E6_3 P2 SPLIT3|NONE: net 886.49 taken 629 DD 15.3 latch True p 0.3836 (82s)
+E6_3 P2 SPLIT3|STREAK8: net 4633.04 taken 350 DD 3.4 latch False p 0.0010 (93s)
+E6_3 FULL ONE|NONE: net 3351.28 taken 399 DD 15.1 latch True p 0.0869 (107s)
+E6_3 FULL ONE|STREAK8: net -1022.04 taken 76 DD 10.9 latch False p 0.7053 (121s)
+E6_3 FULL SPLIT3|NONE: net 4409.53 taken 1609 DD 15.7 latch True p 0.0619 (149s)
+E6_3 FULL SPLIT3|STREAK8: net -293.7 taken 102 DD 3.8 latch False p 0.7313 (166s)
+TRAIN_SEL P1 ONE|NONE: net 3409.35 taken 388 DD 15.6 latch True p 0.1758 (179s)
+TRAIN_SEL P1 ONE|STREAK8: net 377.8 taken 152 DD 15.3 latch True p 0.4945 (189s)
+TRAIN_SEL P1 SPLIT3|NONE: net 4457.75 taken 1218 DD 8.6 latch False p 0.0929 (212s)
+TRAIN_SEL P1 SPLIT3|STREAK8: net 160.32 taken 226 DD 5.2 latch False p 0.6284 (227s)
+TRAIN_SEL P2 ONE|NONE: net 16603.86 taken 594 DD 14.3 latch False p 0.0070 (242s)
+TRAIN_SEL P2 ONE|STREAK8: net 14520.35 taken 514 DD 14.0 latch False p 0.0050 (257s)
+TRAIN_SEL P2 SPLIT3|NONE: net 1127.76 taken 740 DD 15.4 latch True p 0.3876 (287s)
+TRAIN_SEL P2 SPLIT3|STREAK8: net 6394.24 taken 750 DD 5.4 latch False p 0.0010 (306s)
+TRAIN_SEL FULL ONE|NONE: net 3409.35 taken 388 DD 15.6 latch True p 0.1489 (327s)
+TRAIN_SEL FULL ONE|STREAK8: net 377.8 taken 152 DD 15.3 latch True p 0.5225 (353s)
+TRAIN_SEL FULL SPLIT3|NONE: net 6519.38 taken 1956 DD 15.3 latch True p 0.1479 (418s)
+TRAIN_SEL FULL SPLIT3|STREAK8: net 160.32 taken 226 DD 5.2 latch False p 0.6703 (456s)
+ROBUST4 P1 ONE|NONE: net 8589.89 taken 443 DD 13.0 latch False p 0.0130 (467s)
+ROBUST4 P1 ONE|STREAK8: net 9221.08 taken 379 DD 9.9 latch False p 0.0070 (477s)
+ROBUST4 P1 SPLIT3|NONE: net 5500.53 taken 1195 DD 12.0 latch False p 0.0010 (497s)
+ROBUST4 P1 SPLIT3|STREAK8: net 2110.67 taken 404 DD 7.0 latch False p 0.0569 (510s)
+ROBUST4 P2 ONE|NONE: net 5340.76 taken 617 DD 13.1 latch False p 0.0340 (522s)
+ROBUST4 P2 ONE|STREAK8: net -126.81 taken 321 DD 12.6 latch False p 0.3746 (532s)
+ROBUST4 P2 SPLIT3|NONE: net 5814.04 taken 1469 DD 10.7 latch False p 0.0030 (557s)
+ROBUST4 P2 SPLIT3|STREAK8: net 2557.18 taken 709 DD 4.9 latch False p 0.0040 (572s)
+ROBUST4 FULL ONE|NONE: net 20097.35 taken 1061 DD 14.9 latch False p 0.0010 (588s)
+ROBUST4 FULL ONE|STREAK8: net 11039.2 taken 479 DD 9.9 latch False p 0.0050 (604s)
+ROBUST4 FULL SPLIT3|NONE: net 18426.44 taken 2761 DD 12.0 latch False p 0.0010 (642s)
+ROBUST4 FULL SPLIT3|STREAK8: net 2110.67 taken 404 DD 7.0 latch False p 0.0450 (663s)
+    universe          config    p_full  p_holm   net_P1    net_P2  latch_any years_pos_full   PASS
+0       E6_3        ONE|NONE  0.086913  0.6084  3351.28   2820.94       True           6/10  False
+1       E6_3     ONE|STREAK8  0.705295  1.0000 -1022.04    543.94       True            2/4  False
+2       E6_3     SPLIT3|NONE  0.061938  0.4955  3091.86    886.49       True          12/16  False
+3       E6_3  SPLIT3|STREAK8  0.731269  1.0000  -293.70   4633.04      False            1/4  False
+4  TRAIN_SEL        ONE|NONE  0.148851  0.8871  3409.35  16603.86       True            7/9  False
+5  TRAIN_SEL     ONE|STREAK8  0.522478  1.0000   377.80  14520.35       True            2/4  False
+6  TRAIN_SEL     SPLIT3|NONE  0.147852  0.8871  4457.75   1127.76       True          12/16  False
+7  TRAIN_SEL  SPLIT3|STREAK8  0.670330  1.0000   160.32   6394.24      False            2/4  False

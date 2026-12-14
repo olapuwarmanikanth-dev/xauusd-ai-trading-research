@@ -1,0 +1,6 @@
+client_id,strategy,side,entry_utc,year,lots,balance_at_entry,policy,policy_risk_pct,expected_risk_usd,ref_1pct_risk_usd,entry,stop,stop_distance_price,actual_risk_usd,actual_risk_with_costs_usd,actual_risk_pct,risk_vs_expected,exit_reason,pnl_usd,r,realised_loss_usd
+xr-paper-1,macd_cross H4,BUY,2014-01-02 10:01:00+00:00,2014,0.01,500.0,fixed_min,,,5.0,1222.02,1195.85,26.17,26.17,26.77,5.35,5.35,EXPIRE,26.56,1.058,0.0
+xr-paper-2,dual_thrust H1,BUY,2014-01-13 02:01:00+00:00,2014,0.01,526.56,fixed_min,,,5.27,1251.46,1244.51,6.95,6.95,7.51,1.43,1.43,SL,-7.05,-1.014,-7.05
+xr-paper-9,macd_cross H4,SELL,2014-01-14 10:01:00+00:00,2014,0.01,519.51,fixed_min,,,5.2,1248.6,1265.0,16.4,16.4,16.96,3.26,3.26,SL,-17.01,-1.006,-17.01
+xr-paper-10,simple_momentum H4,BUY,2014-01-23 18:01:00+00:00,2014,0.01,502.5,fixed_min,,,5.03,1262.39,1245.67,16.72,16.72,17.28,3.44,3.44,SL,-17.7,-1.006,-17.7
+xr-paper-13,awesome_macd H4,SELL,2014-01-30 18:01:00+00:00,2014,0.01,484.8,fixed_min,,,4.85,1243.79,1265.14,21.35,21.35,21.91,4.52,4.52,SL,-21.54,-1.005,-21.54

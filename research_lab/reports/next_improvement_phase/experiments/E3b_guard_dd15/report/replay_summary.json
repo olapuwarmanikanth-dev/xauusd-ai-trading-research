@@ -1,0 +1,338 @@
+{
+ "start_balance": 500.0,
+ "final_balance": 484.19,
+ "final_equity": 484.19,
+ "open_positions_at_end": [],
+ "net_closed_pnl_usd": -15.81,
+ "return_pct_balance": -3.16,
+ "return_pct_equity": -3.16,
+ "all": {
+  "trades": 38,
+  "wins": 13,
+  "losses": 25,
+  "win_rate": 0.3421,
+  "net_usd": -15.82,
+  "gross_profit": 311.04,
+  "gross_loss": -326.86,
+  "profit_factor": 0.952,
+  "avg_win": 23.93,
+  "avg_loss": -13.07,
+  "exp_usd": -0.416,
+  "exp_r": 0.1451,
+  "max_dd_usd_closed": 86.02
+ },
+ "buy": {
+  "trades": 21,
+  "wins": 8,
+  "losses": 13,
+  "win_rate": 0.381,
+  "net_usd": 43.2,
+  "gross_profit": 216.94,
+  "gross_loss": -173.74,
+  "profit_factor": 1.249,
+  "avg_win": 27.12,
+  "avg_loss": -13.36,
+  "exp_usd": 2.057,
+  "exp_r": 0.222,
+  "max_dd_usd_closed": 44.63
+ },
+ "sell": {
+  "trades": 17,
+  "wins": 5,
+  "losses": 12,
+  "win_rate": 0.2941,
+  "net_usd": -59.02,
+  "gross_profit": 94.1,
+  "gross_loss": -153.12,
+  "profit_factor": 0.615,
+  "avg_win": 18.82,
+  "avg_loss": -12.76,
+  "exp_usd": -3.472,
+  "exp_r": 0.0501,
+  "max_dd_usd_closed": 60.49
+ },
+ "max_consecutive_losses": 5,
+ "largest_win": {
+  "client_id": "xr-paper-30",
+  "strategy": "trend_rider H4",
+  "side": "BUY",
+  "entry_utc": "2014-02-06 06:01:00+00:00",
+  "pnl_usd": "59.24",
+  "r": "3.895"
+ },
+ "largest_loss": {
+  "client_id": "xr-paper-13",
+  "strategy": "awesome_macd H4",
+  "side": "SELL",
+  "entry_utc": "2014-01-30 18:01:00+00:00",
+  "pnl_usd": "-21.54",
+  "r": "-1.005"
+ },
+ "max_dd_usd": 99.38,
+ "max_dd_pct": 17.03,
+ "max_dd_time": "2014-07-30 13:01:00+00:00",
+ "top_drawdowns": [
+  {
+   "peak_time": "2014-04-24 11:16:00+00:00",
+   "peak_equity": 583.57,
+   "trough_time": "2014-07-31 17:01:00+00:00",
+   "max_dd_usd": 99.38,
+   "max_dd_pct": 17.03,
+   "recovered": null
+  },
+  {
+   "peak_time": "2014-01-23 02:01:00+00:00",
+   "peak_equity": 535.17,
+   "trough_time": "2014-02-06 15:16:00+00:00",
+   "max_dd_usd": 74.07,
+   "max_dd_pct": 13.84,
+   "recovered": "2014-02-25 16:16:00+00:00"
+  },
+  {
+   "peak_time": "2014-03-16 23:21:00+00:00",
+   "peak_equity": 544.2,
+   "trough_time": "2014-03-19 12:01:00+00:00",
+   "max_dd_usd": 47.67,
+   "max_dd_pct": 8.76,
+   "recovered": "2014-03-27 08:21:00+00:00"
+  },
+  {
+   "peak_time": "2014-03-03 07:16:00+00:00",
+   "peak_equity": 541.86,
+   "trough_time": "2014-03-10 21:19:00+00:00",
+   "max_dd_usd": 47.51,
+   "max_dd_pct": 8.77,
+   "recovered": "2014-03-16 23:21:00+00:00"
+  },
+  {
+   "peak_time": "2014-04-10 10:16:00+00:00",
+   "peak_equity": 577.95,
+   "trough_time": "2014-04-16 08:27:00+00:00",
+   "max_dd_usd": 28.19,
+   "max_dd_pct": 4.88,
+   "recovered": "2014-04-24 11:16:00+00:00"
+  }
+ ],
+ "exits": {
+  "EXPIRE": 7,
+  "SL": 23,
+  "TP": 8
+ },
+ "decisions": {
+  "decide_calls": 175,
+  "BUY": 21,
+  "SELL": 17,
+  "WAIT_evaluated": 137,
+  "WAIT_position_open_no_call": 924,
+  "WAIT_account_halted_no_call": 23803,
+  "cycles_with_possible_signal": 24902
+ },
+ "wait_reasons": {
+  "C2 choppy regime": 57,
+  "C9 discipline: price ran away from the planned entry (no cha": 49,
+  "C1 news / abnormal market window": 49,
+  "C9 discipline: cool-down after a loss": 31,
+  "C10 risk engine": 9,
+  "C4 opposite strategy signals at the same time": 8,
+  "C6 against a strong H4 trend without a market-structure shif": 7,
+  "C9 discipline: no revenge re-entry in the same direction aft": 1,
+  "C7 risk/reward 0.99 < 1.5": 1
+ },
+ "risk_rejections": {
+  "consecutive_losses_pause": 8,
+  "account_dd_stop_latched": 1
+ },
+ "costs": {
+  "spread (one per round trip, 0.01 lot)": 15.09,
+  "slippage (entry fixed 0.05; SL 0.10; EXPIRE 0.05)": 4.55,
+  "swap (broker rates, per rollover)": 14.46,
+  "commission (MetaQuotes-Demo: none)": 0.0,
+  "TOTAL": 34.1
+ },
+ "risk_halts": [
+  {
+   "rule": "account_dd_stop",
+   "severity": "ERROR",
+   "n": 1
+  },
+  {
+   "rule": "rejected",
+   "severity": "WARN",
+   "n": 9
+  }
+ ],
+ "health": [],
+ "survival": {
+  "equity_ever_le_zero": null,
+  "min_equity": 461.1,
+  "min_equity_time": "2014-02-06 15:16:00+00:00",
+  "would_be_margin_rejections": 0,
+  "stop_out_flags": 0,
+  "leverage_assumed": 100.0,
+  "stop_out_level_assumed": 0.5
+ },
+ "by_split": [
+  {
+   "split": "train",
+   "trades": 38,
+   "wins": 13,
+   "losses": 25,
+   "win_rate": 0.3421,
+   "net_usd": -15.82,
+   "gross_profit": 311.04,
+   "gross_loss": -326.86,
+   "profit_factor": 0.952,
+   "avg_win": 23.93,
+   "avg_loss": -13.07,
+   "exp_usd": -0.416,
+   "exp_r": 0.1451,
+   "max_dd_usd_closed": 86.02
+  }
+ ],
+ "by_side": [
+  {
+   "side": "BUY",
+   "trades": 21,
+   "wins": 8,
+   "losses": 13,
+   "win_rate": 0.381,
+   "net_usd": 43.2,
+   "gross_profit": 216.94,
+   "gross_loss": -173.74,
+   "profit_factor": 1.249,
+   "avg_win": 27.12,
+   "avg_loss": -13.36,
+   "exp_usd": 2.057,
+   "exp_r": 0.222,
+   "max_dd_usd_closed": 44.63
+  },
+  {
+   "side": "SELL",
+   "trades": 17,
+   "wins": 5,
+   "losses": 12,
+   "win_rate": 0.2941,
+   "net_usd": -59.02,
+   "gross_profit": 94.1,
+   "gross_loss": -153.12,
+   "profit_factor": 0.615,
+   "avg_win": 18.82,
+   "avg_loss": -12.76,
+   "exp_usd": -3.472,
+   "exp_r": 0.0501,
+   "max_dd_usd_closed": 60.49
+  }
+ ],
+ "by_tf": [
+  {
+   "tf": "H1",
+   "trades": 7,
+   "wins": 3,
+   "losses": 4,
+   "win_rate": 0.4286,
+   "net_usd": 6.07,
+   "gross_profit": 31.3,
+   "gross_loss": -25.23,
+   "profit_factor": 1.241,
+   "avg_win": 10.43,
+   "avg_loss": -6.31,
+   "exp_usd": 0.867,
+   "exp_r": 0.2754,
+   "max_dd_usd_closed": 13.91
+  },
+  {
+   "tf": "H4",
+   "trades": 31,
+   "wins": 10,
+   "losses": 21,
+   "win_rate": 0.3226,
+   "net_usd": -21.89,
+   "gross_profit": 279.74,
+   "gross_loss": -301.63,
+   "profit_factor": 0.927,
+   "avg_win": 27.97,
+   "avg_loss": -14.36,
+   "exp_usd": -0.706,
+   "exp_r": 0.1157,
+   "max_dd_usd_closed": 88.63
+  }
+ ],
+ "by_session": [
+  {
+   "session": "Asia 00-07",
+   "trades": 10,
+   "wins": 3,
+   "losses": 7,
+   "win_rate": 0.3,
+   "net_usd": 13.77,
+   "gross_profit": 103.88,
+   "gross_loss": -90.11,
+   "profit_factor": 1.153,
+   "avg_win": 34.63,
+   "avg_loss": -12.87,
+   "exp_usd": 1.377,
+   "exp_r": 0.3004,
+   "max_dd_usd_closed": 72.4
+  },
+  {
+   "session": "London 07-13",
+   "trades": 10,
+   "wins": 5,
+   "losses": 5,
+   "win_rate": 0.5,
+   "net_usd": 20.55,
+   "gross_profit": 84.56,
+   "gross_loss": -64.01,
+   "profit_factor": 1.321,
+   "avg_win": 16.91,
+   "avg_loss": -12.8,
+   "exp_usd": 2.055,
+   "exp_r": 0.2815,
+   "max_dd_usd_closed": 43.35
+  },
+  {
+   "session": "New York 13-21",
+   "trades": 18,
+   "wins": 5,
+   "losses": 13,
+   "win_rate": 0.2778,
+   "net_usd": -50.14,
+   "gross_profit": 122.6,
+   "gross_loss": -172.74,
+   "profit_factor": 0.71,
+   "avg_win": 24.52,
+   "avg_loss": -13.29,
+   "exp_usd": -2.786,
+   "exp_r": -0.0169,
+   "max_dd_usd_closed": 89.36
+  }
+ ],
+ "benchmark": {
+  "agent_price_pnl_resimulated_usd": -9.76,
+  "agent_journal_price_pnl_usd": -1.36,
+  "random_runs": 0,
+  "random_mean_usd": null,
+  "random_p5_usd": null,
+  "random_p95_usd": null,
+  "p_value_random_ge_agent": null,
+  "random_trades_per_run": 38,
+  "random_overlapping_trades_mean": null,
+  "exact_level_reconciliation": {
+   "trades": 38,
+   "exit_match": 38,
+   "engine_price_pnl_usd": -1.2
+  },
+  "note": "same entry times, same stop / target distances and expiry as the agent, random direction; price P/L only (no swap) with backtest base costs",
+  "seconds": 8
+ },
+ "replay_state": {
+  "replay_i": 4530666,
+  "replay_ptr": 4530667,
+  "replay_skip_open": 924,
+  "replay_decide_calls": 175,
+  "replay_skip_halted": 23803,
+  "replay_finished_utc": "2026-12-08 10:24:27.935623+00:00",
+  "replay_end_bar": "2026-12-06 23:59:00+00:00",
+  "replay_cycles_total": 24902
+ }
+}

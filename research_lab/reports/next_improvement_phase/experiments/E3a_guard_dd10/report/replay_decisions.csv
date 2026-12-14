@@ -1,0 +1,17 @@
+id,ts_utc,action,strategy,confidence,wait,why
+1,2014-01-02 10:01:00+00:00,BUY,macd_cross H4,,[],"macd_cross H4 (UNPROVEN) signal, regime weak_down / high vol / expansion, RR 3.43, supports 3 vs 6"
+2,2014-01-13 02:01:00+00:00,BUY,dual_thrust H1,,[],"dual_thrust H1 (UNPROVEN) signal, regime weak_up / mid vol / steady, RR 3.18, supports 6 vs 2"
+3,2014-01-13 14:01:00+00:00,WAIT,,,"[""C9 discipline: cool-down after a loss""]",C9 discipline: cool-down after a loss
+4,2014-01-13 14:16:00+00:00,WAIT,,,"[""C9 discipline: cool-down after a loss"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C9 discipline: cool-down after a loss; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+5,2014-01-14 02:01:00+00:00,WAIT,,,"[""C4 opposite strategy signals at the same time""]",C4 opposite strategy signals at the same time
+6,2014-01-14 02:16:00+00:00,WAIT,,,"[""C4 opposite strategy signals at the same time""]",C4 opposite strategy signals at the same time
+7,2014-01-14 06:01:00+00:00,WAIT,,,"[""C6 against a strong H4 trend without a market-structure shift""]",C6 against a strong H4 trend without a market-structure shift
+8,2014-01-14 06:16:00+00:00,WAIT,,,"[""C6 against a strong H4 trend without a market-structure shift""]",C6 against a strong H4 trend without a market-structure shift
+9,2014-01-14 10:01:00+00:00,SELL,macd_cross H4,,[],"macd_cross H4 (UNPROVEN) signal, regime strong_up / low vol / contraction, RR 3.5, supports 4 vs 4"
+10,2014-01-23 18:01:00+00:00,BUY,simple_momentum H4,,[],"simple_momentum H4 (UNPROVEN) signal, regime strong_up / low vol / expansion, RR 2.34, supports 4 vs 3"
+11,2014-01-30 14:01:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C9 discipline: cool-down after a loss""]",C1 news / abnormal market window; C9 discipline: cool-down after a loss
+12,2014-01-30 14:16:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C9 discipline: cool-down after a loss"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C1 news / abnormal market window; C9 discipline: cool-down after a loss; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+13,2014-01-30 18:01:00+00:00,SELL,awesome_macd H4,,[],"awesome_macd H4 (UNPROVEN) signal, regime range / high vol / expansion, RR 3.88, supports 2 vs 4"
+14,2014-02-03 18:01:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C9 discipline: cool-down after a loss""]",C1 news / abnormal market window; C9 discipline: cool-down after a loss
+15,2014-02-03 18:16:00+00:00,WAIT,,,"[""C1 news / abnormal market window""]",C1 news / abnormal market window
+16,2014-02-04 06:01:00+00:00,WAIT,,,"[""C10 risk engine: account_dd_stop_latched, consecutive_losses_pause""]","C10 risk engine: account_dd_stop_latched, consecutive_losses_pause"

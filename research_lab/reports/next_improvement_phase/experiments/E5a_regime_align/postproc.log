@@ -1,0 +1,161 @@
+{"final_balance": 3174.63, "final_equity": 3174.63, "return_pct_balance": 534.93, "max_dd_usd": 734.61, "max_dd_pct": 82.71}
+{"trades": 515, "wins": 190, "losses": 325, "win_rate": 0.3689, "net_usd": 2674.43, "gross_profit": 10124.58, "gross_loss": -7450.15, "profit_factor": 1.359, "avg_win": 53.29, "avg_loss": -22.92, "exp_usd": 5.193, "exp_r": 0.1835, "max_dd_usd_closed": 718.69}
+{"agent_price_pnl_resimulated_usd": 3140.13, "agent_journal_price_pnl_usd": 2898.41, "random_runs": 0, "random_mean_usd": null, "random_p5_usd": null, "random_p95_usd": null, "p_value_random_ge_agent": null, "random_trades_per_run": 515, "random_overlapping_trades_mean": null, "exact_level_reconciliation": {"trades": 515, "exit_match": 515, "engine_price_pnl_usd": 2897.9}, "note": "same entry times, same stop / target distances and expiry as the agent, random direction; price P/L only (no swap) with backtest base costs", "seconds": 161}
+{
+ "policy": "fixed_min",
+ "risk_pct": null,
+ "trades": 515,
+ "expected_basis": "fixed 0.01 lot - no risk budget; compared with 1% reference",
+ "actual_risk_usd": {
+  "mean": 25.62,
+  "median": 16.53,
+  "p90": 50.38,
+  "max": 326.47,
+  "min": 4.31
+ },
+ "actual_risk_pct_of_balance": {
+  "mean": 3.43,
+  "median": 2.76,
+  "max": 19.31
+ },
+ "stop_distance_price": {
+  "mean": 25.21,
+  "median": 15.99,
+  "max": 326.12
+ },
+ "trades_above_expected": 505,
+ "trades_above_2x_expected": 358,
+ "trades_above_5pct_of_balance": 94,
+ "sl_exits": 300,
+ "avg_sl_loss_usd": -23.87,
+ "largest_single_loss_usd": -269.01
+}
+ year  Trades  Start Balance  Expected Risk avg $  1% Ref avg $  SL Distance avg $/oz  Actual Risk avg $  Actual Risk max $  Actual Risk avg %  Actual Risk max %  Trades > Expected  Avg SL Loss $     P/L
+ 2014    40.0         500.00                  NaN          5.33                 13.25              13.86              26.32               2.61               5.10               39.0         -13.73   11.92
+ 2015    40.0         511.92                  NaN          5.69                 13.18              13.77              28.58               2.42               5.31               40.0         -12.72   98.10
+ 2016    47.0         610.02                  NaN          6.33                 14.83              15.30              43.49               2.41               7.27               44.0         -14.66   91.03
+ 2017    43.0         701.05                  NaN          7.64                 10.96              11.40              17.27               1.50               2.38               40.0         -10.50  136.24
+ 2018    38.0         837.29                  NaN          7.81                 10.61              10.99              16.24               1.40               1.91               36.0         -11.47 -112.55
+ 2019    33.0         724.74                  NaN          7.03                 13.02              13.39              33.31               1.90               4.46               32.0         -12.28    9.11
+ 2020    45.0         733.85                  NaN          5.72                 28.41              28.79              83.89               5.50              10.59               45.0         -29.56 -467.57
+ 2021    33.0         266.28                  NaN          2.91                 18.77              19.12              34.48               7.17              19.31               33.0         -18.30  121.39
+ 2022    41.0         387.67                  NaN          4.07                 19.74              20.09              35.26               4.99               9.12               41.0         -20.52   33.34
+ 2023    38.0         421.01                  NaN          5.19                 17.25              17.60              26.30               3.41               5.55               38.0         -18.36  254.91
+ 2024    39.0         675.92                  NaN          7.59                 25.83              26.22              45.84               3.44               5.67               39.0         -26.20  187.91
+ 2025    42.0         863.83                  NaN         10.74                 47.26              47.61             139.46               4.28              10.51               42.0         -49.72  447.74
+ 2026    36.0        1311.57                  NaN         27.90                 99.08              99.44             326.47               3.81              14.80               36.0         -86.76 1862.86
+{
+ "1_trades": {
+  "orders": 515,
+  "orders_by_status": {
+   "closed": 515
+  },
+  "journal_opened": 515,
+  "journal_closed": 515,
+  "csv_trades": 515,
+  "open_at_end": 0,
+  "row_mismatches": [],
+  "orders_lots": {
+   "0.01": 515
+  },
+  "duplicate_client_ids": 0,
+  "balance_snapshot": 3174.6280000000083,
+  "balance_rebuilt_500_plus_closed_pnl": 3174.43,
+  "duplicate_strategy_signal": 0
+ },
+ "2_engine_reconciliation": {
+  "trades": 515,
+  "exit_reason_and_price_match": 515,
+  "agent_price_pnl": 2898.47,
+  "engine_exact_levels_pnl": 2897.9,
+  "anchored_benchmark_pnl": 3140.13,
+  "entry_diff_mean": -0.0017,
+  "entry_diff_abs_p95": 0.133,
+  "non_matching": []
+ },
+ "3_cycles": {
+  "cycles_total": 24902,
+  "decide_calls": 11315,
+  "skipped_position_open": 13587,
+  "skipped_account_halted": 0,
+  "calls_plus_skips": 24902,
+  "decision_rows": 11315,
+  "duplicate_decision_times": 0,
+  "errors_in_stdout": 0,
+  "restarts_in_progress_log": 1,
+  "finished": "2026-12-08 14:44:55.719557+00:00",
+  "end_bar": "2026-12-06 23:59:00+00:00",
+  "last_cycle_index_done": 4530666
+ },
+ "4_6_account": {
+  "first_equity_row": {
+   "time": "2014-01-02 10:01:00+00:00",
+   "balance": 500.0,
+   "equity": 500.0,
+   "open_positions": 0
+  },
+  "capital_baseline": 500.0,
+  "risk_mode_baseline_500": true,
+  "last_equity_row": {
+   "time": "2026-12-04 18:16:00+00:00",
+   "balance": 3174.63,
+   "equity": 3174.63,
+   "open_positions": 0
+  },
+  "open_positions_snapshot": [],
+  "unrealized_recomputed_at_last_m1_close": null,
+  "final_equity_minus_balance": 0.0,
+  "intrabar_worst_equity_from_m1": 152.52,
+  "intrabar_worst_time": "2021-02-25 19:11:00+00:00",
+  "sampled_min_equity": 153.59
+ },
+ "7_production": {
+  "research_db_counts": {
+   "backtest_runs": 9126,
+   "trades": 426886,
+   "validations": 3003,
+   "edge_proofs": 20,
+   "walkforward_runs": 35,
+   "orders": 1
+  },
+  "xr_paper_7": [
+   "xr-paper-7",
+   -1,
+   0.01,
+   3750.81,
+   3858.37,
+   3327.44,
+   "open"
+  ],
+  "files_modified_after_replay_start": [],
+  "file_mtimes": {
+   "xr/risk.py": "2026-12-07 17:55:36.307366133+00:00",
+   "xr/broker.py": "2026-12-07 18:27:37.439360142+00:00",
+   "xr/engine.py": "2026-12-07 12:46:12.976174831+00:00",
+   "agents/decision_engine.py": "2026-12-07 18:37:00.499634743+00:00",
+   "agents/trader_agent.py": "2026-12-07 18:37:39.923234701+00:00",
+   "agents/health_agent.py": "2026-12-07 13:05:18.270169497+00:00",
+   "config/settings.toml": "2026-12-07 18:14:29.692696571+00:00",
+   "execution/demo_broker.py": "2026-12-07 17:56:16.782352209+00:00",
+   "xr/data/context.py": "2026-12-07 18:37:00.497853041+00:00",
+   "main.py": "2026-12-07 17:55:36.307366133+00:00"
+  },
+  "file_sha256": {
+   "xr/risk.py": "9326aad36754a1dd",
+   "xr/broker.py": "57940838406541fe",
+   "xr/engine.py": "1c7ca840e7075ffc",
+   "agents/decision_engine.py": "8a628d4662dc4e3f",
+   "agents/trader_agent.py": "70b489ba83f490b4",
+   "agents/health_agent.py": "f45a2590ea79e01d",
+   "config/settings.toml": "ddd1e9e24e28af85",
+   "execution/demo_broker.py": "3bcb7e3f4cda0ed3",
+   "xr/data/context.py": "61d2db077c56758b",
+   "main.py": "38448e9d38918c29"
+  },
+  "parquet_files": 174,
+  "settings_live_trading_false": true
+ },
+ "problems": [
+  "balance != 500 + sum(closed pnl)"
+ ]
+}

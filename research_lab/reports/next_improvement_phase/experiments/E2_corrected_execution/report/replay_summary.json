@@ -1,0 +1,3044 @@
+{
+ "start_balance": 500.0,
+ "final_balance": 536.3,
+ "final_equity": 536.3,
+ "open_positions_at_end": [],
+ "net_closed_pnl_usd": 36.3,
+ "return_pct_balance": 7.26,
+ "return_pct_equity": 7.26,
+ "all": {
+  "trades": 745,
+  "wins": 277,
+  "losses": 468,
+  "win_rate": 0.3718,
+  "net_usd": 36.04,
+  "gross_profit": 11576.82,
+  "gross_loss": -11540.78,
+  "profit_factor": 1.003,
+  "avg_win": 41.79,
+  "avg_loss": -24.66,
+  "exp_usd": 0.048,
+  "exp_r": 0.1211,
+  "max_dd_usd_closed": 1907.92
+ },
+ "buy": {
+  "trades": 416,
+  "wins": 166,
+  "losses": 250,
+  "win_rate": 0.399,
+  "net_usd": 1328.09,
+  "gross_profit": 7417.64,
+  "gross_loss": -6089.55,
+  "profit_factor": 1.218,
+  "avg_win": 44.68,
+  "avg_loss": -24.36,
+  "exp_usd": 3.193,
+  "exp_r": 0.2423,
+  "max_dd_usd_closed": 1250.44
+ },
+ "sell": {
+  "trades": 329,
+  "wins": 111,
+  "losses": 218,
+  "win_rate": 0.3374,
+  "net_usd": -1292.05,
+  "gross_profit": 4159.18,
+  "gross_loss": -5451.23,
+  "profit_factor": 0.763,
+  "avg_win": 37.47,
+  "avg_loss": -25.01,
+  "exp_usd": -3.927,
+  "exp_r": -0.0321,
+  "max_dd_usd_closed": 1778.09
+ },
+ "max_consecutive_losses": 15,
+ "largest_win": {
+  "client_id": "xr-paper-4922",
+  "strategy": "simple_momentum H4",
+  "side": "SELL",
+  "entry_utc": "2026-03-13 06:01:00+00:00",
+  "pnl_usd": "292.54",
+  "r": "2.349"
+ },
+ "largest_loss": {
+  "client_id": "xr-paper-4856",
+  "strategy": "obv_trend H4",
+  "side": "SELL",
+  "entry_utc": "2026-02-02 02:01:00+00:00",
+  "pnl_usd": "-284.92",
+  "r": "-1.0"
+ },
+ "max_dd_usd": 1907.91,
+ "max_dd_pct": 95.96,
+ "max_dd_time": "2026-12-03 11:16:00+00:00",
+ "top_drawdowns": [
+  {
+   "peak_time": "2026-01-26 02:16:00+00:00",
+   "peak_equity": 2444.21,
+   "trough_time": "2026-12-03 11:16:00+00:00",
+   "max_dd_usd": 1907.91,
+   "max_dd_pct": 78.06,
+   "recovered": null
+  },
+  {
+   "peak_time": "2018-01-26 08:16:00+00:00",
+   "peak_equity": 998.31,
+   "trough_time": "2021-10-18 10:16:00+00:00",
+   "max_dd_usd": 957.97,
+   "max_dd_pct": 95.96,
+   "recovered": "2024-11-24 23:19:00+00:00"
+  },
+  {
+   "peak_time": "2025-10-21 01:01:00+00:00",
+   "peak_equity": 2268.29,
+   "trough_time": "2026-01-05 02:16:00+00:00",
+   "max_dd_usd": 446.39,
+   "max_dd_pct": 19.68,
+   "recovered": "2026-01-22 17:16:00+00:00"
+  },
+  {
+   "peak_time": "2025-04-22 17:16:00+00:00",
+   "peak_equity": 1613.18,
+   "trough_time": "2025-07-25 05:01:00+00:00",
+   "max_dd_usd": 382.82,
+   "max_dd_pct": 23.73,
+   "recovered": "2025-09-30 22:17:00+00:00"
+  },
+  {
+   "peak_time": "2015-01-22 20:16:00+00:00",
+   "peak_equity": 595.27,
+   "trough_time": "2015-06-29 00:26:00+00:00",
+   "max_dd_usd": 235.67,
+   "max_dd_pct": 39.59,
+   "recovered": "2016-01-26 07:26:00+00:00"
+  }
+ ],
+ "exits": {
+  "EXPIRE": 153,
+  "SL": 432,
+  "TP": 160
+ },
+ "decisions": {
+  "decide_calls": 5267,
+  "BUY": 416,
+  "SELL": 329,
+  "WAIT_evaluated": 4522,
+  "WAIT_position_open_no_call": 19635,
+  "WAIT_account_halted_no_call": 0,
+  "cycles_with_possible_signal": 24902
+ },
+ "wait_reasons": {
+  "C2 choppy regime": 2206,
+  "C3 no eligible strategy signal on the last closed bar": 1636,
+  "C1 news / abnormal market window": 1003,
+  "C9 discipline: price ran away from the planned entry (no cha": 804,
+  "C9 discipline: cool-down after a loss": 600,
+  "C6 against a strong H4 trend without a market-structure shif": 197,
+  "C4 opposite strategy signals at the same time": 155,
+  "C9 discipline: no revenge re-entry in the same direction aft": 49,
+  "C7 risk/reward 1.12 < 1.5": 2,
+  "C7 risk/reward 1.28 < 1.5": 2,
+  "C7 risk/reward 1.23 < 1.5": 2,
+  "C10 risk engine": 2,
+  "C7 risk/reward 1.38 < 1.5": 2,
+  "C7 risk/reward 0.99 < 1.5": 1,
+  "C7 risk/reward 1.19 < 1.5": 1,
+  "C7 risk/reward 1.43 < 1.5": 1,
+  "C7 risk/reward 1.27 < 1.5": 1,
+  "C7 risk/reward 1.42 < 1.5": 1,
+  "C7 risk/reward 0.96 < 1.5": 1,
+  "C7 risk/reward 1.37 < 1.5": 1,
+  "C7 risk/reward 1.16 < 1.5": 1,
+  "C7 risk/reward 1.03 < 1.5": 1,
+  "C7 risk/reward 1.10 < 1.5": 1,
+  "C7 risk/reward 1.48 < 1.5": 1,
+  "C7 risk/reward 1.29 < 1.5": 1,
+  "C7 risk/reward 1.40 < 1.5": 1,
+  "C7 risk/reward 1.33 < 1.5": 1,
+  "C8 market data 2971 min old": 1,
+  "C7 risk/reward 1.31 < 1.5": 1,
+  "C7 risk/reward 1.20 < 1.5": 1,
+  "C7 risk/reward 1.44 < 1.5": 1,
+  "C7 risk/reward 1.24 < 1.5": 1,
+  "C7 risk/reward 1.15 < 1.5": 1,
+  "C7 risk/reward 1.32 < 1.5": 1,
+  "C7 risk/reward 1.41 < 1.5": 1,
+  "C7 risk/reward 1.47 < 1.5": 1,
+  "C7 risk/reward 1.26 < 1.5": 1,
+  "C7 risk/reward 1.30 < 1.5": 1
+ },
+ "risk_rejections": {
+  "spread_too_wide": 2
+ },
+ "costs": {
+  "spread (one per round trip, 0.01 lot)": 198.88,
+  "slippage (entry fixed 0.05; SL 0.10; EXPIRE 0.05)": 88.1,
+  "swap (broker rates, per rollover)": 325.1,
+  "commission (MetaQuotes-Demo: none)": 0.0,
+  "TOTAL": 612.08
+ },
+ "risk_halts": [
+  {
+   "rule": "health_alert",
+   "severity": "WARNING",
+   "n": 7
+  },
+  {
+   "rule": "rejected",
+   "severity": "WARN",
+   "n": 2
+  }
+ ],
+ "health": [
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:35:39+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:35:48+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:35:55+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:35:58+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:36:12+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:36:18+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:36:26+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:38:12+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:38:14+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:38:40+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:38:47+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:39:03+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:39:06+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:39:15+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:39:35+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:39:38+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:39:54+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:40:02+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:40:04+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:40:17+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:40:20+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:40:34+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:40:37+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:43:24+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:43:39+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:43:43+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:44:01+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:44:07+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:44:32+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:46:30+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:47:20+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:47:27+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:48:27+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:48:40+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:48:49+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:48:53+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:48:56+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:49:04+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:49:08+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:49:46+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:52:27+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:52:41+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:53:11+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:53:20+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:53:51+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:53:53+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:54:05+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:54:34+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:54:37+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:54:51+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:55:08+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:55:18+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:56:38+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:56:49+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:56:52+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:57:10+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:57:13+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:57:21+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:57:35+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:57:44+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:58:55+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:58:59+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:59:13+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:59:24+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:59:37+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:59:41+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T03:59:44+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:00:08+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:00:28+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:00:32+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:00:44+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:00:47+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:00:50+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:01:07+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:01:07+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:01:17+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:01:17+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:01:31+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:01:31+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:01:34+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:01:34+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:02:03+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:02:03+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:02:07+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:02:07+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:02:19+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:02:19+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:02:22+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:02:22+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:02:31+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:02:31+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:02:42+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:02:42+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:02:49+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:02:49+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:02:58+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:02:58+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:03:02+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:03:02+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:03:20+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:03:20+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:03:32+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:03:32+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:04:28+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:04:28+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:04:42+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:04:42+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:04:55+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:04:55+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:04:58+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:04:58+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:05:05+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:05:05+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:05:13+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:05:13+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:05:32+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:05:32+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:05:35+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:05:35+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:05:43+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:05:43+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:05:46+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:05:47+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:05:53+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:05:53+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:06:00+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:06:00+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:06:08+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:06:08+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:06:34+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:06:34+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:06:42+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:06:42+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:06:54+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:06:54+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:06:57+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:06:57+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:07:05+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:07:05+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:07:59+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:07:59+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:09:03+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:09:03+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:09:06+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:09:06+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:09:27+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:09:27+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:09:35+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:09:35+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:09:38+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:09:38+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:09:59+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:09:59+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:10:05+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:10:05+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:10:31+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:10:31+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:11:37+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:11:37+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:11:53+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:11:53+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:12:00+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:12:00+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:12:05+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:12:05+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:12:09+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:12:09+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:12:27+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:12:27+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:13:34+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:13:34+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:13:38+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:13:38+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:13:52+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:13:52+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:14:03+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:14:03+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:14:16+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:14:16+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:14:59+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:14:59+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:15:12+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:15:12+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:15:15+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:15:15+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:15:47+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:15:47+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:16:01+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:16:01+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:16:40+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:16:40+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:16:58+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:16:58+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:17:17+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:17:17+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:17:42+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:17:42+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:17:50+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:17:50+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:17:58+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:17:58+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:18:03+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:18:03+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:18:06+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:18:06+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:18:18+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:18:18+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:19:02+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:19:02+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:19:11+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:19:11+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:20:34+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:20:34+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:21:04+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:21:04+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:22:02+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:22:02+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:23:23+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:23:23+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:23:27+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:23:27+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:23:30+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:23:30+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:23:51+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:23:51+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:23:53+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:23:53+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:24:10+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:24:10+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:24:14+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:24:14+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:24:21+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:24:21+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:24:30+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:24:30+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:24:45+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:24:45+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:24:49+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:24:49+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:24:58+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:24:58+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:25:09+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:25:09+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:25:34+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:25:34+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:25:43+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:25:43+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:25:46+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:25:46+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:26:07+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:26:07+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:26:11+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:26:11+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:26:37+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:26:37+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:26:46+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:26:46+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:26:49+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:26:49+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:26:57+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:26:57+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:27:07+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:27:07+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:27:16+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:27:16+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:27:35+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:27:35+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:27:46+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:27:46+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:28:08+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:28:08+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:28:22+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:28:22+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:28:40+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:28:40+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:28:58+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:28:58+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:31:22+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:31:22+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:32:00+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:32:00+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:32:37+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:32:37+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:32:40+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:32:40+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:33:09+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:33:09+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:34:04+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:34:04+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:34:12+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:34:12+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:34:23+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:34:23+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:34:43+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:34:43+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:34:54+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:34:54+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:35:19+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:35:19+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:35:50+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:35:50+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:40:32+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:40:32+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:40:46+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:40:46+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:40:56+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:40:56+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:41:09+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:41:09+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:41:32+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:41:32+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:42:01+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:42:01+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:42:11+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:42:11+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:42:24+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:42:24+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:42:31+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:42:31+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:42:44+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:42:44+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:42:59+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:42:59+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:43:04+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:43:04+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:43:31+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:43:31+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:43:40+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:43:40+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:43:50+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:43:50+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:44:15+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:44:15+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:44:22+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:44:22+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:47:11+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:47:11+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:47:19+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:47:19+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:47:28+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:47:28+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:47:31+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:47:31+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:48:02+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:48:02+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:50:09+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:50:09+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:50:19+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:50:19+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:50:29+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:50:29+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:50:38+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:50:39+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:50:42+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:50:42+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:50:50+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:50:50+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:50:57+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:50:57+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:51:33+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:51:33+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:52:27+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:52:27+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:52:46+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:52:46+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:53:00+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:53:00+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:53:16+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:53:16+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:53:29+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:53:29+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:53:44+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:53:44+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:53:47+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:53:48+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:54:06+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:54:06+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:54:20+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:54:20+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:54:24+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:54:24+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:54:49+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:54:49+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:54:58+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:54:58+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:55:27+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:55:27+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:56:03+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:56:03+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:56:13+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:56:13+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:56:16+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:56:16+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:56:31+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:56:31+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:56:48+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:56:48+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:57:57+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:57:57+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:58:10+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:58:10+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:58:30+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:58:30+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:58:32+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:58:32+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:58:51+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:58:51+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:58:55+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:58:55+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:59:24+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:59:24+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:59:41+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T04:59:41+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T05:01:08+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T05:01:08+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T05:01:12+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T05:01:12+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T05:02:16+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T05:02:16+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T05:02:38+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T05:02:38+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T05:02:58+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T05:02:58+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T05:03:18+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T05:03:18+00:00"
+  },
+  {
+   "strategy": "dual_thrust H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T05:03:30+00:00"
+  },
+  {
+   "strategy": "rsi_reversion H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T05:03:30+00:00"
+  },
+  {
+   "strategy": "power_tower H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T05:40:44+00:00"
+  },
+  {
+   "strategy": "macd_cross H4",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T05:59:43+00:00"
+  },
+  {
+   "strategy": "asian_range_breakout H4",
+   "state": "WATCH",
+   "reason": "W1 last 30 trades -0.382 R vs backtest 0.077 R (t -2.22)",
+   "added_utc": "2026-12-08T06:02:04+00:00"
+  },
+  {
+   "strategy": "asian_range_breakout H4",
+   "state": "WATCH",
+   "reason": "W1 last 30 trades -0.383 R vs backtest 0.077 R (t -2.22)",
+   "added_utc": "2026-12-08T06:04:06+00:00"
+  },
+  {
+   "strategy": "asian_range_breakout H4",
+   "state": "QUARANTINED",
+   "reason": "Q3 decay: last 30 trades mean -0.539 R, t -3.54",
+   "added_utc": "2026-12-08T06:04:17+00:00"
+  },
+  {
+   "strategy": "triangle_breakout H1",
+   "state": "QUARANTINED",
+   "reason": "Q2 8 consecutive losses",
+   "added_utc": "2026-12-08T06:44:51+00:00"
+  }
+ ],
+ "survival": {
+  "equity_ever_le_zero": null,
+  "min_equity": 40.34,
+  "min_equity_time": "2021-10-18 10:16:00+00:00",
+  "would_be_margin_rejections": 0,
+  "stop_out_flags": 0,
+  "leverage_assumed": 100.0,
+  "stop_out_level_assumed": 0.5
+ },
+ "by_split": [
+  {
+   "split": "forward",
+   "trades": 42,
+   "wins": 14,
+   "losses": 28,
+   "win_rate": 0.3333,
+   "net_usd": -1334.45,
+   "gross_profit": 1848.24,
+   "gross_loss": -3182.69,
+   "profit_factor": 0.581,
+   "avg_win": 132.02,
+   "avg_loss": -113.67,
+   "exp_usd": -31.773,
+   "exp_r": -0.1512,
+   "max_dd_usd_closed": 1907.92
+  },
+  {
+   "split": "oos",
+   "trades": 111,
+   "wins": 48,
+   "losses": 63,
+   "win_rate": 0.4324,
+   "net_usd": 1263.9,
+   "gross_profit": 3664.24,
+   "gross_loss": -2400.34,
+   "profit_factor": 1.527,
+   "avg_win": 76.34,
+   "avg_loss": -38.1,
+   "exp_usd": 11.386,
+   "exp_r": 0.3893,
+   "max_dd_usd_closed": 379.68
+  },
+  {
+   "split": "train",
+   "trades": 471,
+   "wins": 167,
+   "losses": 304,
+   "win_rate": 0.3546,
+   "net_usd": -392.38,
+   "gross_profit": 4201.53,
+   "gross_loss": -4593.91,
+   "profit_factor": 0.915,
+   "avg_win": 25.16,
+   "avg_loss": -15.11,
+   "exp_usd": -0.833,
+   "exp_r": 0.041,
+   "max_dd_usd_closed": 947.36
+  },
+  {
+   "split": "validation",
+   "trades": 121,
+   "wins": 48,
+   "losses": 73,
+   "win_rate": 0.3967,
+   "net_usd": 498.97,
+   "gross_profit": 1862.81,
+   "gross_loss": -1363.84,
+   "profit_factor": 1.366,
+   "avg_win": 38.81,
+   "avg_loss": -18.68,
+   "exp_usd": 4.124,
+   "exp_r": 0.2816,
+   "max_dd_usd_closed": 268.33
+  }
+ ],
+ "by_side": [
+  {
+   "side": "BUY",
+   "trades": 416,
+   "wins": 166,
+   "losses": 250,
+   "win_rate": 0.399,
+   "net_usd": 1328.09,
+   "gross_profit": 7417.64,
+   "gross_loss": -6089.55,
+   "profit_factor": 1.218,
+   "avg_win": 44.68,
+   "avg_loss": -24.36,
+   "exp_usd": 3.193,
+   "exp_r": 0.2423,
+   "max_dd_usd_closed": 1250.44
+  },
+  {
+   "side": "SELL",
+   "trades": 329,
+   "wins": 111,
+   "losses": 218,
+   "win_rate": 0.3374,
+   "net_usd": -1292.05,
+   "gross_profit": 4159.18,
+   "gross_loss": -5451.23,
+   "profit_factor": 0.763,
+   "avg_win": 37.47,
+   "avg_loss": -25.01,
+   "exp_usd": -3.927,
+   "exp_r": -0.0321,
+   "max_dd_usd_closed": 1778.09
+  }
+ ],
+ "by_tf": [
+  {
+   "tf": "H1",
+   "trades": 79,
+   "wins": 25,
+   "losses": 54,
+   "win_rate": 0.3165,
+   "net_usd": -349.08,
+   "gross_profit": 408.37,
+   "gross_loss": -757.45,
+   "profit_factor": 0.539,
+   "avg_win": 16.33,
+   "avg_loss": -14.03,
+   "exp_usd": -4.419,
+   "exp_r": 0.0144,
+   "max_dd_usd_closed": 397.64
+  },
+  {
+   "tf": "H4",
+   "trades": 658,
+   "wins": 247,
+   "losses": 411,
+   "win_rate": 0.3754,
+   "net_usd": 351.59,
+   "gross_profit": 11105.12,
+   "gross_loss": -10753.53,
+   "profit_factor": 1.033,
+   "avg_win": 44.96,
+   "avg_loss": -26.16,
+   "exp_usd": 0.534,
+   "exp_r": 0.1307,
+   "max_dd_usd_closed": 1691.29
+  },
+  {
+   "tf": "M15",
+   "trades": 8,
+   "wins": 5,
+   "losses": 3,
+   "win_rate": 0.625,
+   "net_usd": 33.53,
+   "gross_profit": 63.33,
+   "gross_loss": -29.8,
+   "profit_factor": 2.125,
+   "avg_win": 12.67,
+   "avg_loss": -9.93,
+   "exp_usd": 4.191,
+   "exp_r": 0.3874,
+   "max_dd_usd_closed": 17.01
+  }
+ ],
+ "by_session": [
+  {
+   "session": "Asia 00-07",
+   "trades": 285,
+   "wins": 97,
+   "losses": 188,
+   "win_rate": 0.3404,
+   "net_usd": -107.24,
+   "gross_profit": 4612.17,
+   "gross_loss": -4719.41,
+   "profit_factor": 0.977,
+   "avg_win": 47.55,
+   "avg_loss": -25.1,
+   "exp_usd": -0.376,
+   "exp_r": 0.0499,
+   "max_dd_usd_closed": 888.69
+  },
+  {
+   "session": "Late 21-24",
+   "trades": 5,
+   "wins": 0,
+   "losses": 5,
+   "win_rate": 0.0,
+   "net_usd": -77.94,
+   "gross_profit": 0.0,
+   "gross_loss": -77.94,
+   "profit_factor": 0.0,
+   "avg_win": NaN,
+   "avg_loss": -15.59,
+   "exp_usd": -15.588,
+   "exp_r": -1.01,
+   "max_dd_usd_closed": 77.94
+  },
+  {
+   "session": "London 07-13",
+   "trades": 130,
+   "wins": 51,
+   "losses": 79,
+   "win_rate": 0.3923,
+   "net_usd": -95.98,
+   "gross_profit": 2026.63,
+   "gross_loss": -2122.61,
+   "profit_factor": 0.955,
+   "avg_win": 39.74,
+   "avg_loss": -26.87,
+   "exp_usd": -0.738,
+   "exp_r": 0.1835,
+   "max_dd_usd_closed": 577.81
+  },
+  {
+   "session": "New York 13-21",
+   "trades": 325,
+   "wins": 129,
+   "losses": 196,
+   "win_rate": 0.3969,
+   "net_usd": 317.2,
+   "gross_profit": 4938.02,
+   "gross_loss": -4620.82,
+   "profit_factor": 1.069,
+   "avg_win": 38.28,
+   "avg_loss": -23.58,
+   "exp_usd": 0.976,
+   "exp_r": 0.176,
+   "max_dd_usd_closed": 920.31
+  }
+ ],
+ "benchmark": {
+  "agent_price_pnl_resimulated_usd": 269.33,
+  "agent_journal_price_pnl_usd": 361.35,
+  "random_runs": 100,
+  "random_mean_usd": 7.18,
+  "random_p5_usd": -2036.09,
+  "random_p95_usd": 1555.41,
+  "p_value_random_ge_agent": 0.42,
+  "random_trades_per_run": 745,
+  "random_overlapping_trades_mean": 152.66,
+  "exact_level_reconciliation": {
+   "trades": 745,
+   "exit_match": 745,
+   "engine_price_pnl_usd": 363.79
+  },
+  "note": "same entry times, same stop / target distances and expiry as the agent, random direction; price P/L only (no swap) with backtest base costs",
+  "seconds": 4714
+ },
+ "replay_state": {
+  "replay_i": 4530666,
+  "replay_ptr": 4530667,
+  "replay_skip_open": 19635,
+  "replay_decide_calls": 5267,
+  "replay_finished_utc": "2026-12-08 06:54:40.641748+00:00",
+  "replay_end_bar": "2026-12-06 23:59:00+00:00",
+  "replay_cycles_total": 24902
+ }
+}

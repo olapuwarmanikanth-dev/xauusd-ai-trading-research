@@ -1,0 +1,223 @@
+{
+ "run_utc": "2026-12-14 00:10:03.694836+00:00",
+ "shadow_start": "2026-12-10",
+ "data_last_m1": "2026-12-14 00:07:00+00:00",
+ "review_date": "2027-03-10",
+ "orders_sent": 0,
+ "action": "RECORDED",
+ "snapshot": {
+  "snapshot": "20261214T001002537Z",
+  "path": "<HOME>/XAUUSD_AI_RESEARCH_NEXT\\data\\shadow_snapshots\\20261214T001002537Z",
+  "created_utc": "2026-12-14 00:10:03.181219+00:00",
+  "source_root": "<HOME>/XAUUSD_AI_RESEARCH\\data\\historical",
+  "verdict": "OK",
+  "reasons": [],
+  "freshness": {
+   "last_m1": "2026-12-14 00:07:00+00:00",
+   "market_minutes_old": 15,
+   "limit": 180,
+   "fresh": true
+  },
+  "seconds": 0.64,
+  "files": 10,
+  "retention": {
+   "policy": "keep all",
+   "snapshots": 16,
+   "disk_mb": 118.2,
+   "disk_free_gb": 161.6
+  }
+ },
+ "E6_3": {
+  "signals": 0,
+  "taken_one_position": 0,
+  "closed": 0,
+  "open": 0,
+  "net_usd": 0.0,
+  "balance": 500.0,
+  "max_dd_pct": 0.0,
+  "exp_r": null,
+  "wins": 0
+ },
+ "PAIR": {
+  "signals": 0,
+  "taken_one_position": 0,
+  "closed": 0,
+  "open": 0,
+  "net_usd": 0.0,
+  "balance": 500.0,
+  "max_dd_pct": 0.0,
+  "exp_r": null,
+  "wins": 0
+ },
+ "health_monitors_journal_only": {
+  "ema_stack_pullback H4": {
+   "baseline_mu0": 0.356,
+   "n_forward": 0,
+   "sprt_verdict": "MONITOR",
+   "sprt_llr": 0.0,
+   "sprt_trigger_index": null,
+   "streak8_trigger_index": null
+  },
+  "ema_pullback H4": {
+   "baseline_mu0": 0.164,
+   "n_forward": 0,
+   "sprt_verdict": "MONITOR",
+   "sprt_llr": 0.0,
+   "sprt_trigger_index": null,
+   "streak8_trigger_index": null
+  },
+  "atr_breakout H4": {
+   "baseline_mu0": 0.407,
+   "n_forward": 0,
+   "sprt_verdict": "MONITOR",
+   "sprt_llr": 0.0,
+   "sprt_trigger_index": null,
+   "streak8_trigger_index": null
+  },
+  "simple_momentum H4": {
+   "baseline_mu0": 0.119,
+   "n_forward": 0,
+   "sprt_verdict": "MONITOR",
+   "sprt_llr": 0.0,
+   "sprt_trigger_index": null,
+   "streak8_trigger_index": null
+  },
+  "bos_choch H4": {
+   "baseline_mu0": 0.103,
+   "n_forward": 0,
+   "sprt_verdict": "MONITOR",
+   "sprt_llr": 0.0,
+   "sprt_trigger_index": null,
+   "streak8_trigger_index": null
+  },
+  "ichimoku H4": {
+   "baseline_mu0": 0.132,
+   "n_forward": 0,
+   "sprt_verdict": "MONITOR",
+   "sprt_llr": 0.0,
+   "sprt_trigger_index": null,
+   "streak8_trigger_index": null
+  }
+ },
+ "ROBUST4": {
+  "prereg_sha_ok": true,
+  "account_code_sha_ok": true,
+  "R4_ONE": {
+   "start": 10000.0,
+   "balance": 10000.0,
+   "net": 0.0,
+   "signals": 1,
+   "taken": 0,
+   "closed": 0,
+   "open": 0,
+   "win_pct": null,
+   "max_dd_pct": 0.0,
+   "dd_latch_utc": null,
+   "trading_allowed": true,
+   "quarantined": {},
+   "skipped": {
+    "below_min_lot": 1
+   },
+   "variant": "ONE",
+   "quarantine": "NONE"
+  },
+  "R4_ONE_STREAK8": {
+   "start": 10000.0,
+   "balance": 10000.0,
+   "net": 0.0,
+   "signals": 1,
+   "taken": 0,
+   "closed": 0,
+   "open": 0,
+   "win_pct": null,
+   "max_dd_pct": 0.0,
+   "dd_latch_utc": null,
+   "trading_allowed": true,
+   "quarantined": {},
+   "skipped": {
+    "below_min_lot": 1
+   },
+   "variant": "ONE",
+   "quarantine": "STREAK8"
+  },
+  "R4_SPLIT3": {
+   "start": 10000.0,
+   "balance": 10000.0,
+   "net": 0.0,
+   "signals": 1,
+   "taken": 0,
+   "closed": 0,
+   "open": 0,
+   "win_pct": null,
+   "max_dd_pct": 0.0,
+   "dd_latch_utc": null,
+   "trading_allowed": true,
+   "quarantined": {},
+   "skipped": {
+    "below_min_lot": 1
+   },
+   "variant": "SPLIT3",
+   "quarantine": "NONE",
+   "note": "research only: breaks max_open_positions = 1"
+  },
+  "R4_ONE_SWAP": {
+   "start": 10000.0,
+   "balance": 10000.0,
+   "net": 0.0,
+   "signals": 1,
+   "taken": 0,
+   "closed": 0,
+   "open": 0,
+   "win_pct": null,
+   "max_dd_pct": 0.0,
+   "dd_latch_utc": null,
+   "trading_allowed": true,
+   "quarantined": {},
+   "skipped": {
+    "below_min_lot": 1
+   },
+   "variant": "ONE",
+   "quarantine": "NONE",
+   "note": "supplementary (swap included); not the pre-registered primary"
+  },
+  "evidence_account_free": {
+   "closed_signals": 0,
+   "target_n": 300,
+   "final_date": "2029-12-10"
+  },
+  "decision_state": "COLLECTING",
+  "note": "nothing is claimed before FINAL; a PASS only allows an operator decision"
+ },
+ "ESP_FORWARD": {
+  "prereg_sha_ok": true,
+  "start": "2026-12-11",
+  "accounts": {},
+  "evidence": {
+   "closed": 0,
+   "open": 0,
+   "decision_n": 90,
+   "extension_n": 180,
+   "max_losing_streak": 0,
+   "sprt": "MONITOR"
+  },
+  "state": "COLLECTING",
+  "note": "PASS only allows asking the operator; nothing automatic; production stays WAIT"
+ },
+ "note": "no signals yet",
+ "cycle2": {
+  "safety": {
+   "ok": true,
+   "blocked_new_entries": false,
+   "reasons": [],
+   "windows": 2,
+   "latches": {}
+  },
+  "trades": null,
+  "scenarios": null,
+  "decisions": null,
+  "investigations": null,
+  "patterns": null,
+  "errors": {},
+  "seconds": 0.3
+ }
+}

@@ -1,0 +1,83 @@
+
+== ADX14
+               mean               count          
+per               D      O      V     D    O    V
+ADX14_g                                          
+high(>24.51)  0.198  0.088  0.325   164   86   74
+low(<=17.97)  0.467  0.706  0.397   164  182  129
+mid           0.102  0.518  0.086   164  125   84
+
+== RSI14
+               mean               count          
+per               D      O      V     D    O    V
+RSI14_g                                          
+high(>57.57)  0.136  0.253  0.095   164  115   76
+low(<=54.31)  0.293  0.702  0.453   164  149  118
+mid           0.338  0.520  0.234   164  129   93
+
+== ATR_pct
+              mean               count          
+per              D      O      V     D    O    V
+ATR_pct_g                                       
+high(>0.62)  0.101  0.346  0.145   159  121   96
+low(<=0.27)  0.385  0.577  0.333   159  136   87
+mid          0.238  0.591  0.381   159  136  104
+
+== dist_EMA50
+               mean               count          
+per               D      O      V     D    O    V
+dist_EMA50_g                                     
+high(>1.76)   0.170  0.056 -0.241   164  110   70
+low(<=1.12)   0.427  0.875  0.422   164  152  118
+mid           0.170  0.469  0.499   164  131   99
+
+== EMA200_slope
+                 mean               count          
+per                 D      O      V     D    O    V
+EMA200_slope_g                                     
+high(>1.11)     0.150  0.308  0.334   164  124   99
+low(<=0.60)     0.460  0.488  0.222   164  136  107
+mid             0.156  0.722  0.317   164  133   81
+
+== MACD_hist
+               mean               count          
+per               D      O      V     D    O    V
+MACD_hist_g                                      
+high(>-0.01)  0.215  0.655  0.328   164  151   99
+low(<=-0.12)  0.201  0.172  0.073   164  112   86
+mid           0.351  0.636  0.428   164  130  102
+
+== BB_width_pct
+                 mean               count         
+per                 D      O      V     D    O   V
+BB_width_pct_g                                    
+high(>0.36)    -0.010  0.526  0.278   159  119  93
+low(<=0.12)     0.393  0.699  0.221   161  131  97
+mid             0.341  0.326  0.362   157  143  97
+
+== D1_trend_agree
+                   mean               count          
+per                   D      O      V     D    O    V
+D1_trend_agree_g                                     
+against          -1.009  0.217 -1.010     4    6   10
+agree             0.266  0.515  0.334   488  387  277
+
+== session
+            mean               count          
+per            D      O      V     D    O    V
+session_g                                     
+Asia       0.739  0.748  0.419    64   84   59
+Late       0.135  0.669  0.643    43   33   37
+London     0.296  0.528  0.229    84   67   50
+NY         0.159  0.385  0.159   301  209  141
+
+== weekday
+            mean               count        
+per            D      O      V     D   O   V
+weekday_g                                   
+Fri        0.188  0.318  0.234    88  68  51
+Mon        0.376  0.483 -0.068    92  66  56
+Sun        0.493  1.409  0.145     5   4   5
+Thu        0.196  0.629  0.352    94  81  47
+Tue        0.465  0.581  0.530   108  83  56
+Wed        0.034  0.467  0.379   105  91  72

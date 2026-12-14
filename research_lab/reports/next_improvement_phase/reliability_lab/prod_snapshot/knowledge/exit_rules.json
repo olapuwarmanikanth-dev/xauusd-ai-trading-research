@@ -1,0 +1,248 @@
+{
+ "dual_thrust M15": {
+  "base_exp_r": {
+   "train": 0.1514,
+   "validation": 0.0511,
+   "oos": 0.2351
+  },
+  "rules": {
+   "time_exit": {
+    "exp_r": {
+     "train": 0.1514,
+     "validation": 0.0511,
+     "oos": 0.2351
+    },
+    "verdict": "REJECTED"
+   },
+   "invalidation": {
+    "exp_r": {
+     "train": 0.0749,
+     "validation": -0.0641,
+     "oos": 0.1923
+    },
+    "verdict": "REJECTED"
+   },
+   "momentum_fade": {
+    "exp_r": {
+     "train": 0.1523,
+     "validation": 0.0511,
+     "oos": 0.2351
+    },
+    "verdict": "REJECTED"
+   },
+   "opposite_mss": {
+    "exp_r": {
+     "train": 0.1456,
+     "validation": 0.0197,
+     "oos": 0.2469
+    },
+    "verdict": "REJECTED"
+   }
+  }
+ },
+ "ema_stack_pullback H4": {
+  "base_exp_r": {
+   "train": 0.3442,
+   "validation": 0.3958,
+   "oos": 0.7203
+  },
+  "rules": {
+   "time_exit": {
+    "exp_r": {
+     "train": 0.1655,
+     "validation": 0.2306,
+     "oos": 0.401
+    },
+    "verdict": "REJECTED"
+   },
+   "invalidation": {
+    "exp_r": {
+     "train": 0.2139,
+     "validation": 0.2545,
+     "oos": 0.5736
+    },
+    "verdict": "REJECTED"
+   },
+   "momentum_fade": {
+    "exp_r": {
+     "train": 0.2205,
+     "validation": 0.2986,
+     "oos": 0.5873
+    },
+    "verdict": "REJECTED"
+   },
+   "opposite_mss": {
+    "exp_r": {
+     "train": 0.1291,
+     "validation": 0.0599,
+     "oos": 0.0898
+    },
+    "verdict": "REJECTED"
+   }
+  }
+ },
+ "triangle_breakout H1": {
+  "base_exp_r": {
+   "train": 0.1169,
+   "validation": 0.0915,
+   "oos": 0.3119
+  },
+  "rules": {
+   "time_exit": {
+    "exp_r": {
+     "train": 0.1175,
+     "validation": 0.0915,
+     "oos": 0.2853
+    },
+    "verdict": "REJECTED"
+   },
+   "invalidation": {
+    "exp_r": {
+     "train": 0.1108,
+     "validation": 0.0699,
+     "oos": 0.2516
+    },
+    "verdict": "REJECTED"
+   },
+   "momentum_fade": {
+    "exp_r": {
+     "train": 0.0573,
+     "validation": 0.0765,
+     "oos": 0.2879
+    },
+    "verdict": "REJECTED"
+   },
+   "opposite_mss": {
+    "exp_r": {
+     "train": 0.0617,
+     "validation": -0.0014,
+     "oos": 0.2809
+    },
+    "verdict": "REJECTED"
+   }
+  }
+ },
+ "rsi_reversion H4": {
+  "base_exp_r": {
+   "train": 0.1115,
+   "validation": 0.1385,
+   "oos": 0.2614
+  },
+  "rules": {
+   "time_exit": {
+    "exp_r": {
+     "train": 0.0402,
+     "validation": 0.1212,
+     "oos": 0.1771
+    },
+    "verdict": "REJECTED"
+   },
+   "invalidation": {
+    "exp_r": {
+     "train": 0.0108,
+     "validation": 0.0194,
+     "oos": 0.1998
+    },
+    "verdict": "REJECTED"
+   },
+   "momentum_fade": {
+    "exp_r": {
+     "train": 0.0726,
+     "validation": -0.056,
+     "oos": 0.0329
+    },
+    "verdict": "REJECTED"
+   },
+   "opposite_mss": {
+    "exp_r": {
+     "train": -0.0035,
+     "validation": 0.009,
+     "oos": -0.0051
+    },
+    "verdict": "REJECTED"
+   }
+  }
+ },
+ "bos_choch H4": {
+  "base_exp_r": {
+   "train": 0.1146,
+   "validation": 0.062,
+   "oos": 0.1843
+  },
+  "rules": {
+   "time_exit": {
+    "exp_r": {
+     "train": 0.0122,
+     "validation": 0.0275,
+     "oos": 0.1838
+    },
+    "verdict": "REJECTED"
+   },
+   "invalidation": {
+    "exp_r": {
+     "train": 0.0321,
+     "validation": 0.0692,
+     "oos": 0.2238
+    },
+    "verdict": "ACCEPTED"
+   },
+   "momentum_fade": {
+    "exp_r": {
+     "train": 0.0785,
+     "validation": -0.009,
+     "oos": 0.148
+    },
+    "verdict": "REJECTED"
+   },
+   "opposite_mss": {
+    "exp_r": {
+     "train": 0.0243,
+     "validation": -0.0153,
+     "oos": 0.101
+    },
+    "verdict": "REJECTED"
+   }
+  }
+ },
+ "ichimoku H4": {
+  "base_exp_r": {
+   "train": 0.1429,
+   "validation": 0.0905,
+   "oos": 0.2293
+  },
+  "rules": {
+   "time_exit": {
+    "exp_r": {
+     "train": 0.0057,
+     "validation": 0.0203,
+     "oos": 0.245
+    },
+    "verdict": "REJECTED"
+   },
+   "invalidation": {
+    "exp_r": {
+     "train": 0.0409,
+     "validation": 0.0936,
+     "oos": 0.2826
+    },
+    "verdict": "ACCEPTED"
+   },
+   "momentum_fade": {
+    "exp_r": {
+     "train": 0.1729,
+     "validation": 0.0929,
+     "oos": 0.0286
+    },
+    "verdict": "REJECTED"
+   },
+   "opposite_mss": {
+    "exp_r": {
+     "train": 0.023,
+     "validation": 0.0366,
+     "oos": 0.1169
+    },
+    "verdict": "REJECTED"
+   }
+  }
+ }
+}

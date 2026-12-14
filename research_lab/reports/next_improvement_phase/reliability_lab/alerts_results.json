@@ -1,0 +1,134 @@
+{
+ "passed": 21,
+ "total": 21,
+ "network": "disabled (urlopen raises); fake sender only",
+ "telegram_delivery": "NOT VERIFIED (no credentials, no external send - operator authorisation required)",
+ "results": [
+  {
+   "id": "A1",
+   "test": "first run - ORIGINAL code swallows a fresh alert (defect reproduced)",
+   "result": "PASS",
+   "detail": "new=0 sent=0"
+  },
+  {
+   "id": "A2",
+   "test": "first run - FIXED code delivers the fresh alert",
+   "result": "PASS",
+   "detail": "new=1 sent=1"
+  },
+  {
+   "id": "A3",
+   "test": "first run - 50 lines older than 1 h are not flooded, the fresh one is sent",
+   "result": "PASS",
+   "detail": "new=1 sent=1"
+  },
+  {
+   "id": "A4",
+   "test": "startup + clean stop notifications",
+   "result": "PASS",
+   "detail": "[('trader_started', 'INFO'), ('trader_stopped', 'INFO')]"
+  },
+  {
+   "id": "A5",
+   "test": "startup alert delivered on the trader's first delivery (fresh install)",
+   "result": "PASS",
+   "detail": "2 sent"
+  },
+  {
+   "id": "A6",
+   "test": "restart after crash -> WARNING 'previous_exit UNCLEAN'",
+   "result": "PASS",
+   "detail": "[{'ts_utc': '2026-12-09T19:30:59+00:00', 'mode': 'paper', 'kind': 'trader_started', 'severity': 'WARNING', 'pid': 5876, 'restored': True, 'open': 0, 'previous_exit': 'UNCLEAN (crash / kill)'}]"
+  },
+  {
+   "id": "A7",
+   "test": "feed error x3 then ok -> exactly one feed_error (ERROR) + one feed_recovered (INFO)",
+   "result": "PASS",
+   "detail": "[('feed_error', 'ERROR'), ('feed_recovered', 'INFO')]"
+  },
+  {
+   "id": "A8",
+   "test": "4 exceptions in a row then ok -> one cycle_errors (ERROR) + one cycle_errors_cleared",
+   "result": "PASS",
+   "detail": "[('cycle_errors', 'ERROR'), ('cycle_errors_cleared', 'INFO')]"
+  },
+  {
+   "id": "A9",
+   "test": "20 errors in a row -> loop exits with trader_stopped ERROR '20 errors in a row'",
+   "result": "PASS",
+   "detail": "[('trader_started', 'INFO'), ('cycle_errors', 'ERROR'), ('trader_stopped', 'ERROR')]"
+  },
+  {
+   "id": "A10",
+   "test": "stale data health_alert then recovery health_cleared",
+   "result": "PASS",
+   "detail": "[('health_alert', 'WARNING'), ('health_cleared', 'INFO')]"
+  },
+  {
+   "id": "A11",
+   "test": "position open + SL close notifications (real trader code)",
+   "result": "PASS",
+   "detail": "[('opened', 'INFO'), ('closed', 'INFO')]"
+  },
+  {
+   "id": "A12",
+   "test": "open/close delivered with readable text",
+   "result": "PASS",
+   "detail": "\ud83d\udfe2 XAU INFO 2026-12-09T19:31Z PAPER OPENED x H1 BUY fill 2000.2 SL 1995 | \ud83d\udfe2 XAU INFO 2026-12-09T19:31Z PAPER CLOSED x H1 SL exit 1995.0 P/L $-5."
+  },
+  {
+   "id": "A13",
+   "test": "max-drawdown latch -> one CRITICAL risk_halt, not repeated every cycle",
+   "result": "PASS",
+   "detail": "[{'ts_utc': '2026-12-09T19:31:00+00:00', 'mode': 'paper', 'kind': 'risk_halt', 'severity': 'CRITICAL', 'reasons': ['max_drawdown'], 'new': ['max_drawdown']}]"
+  },
+  {
+   "id": "A14",
+   "test": "latch clearing is never silent -> risk_halt_cleared WARNING names the cleared rule",
+   "result": "PASS",
+   "detail": "[{'ts_utc': '2026-12-09T19:31:00+00:00', 'mode': 'paper', 'kind': 'risk_halt_cleared', 'severity': 'WARNING', 'cleared': ['max_drawdown'], 'still': []}]"
+  },
+  {
+   "id": "A15",
+   "test": "loss-streak pause -> new risk_halt naming consecutive_losses_pause",
+   "result": "PASS",
+   "detail": "[{'ts_utc': '2026-12-09T19:31:00+00:00', 'mode': 'paper', 'kind': 'risk_halt', 'severity': 'CRITICAL', 'reasons': ['consecutive_losses_pause'], 'new': ['consecutive_losses_pause']}]"
+  },
+  {
+   "id": "A16",
+   "test": "offline -> pending 3, retry sends 3, third call sends 0; ALERTS.md has each once",
+   "result": "PASS",
+   "detail": "r1={'new': 3, 'sent': 0, 'pending': 3, 'telegram': True} r2={'new': 3, 'sent': 3, 'pending': 0, 'telegram': True} r3={'new': 0, 'sent': 0, 'pending': 0, 'telegram': True}"
+  },
+  {
+   "id": "A17",
+   "test": "8 concurrent writers x 25: all 200 lines intact in notifications.jsonl (locked append)",
+   "result": "PASS",
+   "detail": "in file 200 unique 200"
+  },
+  {
+   "id": "A17b",
+   "test": "concurrent emit + 6 concurrent deliverers: ALERTS.md has all 200 exactly once; Telegram fake gets no duplicate (backlog > 20 summarised by design)",
+   "result": "PASS",
+   "detail": "md 200/200 tg 47 unique 47 backlog-summaries 1"
+  },
+  {
+   "id": "A18",
+   "test": "file shrank (rotation) -> restart at 0, new line delivered, rotation recorded",
+   "result": "PASS",
+   "detail": "{'new': 1, 'sent': 1, 'pending': 0, 'telegram': True}"
+  },
+  {
+   "id": "A20",
+   "test": "4 separate processes x 100 emits (trader + Doctor case): all 400 lines intact",
+   "result": "PASS",
+   "detail": "lines 400 unique 400"
+  },
+  {
+   "id": "A19",
+   "test": "env token / chat id never written to any log, state, DB or ALERTS.md",
+   "result": "PASS",
+   "detail": "hits=[]"
+  }
+ ]
+}

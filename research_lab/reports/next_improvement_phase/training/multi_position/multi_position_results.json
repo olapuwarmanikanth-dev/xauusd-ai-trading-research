@@ -1,0 +1,475 @@
+{
+ "ALL20": {
+  "ONE": {
+   "trades": 1034,
+   "final": 4449.93,
+   "net": 3949.93,
+   "pf": 1.28,
+   "win%": 36.2,
+   "closed_max_dd%": 57.8,
+   "min_closed_equity": 341.34,
+   "worst_case_dd%_all_open_stops": 59.9,
+   "max_open_positions": 1,
+   "worst_day": -318.06,
+   "best_day": 590.03,
+   "years_positive": "9/13",
+   "by_split": {
+    "forward": 1386.18,
+    "oos": 2279.21,
+    "train": 217.06,
+    "validation": 67.47
+   },
+   "flip_closes": 0,
+   "pass_12y_rule": true
+  },
+  "MAX3_ANY": {
+   "trades": 2998,
+   "final": 11260.83,
+   "net": 10760.83,
+   "pf": 1.264,
+   "win%": 36.8,
+   "closed_max_dd%": 55.0,
+   "min_closed_equity": 340.79,
+   "worst_case_dd%_all_open_stops": 59.6,
+   "max_open_positions": 3,
+   "worst_day": -517.16,
+   "best_day": 1627.3,
+   "years_positive": "9/13",
+   "by_split": {
+    "forward": 4946.63,
+    "oos": 3867.64,
+    "train": 982.04,
+    "validation": 964.52
+   },
+   "flip_closes": 0,
+   "pass_12y_rule": true
+  },
+  "MAX3_SAME": {
+   "trades": 2676,
+   "final": 12105.48,
+   "net": 11605.48,
+   "pf": 1.323,
+   "win%": 36.7,
+   "closed_max_dd%": 64.5,
+   "min_closed_equity": 408.03,
+   "worst_case_dd%_all_open_stops": 70.8,
+   "max_open_positions": 3,
+   "worst_day": -517.16,
+   "best_day": 1627.3,
+   "years_positive": "11/13",
+   "by_split": {
+    "forward": 7952.4,
+    "oos": 586.71,
+    "train": 2206.55,
+    "validation": 859.82
+   },
+   "flip_closes": 0,
+   "pass_12y_rule": true
+  },
+  "UNLIMITED": {
+   "trades": 418,
+   "final": 2.62,
+   "net": -497.38,
+   "pf": 0.867,
+   "win%": 31.1,
+   "closed_max_dd%": 99.6,
+   "min_closed_equity": 2.62,
+   "worst_case_dd%_all_open_stops": 137.5,
+   "max_open_positions": 37,
+   "worst_day": -383.87,
+   "best_day": 243.94,
+   "years_positive": "0/1",
+   "by_split": {
+    "train": -497.38
+   },
+   "flip_closes": 0,
+   "pass_12y_rule": false
+  },
+  "FLIP": {
+   "trades": 867,
+   "final": 9.37,
+   "net": -490.63,
+   "pf": 0.8,
+   "win%": 30.2,
+   "closed_max_dd%": 98.2,
+   "min_closed_equity": 9.37,
+   "worst_case_dd%_all_open_stops": 98.7,
+   "max_open_positions": 1,
+   "worst_day": -41.57,
+   "best_day": 48.15,
+   "years_positive": "0/2",
+   "by_split": {
+    "train": -490.63
+   },
+   "flip_closes": 749,
+   "pass_12y_rule": false
+  },
+  "ONE_EOD": {
+   "trades": 1279,
+   "final": 8.12,
+   "net": -491.88,
+   "pf": 0.891,
+   "win%": 42.3,
+   "closed_max_dd%": 98.4,
+   "min_closed_equity": 8.12,
+   "worst_case_dd%_all_open_stops": 98.4,
+   "max_open_positions": 1,
+   "worst_day": -39.02,
+   "best_day": 43.71,
+   "years_positive": "1/5",
+   "by_split": {
+    "train": -491.88
+   },
+   "flip_closes": 0,
+   "pass_12y_rule": false
+  },
+  "MAX3_EOD": {
+   "trades": 988,
+   "final": 9.12,
+   "net": -490.88,
+   "pf": 0.862,
+   "win%": 41.3,
+   "closed_max_dd%": 98.5,
+   "min_closed_equity": 9.12,
+   "worst_case_dd%_all_open_stops": 101.2,
+   "max_open_positions": 3,
+   "worst_day": -72.83,
+   "best_day": 104.72,
+   "years_positive": "0/2",
+   "by_split": {
+    "train": -490.88
+   },
+   "flip_closes": 0,
+   "pass_12y_rule": false
+  },
+  "SAME_UNLIMITED": {
+   "trades": 15092,
+   "final": 57521.11,
+   "net": 57021.11,
+   "pf": 1.276,
+   "win%": 38.0,
+   "closed_max_dd%": 84.3,
+   "min_closed_equity": 432.18,
+   "worst_case_dd%_all_open_stops": 107.4,
+   "max_open_positions": 69,
+   "worst_day": -3399.57,
+   "best_day": 7401.87,
+   "years_positive": "10/13",
+   "by_split": {
+    "forward": 22763.05,
+    "oos": 12182.67,
+    "train": 15730.53,
+    "validation": 6344.86
+   },
+   "flip_closes": 0,
+   "pass_12y_rule": true
+  },
+  "PYRAMID_MAX3": {
+   "trades": 2528,
+   "final": 5765.16,
+   "net": 5265.16,
+   "pf": 1.151,
+   "win%": 36.6,
+   "closed_max_dd%": 48.5,
+   "min_closed_equity": 426.18,
+   "worst_case_dd%_all_open_stops": 52.1,
+   "max_open_positions": 3,
+   "worst_day": -494.76,
+   "best_day": 1392.23,
+   "years_positive": "10/13",
+   "by_split": {
+    "forward": 788.83,
+    "oos": 2183.68,
+    "train": 1480.82,
+    "validation": 811.83
+   },
+   "flip_closes": 0,
+   "pass_12y_rule": true
+  },
+  "PYRAMID_UNLIMITED": {
+   "trades": 4247,
+   "final": 17774.72,
+   "net": 17274.72,
+   "pf": 1.31,
+   "win%": 39.3,
+   "closed_max_dd%": 56.2,
+   "min_closed_equity": 388.56,
+   "worst_case_dd%_all_open_stops": 68.4,
+   "max_open_positions": 15,
+   "worst_day": -540.19,
+   "best_day": 2843.58,
+   "years_positive": "11/13",
+   "by_split": {
+    "forward": 3821.43,
+    "oos": 9000.45,
+    "train": 3134.47,
+    "validation": 1318.37
+   },
+   "flip_closes": 0,
+   "pass_12y_rule": true
+  },
+  "AVGDOWN_MAX3": {
+   "trades": 1499,
+   "final": 7711.06,
+   "net": 7211.06,
+   "pf": 1.38,
+   "win%": 37.4,
+   "closed_max_dd%": 73.7,
+   "min_closed_equity": 205.31,
+   "worst_case_dd%_all_open_stops": 74.4,
+   "max_open_positions": 3,
+   "worst_day": -452.54,
+   "best_day": 590.03,
+   "years_positive": "10/13",
+   "by_split": {
+    "forward": 3452.24,
+    "oos": 2950.67,
+    "train": 865.55,
+    "validation": -57.39
+   },
+   "flip_closes": 0,
+   "pass_12y_rule": true
+  }
+ },
+ "E6_3": {
+  "ONE": {
+   "trades": 587,
+   "final": 2890.11,
+   "net": 2390.11,
+   "pf": 1.279,
+   "win%": 34.9,
+   "closed_max_dd%": 54.6,
+   "min_closed_equity": 425.75,
+   "worst_case_dd%_all_open_stops": 56.7,
+   "max_open_positions": 1,
+   "worst_day": -284.23,
+   "best_day": 701.61,
+   "years_positive": "10/13",
+   "by_split": {
+    "forward": 1329.31,
+    "oos": 271.71,
+    "train": 275.25,
+    "validation": 513.84
+   },
+   "flip_closes": 0,
+   "pass_12y_rule": true
+  },
+  "MAX3_ANY": {
+   "trades": 1477,
+   "final": 4815.21,
+   "net": 4315.21,
+   "pf": 1.203,
+   "win%": 34.7,
+   "closed_max_dd%": 79.7,
+   "min_closed_equity": 259.63,
+   "worst_case_dd%_all_open_stops": 86.0,
+   "max_open_positions": 3,
+   "worst_day": -546.44,
+   "best_day": 701.61,
+   "years_positive": "9/13",
+   "by_split": {
+    "forward": 1181.01,
+    "oos": 1769.14,
+    "train": 350.73,
+    "validation": 1014.34
+   },
+   "flip_closes": 0,
+   "pass_12y_rule": true
+  },
+  "MAX3_SAME": {
+   "trades": 1423,
+   "final": 4283.83,
+   "net": 3783.83,
+   "pf": 1.186,
+   "win%": 34.9,
+   "closed_max_dd%": 79.8,
+   "min_closed_equity": 282.28,
+   "worst_case_dd%_all_open_stops": 85.5,
+   "max_open_positions": 3,
+   "worst_day": -546.44,
+   "best_day": 701.61,
+   "years_positive": "9/13",
+   "by_split": {
+    "forward": 1344.59,
+    "oos": 1317.3,
+    "train": 149.02,
+    "validation": 972.92
+   },
+   "flip_closes": 0,
+   "pass_12y_rule": true
+  },
+  "UNLIMITED": {
+   "trades": 3277,
+   "final": 17267.55,
+   "net": 16767.55,
+   "pf": 1.399,
+   "win%": 38.1,
+   "closed_max_dd%": 40.2,
+   "min_closed_equity": 479.55,
+   "worst_case_dd%_all_open_stops": 41.0,
+   "max_open_positions": 31,
+   "worst_day": -714.99,
+   "best_day": 2247.1,
+   "years_positive": "11/13",
+   "by_split": {
+    "forward": 965.25,
+    "oos": 7728.4,
+    "train": 5410.81,
+    "validation": 2663.09
+   },
+   "flip_closes": 0,
+   "pass_12y_rule": true
+  },
+  "FLIP": {
+   "trades": 674,
+   "final": 2187.3,
+   "net": 1687.3,
+   "pf": 1.185,
+   "win%": 33.5,
+   "closed_max_dd%": 53.0,
+   "min_closed_equity": 459.23,
+   "worst_case_dd%_all_open_stops": 55.1,
+   "max_open_positions": 1,
+   "worst_day": -284.23,
+   "best_day": 342.67,
+   "years_positive": "10/13",
+   "by_split": {
+    "forward": 455.73,
+    "oos": 698.74,
+    "train": 173.82,
+    "validation": 359.02
+   },
+   "flip_closes": 96,
+   "pass_12y_rule": true
+  },
+  "ONE_EOD": {
+   "trades": 1581,
+   "final": 735.47,
+   "net": 235.47,
+   "pf": 1.029,
+   "win%": 48.9,
+   "closed_max_dd%": 81.3,
+   "min_closed_equity": 141.11,
+   "worst_case_dd%_all_open_stops": 92.9,
+   "max_open_positions": 1,
+   "worst_day": -115.21,
+   "best_day": 140.36,
+   "years_positive": "9/13",
+   "by_split": {
+    "forward": 201.85,
+    "oos": -58.92,
+    "train": -201.4,
+    "validation": 293.94
+   },
+   "flip_closes": 0,
+   "pass_12y_rule": false
+  },
+  "MAX3_EOD": {
+   "trades": 1506,
+   "final": 2.62,
+   "net": -497.38,
+   "pf": 0.889,
+   "win%": 46.7,
+   "closed_max_dd%": 99.7,
+   "min_closed_equity": 2.62,
+   "worst_case_dd%_all_open_stops": 99.7,
+   "max_open_positions": 3,
+   "worst_day": -81.51,
+   "best_day": 87.94,
+   "years_positive": "3/7",
+   "by_split": {
+    "train": -497.38
+   },
+   "flip_closes": 0,
+   "pass_12y_rule": false
+  },
+  "SAME_UNLIMITED": {
+   "trades": 3143,
+   "final": 14273.54,
+   "net": 13773.54,
+   "pf": 1.342,
+   "win%": 37.9,
+   "closed_max_dd%": 36.4,
+   "min_closed_equity": 479.55,
+   "worst_case_dd%_all_open_stops": 37.2,
+   "max_open_positions": 31,
+   "worst_day": -714.99,
+   "best_day": 2247.1,
+   "years_positive": "10/13",
+   "by_split": {
+    "forward": 979.94,
+    "oos": 5966.37,
+    "train": 5329.73,
+    "validation": 1497.51
+   },
+   "flip_closes": 0,
+   "pass_12y_rule": true
+  },
+  "PYRAMID_MAX3": {
+   "trades": 1233,
+   "final": 4404.21,
+   "net": 3904.21,
+   "pf": 1.222,
+   "win%": 35.1,
+   "closed_max_dd%": 57.7,
+   "min_closed_equity": 479.55,
+   "worst_case_dd%_all_open_stops": 62.0,
+   "max_open_positions": 3,
+   "worst_day": -372.27,
+   "best_day": 701.61,
+   "years_positive": "9/13",
+   "by_split": {
+    "forward": 1447.27,
+    "oos": 1485.94,
+    "train": 248.24,
+    "validation": 722.76
+   },
+   "flip_closes": 0,
+   "pass_12y_rule": true
+  },
+  "PYRAMID_UNLIMITED": {
+   "trades": 1498,
+   "final": 5208.95,
+   "net": 4708.95,
+   "pf": 1.222,
+   "win%": 35.8,
+   "closed_max_dd%": 44.2,
+   "min_closed_equity": 479.55,
+   "worst_case_dd%_all_open_stops": 46.2,
+   "max_open_positions": 10,
+   "worst_day": -476.55,
+   "best_day": 982.2,
+   "years_positive": "10/13",
+   "by_split": {
+    "forward": 1077.04,
+    "oos": 1947.87,
+    "train": 1031.58,
+    "validation": 652.46
+   },
+   "flip_closes": 0,
+   "pass_12y_rule": true
+  },
+  "AVGDOWN_MAX3": {
+   "trades": 794,
+   "final": 3416.64,
+   "net": 2916.64,
+   "pf": 1.258,
+   "win%": 34.9,
+   "closed_max_dd%": 57.2,
+   "min_closed_equity": 479.55,
+   "worst_case_dd%_all_open_stops": 63.8,
+   "max_open_positions": 3,
+   "worst_day": -334.33,
+   "best_day": 701.61,
+   "years_positive": "10/13",
+   "by_split": {
+    "forward": 1610.22,
+    "oos": 197.64,
+    "train": 636.64,
+    "validation": 472.15
+   },
+   "flip_closes": 0,
+   "pass_12y_rule": true
+  }
+ }
+}

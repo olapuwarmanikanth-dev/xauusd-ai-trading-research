@@ -1,0 +1,70 @@
+{
+ "period": [
+  "2004-01-01",
+  "2026-12-11"
+ ],
+ "split": "2019-01-01",
+ "strategies": [
+  "adx_momentum H4",
+  "adx_smas H4",
+  "asian_range_breakout H4",
+  "atr_breakout H4",
+  "awesome_macd H4",
+  "bos_choch H4",
+  "dual_thrust H1",
+  "dual_thrust M15",
+  "ema_pullback H4",
+  "ema_stack_pullback H4",
+  "force_index H4",
+  "ichimoku H4",
+  "macd_cross H4",
+  "obv_trend H4",
+  "power_tower H4",
+  "rsi_reversion H4",
+  "simple_momentum H4",
+  "trend_rider H4",
+  "trendline_break H4",
+  "triangle_breakout H1"
+ ],
+ "trades": {
+  "dual_thrust M15": 442,
+  "ema_stack_pullback H4": 1172,
+  "triangle_breakout H1": 1726,
+  "rsi_reversion H4": 2978,
+  "bos_choch H4": 1554,
+  "ichimoku H4": 693,
+  "adx_momentum H4": 778,
+  "force_index H4": 2656,
+  "dual_thrust H1": 3554,
+  "ema_pullback H4": 3682,
+  "macd_cross H4": 3488,
+  "atr_breakout H4": 492,
+  "asian_range_breakout H4": 4732,
+  "adx_smas H4": 287,
+  "awesome_macd H4": 736,
+  "simple_momentum H4": 2430,
+  "trend_rider H4": 1712,
+  "power_tower H4": 4541,
+  "obv_trend H4": 2267,
+  "trendline_break H4": 2239
+ },
+ "pairs": 380,
+ "robust_exit_help_pairs": [
+  {
+   "anchor": "awesome_macd H4",
+   "other": "ema_stack_pullback H4",
+   "exit_at_opp_mean_dR": 0.355,
+   "is_dR": 0.372,
+   "oos_dR": 0.345,
+   "n_exit_events": 32
+  },
+  {
+   "anchor": "ema_pullback H4",
+   "other": "ema_stack_pullback H4",
+   "exit_at_opp_mean_dR": 0.54,
+   "is_dR": 0.713,
+   "oos_dR": 0.345,
+   "n_exit_events": 17
+  }
+ ]
+}

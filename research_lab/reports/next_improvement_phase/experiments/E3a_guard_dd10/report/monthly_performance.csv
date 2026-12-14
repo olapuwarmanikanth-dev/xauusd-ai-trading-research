@@ -1,0 +1,3 @@
+month,trades,wins,losses,win_rate,net_usd,gross_profit,gross_loss,profit_factor,avg_win,avg_loss,exp_usd,exp_r,max_dd_usd_closed
+2014-01,4,1,3,0.25,-15.2,26.56,-41.76,0.636,26.56,-13.92,-3.8,-0.492,41.76
+2014-02,1,0,1,0.0,-21.54,0.0,-21.54,0.0,,-21.54,-21.54,-1.005,21.54

@@ -1,0 +1,114 @@
+{
+ "n_headlines": 10405,
+ "missing_llm": 40,
+ "LLM_lag1": {
+  "D": {
+   "n": 432,
+   "mean": -0.0188,
+   "sum": -8.12,
+   "t": -0.61,
+   "win": 47.0,
+   "always_long_mean": 0.017
+  },
+  "V": {
+   "n": 426,
+   "mean": -0.0457,
+   "sum": -19.48,
+   "t": -1.38,
+   "win": 49.3,
+   "always_long_mean": -0.0396
+  },
+  "O": {
+   "n": 589,
+   "mean": 0.0243,
+   "sum": 14.33,
+   "t": 0.92,
+   "win": 50.3,
+   "always_long_mean": 0.0008
+  }
+ },
+ "LLM_lag2": {
+  "D": {
+   "n": 432,
+   "mean": -0.0341,
+   "sum": -14.73,
+   "t": -1.06,
+   "win": 50.2,
+   "always_long_mean": -0.0211
+  },
+  "V": {
+   "n": 426,
+   "mean": -0.0258,
+   "sum": -10.99,
+   "t": -0.78,
+   "win": 46.2,
+   "always_long_mean": 0.004
+  },
+  "O": {
+   "n": 589,
+   "mean": -0.0311,
+   "sum": -18.3,
+   "t": -1.22,
+   "win": 48.7,
+   "always_long_mean": -0.029
+  }
+ },
+ "HUMAN_lag1": {
+  "D": {
+   "n": 1039,
+   "mean": -0.0273,
+   "sum": -28.38,
+   "t": -1.36,
+   "win": 48.8,
+   "always_long_mean": 0.0118
+  },
+  "V": {
+   "n": 844,
+   "mean": -0.0403,
+   "sum": -34.04,
+   "t": -1.64,
+   "win": 49.1,
+   "always_long_mean": -0.0322
+  },
+  "O": {
+   "n": 909,
+   "mean": 0.0009,
+   "sum": 0.8,
+   "t": 0.04,
+   "win": 48.4,
+   "always_long_mean": -0.0142
+  }
+ },
+ "HUMAN_lag2": {
+  "D": {
+   "n": 1039,
+   "mean": -0.0146,
+   "sum": -15.17,
+   "t": -0.69,
+   "win": 49.8,
+   "always_long_mean": 0.0079
+  },
+  "V": {
+   "n": 844,
+   "mean": -0.0167,
+   "sum": -14.09,
+   "t": -0.69,
+   "win": 47.6,
+   "always_long_mean": -0.0128
+  },
+  "O": {
+   "n": 909,
+   "mean": -0.0049,
+   "sum": -4.46,
+   "t": -0.23,
+   "win": 49.2,
+   "always_long_mean": -0.0447
+  }
+ },
+ "sanity_same_day_corr": 0.02,
+ "placebo_oos_sumR": {
+  "real": 14.33,
+  "random_p95": 0.2
+ },
+ "verdict": "REJECTED"
+}

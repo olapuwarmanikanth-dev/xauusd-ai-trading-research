@@ -1,0 +1,154 @@
+{
+ "adx_momentum H4": [
+  "bear/low/SELL",
+  "bear/mid/SELL",
+  "bull/high/BUY",
+  "bull/low/BUY"
+ ],
+ "asian_range_breakout H4": [
+  "bear/high/BUY",
+  "bear/low/BUY",
+  "bear/low/SELL",
+  "bear/mid/BUY",
+  "bear/mid/SELL",
+  "bull/high/BUY",
+  "bull/high/SELL",
+  "bull/low/BUY",
+  "bull/mid/SELL",
+  "range/low/BUY",
+  "range/mid/BUY",
+  "range/mid/SELL"
+ ],
+ "awesome_macd H4": [
+  "range/low/SELL"
+ ],
+ "bos_choch H4": [
+  "bear/high/BUY",
+  "bear/high/SELL",
+  "bear/low/BUY",
+  "bull/high/SELL",
+  "range/high/SELL",
+  "range/low/BUY"
+ ],
+ "dual_thrust H1": [
+  "bear/high/BUY",
+  "bear/low/SELL",
+  "bear/mid/BUY",
+  "bear/mid/SELL",
+  "bull/high/BUY",
+  "bull/high/SELL",
+  "bull/low/BUY",
+  "bull/low/SELL",
+  "bull/mid/BUY",
+  "range/high/BUY",
+  "range/mid/BUY",
+  "range/mid/SELL"
+ ],
+ "ema_pullback H4": [
+  "bear/high/SELL",
+  "bear/low/SELL",
+  "bear/mid/SELL",
+  "bull/low/BUY",
+  "bull/mid/BUY",
+  "range/high/BUY",
+  "range/low/BUY",
+  "range/mid/BUY"
+ ],
+ "ema_stack_pullback H4": [
+  "bear/high/SELL",
+  "bear/low/SELL",
+  "bull/mid/BUY",
+  "range/low/BUY",
+  "range/low/SELL",
+  "range/mid/BUY",
+  "range/mid/SELL"
+ ],
+ "force_index H4": [
+  "bear/high/SELL",
+  "bear/low/SELL",
+  "bear/mid/SELL",
+  "bull/high/BUY",
+  "bull/mid/BUY",
+  "range/high/BUY",
+  "range/low/BUY",
+  "range/mid/BUY"
+ ],
+ "ichimoku H4": [
+  "range/low/BUY"
+ ],
+ "macd_cross H4": [
+  "bear/high/BUY",
+  "bear/high/SELL",
+  "bear/low/BUY",
+  "bear/low/SELL",
+  "bear/mid/BUY",
+  "bull/high/BUY",
+  "bull/high/SELL",
+  "bull/low/BUY",
+  "range/high/BUY",
+  "range/low/BUY",
+  "range/mid/BUY"
+ ],
+ "obv_trend H4": [
+  "bear/high/SELL",
+  "bear/low/SELL",
+  "bull/low/BUY",
+  "bull/mid/BUY",
+  "range/low/BUY",
+  "range/mid/BUY"
+ ],
+ "power_tower H4": [
+  "bear/high/SELL",
+  "bear/low/BUY",
+  "bear/mid/SELL",
+  "bull/high/BUY",
+  "bull/high/SELL",
+  "bull/low/BUY",
+  "bull/mid/SELL",
+  "range/low/BUY",
+  "range/mid/BUY"
+ ],
+ "rsi_reversion H4": [
+  "bear/high/BUY",
+  "bear/low/BUY",
+  "bear/mid/BUY",
+  "bull/mid/SELL",
+  "range/low/BUY",
+  "range/low/SELL",
+  "range/mid/BUY"
+ ],
+ "simple_momentum H4": [
+  "bear/low/SELL",
+  "bear/mid/SELL",
+  "bull/high/BUY",
+  "bull/low/BUY",
+  "bull/mid/BUY",
+  "range/high/BUY",
+  "range/low/BUY"
+ ],
+ "trend_rider H4": [
+  "bear/high/SELL",
+  "bear/low/SELL",
+  "bear/mid/SELL",
+  "bull/high/BUY",
+  "bull/low/BUY"
+ ],
+ "trendline_break H4": [
+  "bear/high/BUY",
+  "bear/low/BUY",
+  "bear/low/SELL",
+  "bull/mid/SELL",
+  "range/high/SELL",
+  "range/low/BUY",
+  "range/low/SELL"
+ ],
+ "triangle_breakout H1": [
+  "bear/high/BUY",
+  "bear/high/SELL",
+  "bear/low/SELL",
+  "bear/mid/BUY",
+  "bull/low/BUY",
+  "range/low/SELL",
+  "range/mid/BUY"
+ ]
+}

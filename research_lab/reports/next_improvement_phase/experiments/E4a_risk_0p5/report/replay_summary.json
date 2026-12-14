@@ -1,0 +1,278 @@
+{
+ "start_balance": 500.0,
+ "final_balance": 497.93,
+ "final_equity": 497.93,
+ "open_positions_at_end": [],
+ "net_closed_pnl_usd": -2.07,
+ "return_pct_balance": -0.41,
+ "return_pct_equity": -0.41,
+ "all": {
+  "trades": 1,
+  "wins": 0,
+  "losses": 1,
+  "win_rate": 0.0,
+  "net_usd": -2.07,
+  "gross_profit": 0.0,
+  "gross_loss": -2.07,
+  "profit_factor": 0.0,
+  "avg_win": null,
+  "avg_loss": -2.07,
+  "exp_usd": -2.07,
+  "exp_r": -1.051,
+  "max_dd_usd_closed": 2.07
+ },
+ "buy": {
+  "trades": 0
+ },
+ "sell": {
+  "trades": 1,
+  "wins": 0,
+  "losses": 1,
+  "win_rate": 0.0,
+  "net_usd": -2.07,
+  "gross_profit": 0.0,
+  "gross_loss": -2.07,
+  "profit_factor": 0.0,
+  "avg_win": null,
+  "avg_loss": -2.07,
+  "exp_usd": -2.07,
+  "exp_r": -1.051,
+  "max_dd_usd_closed": 2.07
+ },
+ "max_consecutive_losses": 1,
+ "largest_win": {
+  "client_id": "xr-paper-10239",
+  "strategy": "dual_thrust H1",
+  "side": "SELL",
+  "entry_utc": "2019-05-28 02:01:00+00:00",
+  "pnl_usd": "-2.07",
+  "r": "-1.051"
+ },
+ "largest_loss": {
+  "client_id": "xr-paper-10239",
+  "strategy": "dual_thrust H1",
+  "side": "SELL",
+  "entry_utc": "2019-05-28 02:01:00+00:00",
+  "pnl_usd": "-2.07",
+  "r": "-1.051"
+ },
+ "max_dd_usd": 2.07,
+ "max_dd_pct": 0.41,
+ "max_dd_time": "2019-05-28 09:01:00+00:00",
+ "top_drawdowns": [
+  {
+   "peak_time": "2019-05-28 01:16:00+00:00",
+   "peak_equity": 500.0,
+   "trough_time": "2019-05-28 09:01:00+00:00",
+   "max_dd_usd": 2.07,
+   "max_dd_pct": 0.41,
+   "recovered": null
+  }
+ ],
+ "exits": {
+  "SL": 1
+ },
+ "decisions": {
+  "decide_calls": 24901,
+  "BUY": 0,
+  "SELL": 1,
+  "WAIT_evaluated": 24900,
+  "WAIT_position_open_no_call": 1,
+  "WAIT_account_halted_no_call": 0,
+  "cycles_with_possible_signal": 24902
+ },
+ "wait_reasons": {
+  "C10 risk engine": 10428,
+  "C2 choppy regime": 6572,
+  "C9 discipline: price ran away from the planned entry (no cha": 5285,
+  "C1 news / abnormal market window": 2907,
+  "C6 against a strong H4 trend without a market-structure shif": 1784,
+  "C4 opposite strategy signals at the same time": 1592,
+  "C7 risk/reward 1.33 < 1.5": 13,
+  "C7 risk/reward 1.28 < 1.5": 12,
+  "C7 risk/reward 1.35 < 1.5": 8,
+  "C7 risk/reward 1.31 < 1.5": 8,
+  "C7 risk/reward 1.27 < 1.5": 8,
+  "C7 risk/reward 1.24 < 1.5": 7,
+  "C7 risk/reward 1.30 < 1.5": 7,
+  "C7 risk/reward 1.36 < 1.5": 6,
+  "C7 risk/reward 1.34 < 1.5": 6,
+  "C7 risk/reward 1.38 < 1.5": 6,
+  "C7 risk/reward 1.25 < 1.5": 5,
+  "C7 risk/reward 1.29 < 1.5": 5,
+  "C7 risk/reward 1.37 < 1.5": 5,
+  "C3 no eligible strategy signal on the last closed bar": 4,
+  "C7 risk/reward 1.41 < 1.5": 4,
+  "C7 risk/reward 1.46 < 1.5": 4,
+  "C7 risk/reward 1.16 < 1.5": 4,
+  "C7 risk/reward 1.23 < 1.5": 4,
+  "C7 risk/reward 1.32 < 1.5": 3,
+  "C7 risk/reward 1.00 < 1.5": 3,
+  "C7 risk/reward 1.12 < 1.5": 3,
+  "C7 risk/reward 1.19 < 1.5": 3,
+  "C7 risk/reward 1.22 < 1.5": 3,
+  "C7 risk/reward 1.43 < 1.5": 3,
+  "C7 risk/reward 1.39 < 1.5": 3,
+  "C7 risk/reward 1.26 < 1.5": 3,
+  "C7 risk/reward 1.49 < 1.5": 3,
+  "C7 risk/reward 0.49 < 1.5": 2,
+  "C7 risk/reward 1.42 < 1.5": 2,
+  "C7 risk/reward 1.40 < 1.5": 2,
+  "C7 risk/reward 1.21 < 1.5": 2,
+  "C7 risk/reward 1.50 < 1.5": 2,
+  "C7 risk/reward 1.18 < 1.5": 2,
+  "C9 discipline: cool-down after a loss": 2,
+  "C7 risk/reward 1.48 < 1.5": 2,
+  "C7 risk/reward 1.44 < 1.5": 2,
+  "C7 risk/reward 1.45 < 1.5": 2,
+  "C7 risk/reward 0.48 < 1.5": 1,
+  "C7 risk/reward 0.99 < 1.5": 1,
+  "C7 risk/reward 1.05 < 1.5": 1,
+  "C7 risk/reward 1.20 < 1.5": 1,
+  "C7 risk/reward 0.76 < 1.5": 1,
+  "C7 risk/reward 0.78 < 1.5": 1,
+  "C7 risk/reward 1.04 < 1.5": 1,
+  "C7 risk/reward 0.96 < 1.5": 1,
+  "C7 risk/reward 0.87 < 1.5": 1,
+  "C7 risk/reward 1.11 < 1.5": 1,
+  "C7 risk/reward 1.01 < 1.5": 1,
+  "C7 risk/reward 1.03 < 1.5": 1,
+  "C7 risk/reward 0.82 < 1.5": 1,
+  "C7 risk/reward 1.09 < 1.5": 1,
+  "C7 risk/reward 0.59 < 1.5": 1,
+  "C7 risk/reward 1.10 < 1.5": 1,
+  "C7 risk/reward 1.06 < 1.5": 1,
+  "C7 risk/reward 0.32 < 1.5": 1,
+  "C7 risk/reward 0.93 < 1.5": 1,
+  "C8 market data 2971 min old": 1,
+  "C7 risk/reward 1.15 < 1.5": 1,
+  "C7 risk/reward 1.47 < 1.5": 1
+ },
+ "risk_rejections": {
+  "below_min_lot_for_risk": 10400,
+  "spread_too_wide": 28
+ },
+ "costs": {
+  "spread (one per round trip, 0.01 lot)": 0.2,
+  "slippage (entry fixed 0.05; SL 0.10; EXPIRE 0.05)": 0.15,
+  "swap (broker rates, per rollover)": -0.0,
+  "commission (MetaQuotes-Demo: none)": 0.0,
+  "TOTAL": 0.35
+ },
+ "risk_halts": [
+  {
+   "rule": "rejected",
+   "severity": "WARN",
+   "n": 10428
+  }
+ ],
+ "health": [],
+ "survival": {
+  "equity_ever_le_zero": null,
+  "min_equity": 497.93,
+  "min_equity_time": "2019-05-28 09:01:00+00:00",
+  "would_be_margin_rejections": 0,
+  "stop_out_flags": 0,
+  "leverage_assumed": 100.0,
+  "stop_out_level_assumed": 0.5
+ },
+ "by_split": [
+  {
+   "split": "train",
+   "trades": 1,
+   "wins": 0,
+   "losses": 1,
+   "win_rate": 0.0,
+   "net_usd": -2.07,
+   "gross_profit": 0.0,
+   "gross_loss": -2.07,
+   "profit_factor": 0.0,
+   "avg_win": null,
+   "avg_loss": -2.07,
+   "exp_usd": -2.07,
+   "exp_r": -1.051,
+   "max_dd_usd_closed": 2.07
+  }
+ ],
+ "by_side": [
+  {
+   "side": "SELL",
+   "trades": 1,
+   "wins": 0,
+   "losses": 1,
+   "win_rate": 0.0,
+   "net_usd": -2.07,
+   "gross_profit": 0.0,
+   "gross_loss": -2.07,
+   "profit_factor": 0.0,
+   "avg_win": null,
+   "avg_loss": -2.07,
+   "exp_usd": -2.07,
+   "exp_r": -1.051,
+   "max_dd_usd_closed": 2.07
+  }
+ ],
+ "by_tf": [
+  {
+   "tf": "H1",
+   "trades": 1,
+   "wins": 0,
+   "losses": 1,
+   "win_rate": 0.0,
+   "net_usd": -2.07,
+   "gross_profit": 0.0,
+   "gross_loss": -2.07,
+   "profit_factor": 0.0,
+   "avg_win": null,
+   "avg_loss": -2.07,
+   "exp_usd": -2.07,
+   "exp_r": -1.051,
+   "max_dd_usd_closed": 2.07
+  }
+ ],
+ "by_session": [
+  {
+   "session": "Asia 00-07",
+   "trades": 1,
+   "wins": 0,
+   "losses": 1,
+   "win_rate": 0.0,
+   "net_usd": -2.07,
+   "gross_profit": 0.0,
+   "gross_loss": -2.07,
+   "profit_factor": 0.0,
+   "avg_win": null,
+   "avg_loss": -2.07,
+   "exp_usd": -2.07,
+   "exp_r": -1.051,
+   "max_dd_usd_closed": 2.07
+  }
+ ],
+ "benchmark": {
+  "agent_price_pnl_resimulated_usd": -2.12,
+  "agent_journal_price_pnl_usd": -2.07,
+  "random_runs": 0,
+  "random_mean_usd": null,
+  "random_p5_usd": null,
+  "random_p95_usd": null,
+  "p_value_random_ge_agent": null,
+  "random_trades_per_run": 1,
+  "random_overlapping_trades_mean": null,
+  "exact_level_reconciliation": {
+   "trades": 1,
+   "exit_match": 1,
+   "engine_price_pnl_usd": -2.07
+  },
+  "note": "same entry times, same stop / target distances and expiry as the agent, random direction; price P/L only (no swap) with backtest base costs",
+  "seconds": 0
+ },
+ "replay_state": {
+  "replay_i": 4530666,
+  "replay_ptr": 4530667,
+  "replay_skip_open": 1,
+  "replay_decide_calls": 24901,
+  "replay_finished_utc": "2026-12-08 14:07:42.220459+00:00",
+  "replay_end_bar": "2026-12-06 23:59:00+00:00",
+  "replay_cycles_total": 24902
+ }
+}

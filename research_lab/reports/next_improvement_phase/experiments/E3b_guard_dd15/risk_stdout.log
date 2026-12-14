@@ -1,0 +1,31 @@
+{
+ "policy": "fixed_min",
+ "risk_pct": null,
+ "trades": 38,
+ "expected_basis": "fixed 0.01 lot - no risk budget; compared with 1% reference",
+ "actual_risk_usd": {
+  "mean": 13.66,
+  "median": 14.73,
+  "p90": 19.74,
+  "max": 26.77,
+  "min": 5.03
+ },
+ "actual_risk_pct_of_balance": {
+  "mean": 2.61,
+  "median": 2.72,
+  "max": 5.35
+ },
+ "stop_distance_price": {
+  "mean": 13.12,
+  "median": 14.12,
+  "max": 26.17
+ },
+ "trades_above_expected": 36,
+ "trades_above_2x_expected": 24,
+ "trades_above_5pct_of_balance": 1,
+ "sl_exits": 23,
+ "avg_sl_loss_usd": -14.06,
+ "largest_single_loss_usd": -21.54
+}
+ year  Trades  Start Balance  Expected Risk avg $  1% Ref avg $  SL Distance avg $/oz  Actual Risk avg $  Actual Risk max $  Actual Risk avg %  Actual Risk max %  Trades > Expected  Avg SL Loss $    P/L
+ 2014    38.0          500.0                  NaN          5.26                 13.12              13.66              26.77               2.61               5.35               36.0         -14.06 -15.82

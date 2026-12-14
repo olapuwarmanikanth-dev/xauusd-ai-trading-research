@@ -1,0 +1,2208 @@
+[
+{
+"month": "2008-01",
+"active": [
+"asian_range_breakout H4",
+"power_tower H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2008-02",
+"active": [
+"asian_range_breakout H4",
+"power_tower H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2008-03",
+"active": [
+"asian_range_breakout H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2008-04",
+"active": [
+"asian_range_breakout H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2008-05",
+"active": [
+"asian_range_breakout H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2008-06",
+"active": [
+"asian_range_breakout H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2008-07",
+"active": []
+},
+{
+"month": "2008-08",
+"active": []
+},
+{
+"month": "2008-09",
+"active": [
+"asian_range_breakout H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2008-10",
+"active": [
+"asian_range_breakout H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2008-11",
+"active": [
+"asian_range_breakout H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2008-12",
+"active": [
+"asian_range_breakout H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2009-01",
+"active": [
+"asian_range_breakout H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2009-02",
+"active": [
+"asian_range_breakout H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2009-03",
+"active": [
+"asian_range_breakout H4",
+"dual_thrust H1",
+"simple_momentum H4"
+]
+},
+{
+"month": "2009-04",
+"active": [
+"asian_range_breakout H4",
+"dual_thrust H1",
+"simple_momentum H4"
+]
+},
+{
+"month": "2009-05",
+"active": [
+"asian_range_breakout H4",
+"dual_thrust H1",
+"simple_momentum H4"
+]
+},
+{
+"month": "2009-06",
+"active": [
+"asian_range_breakout H4",
+"dual_thrust H1",
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2009-07",
+"active": [
+"asian_range_breakout H4",
+"dual_thrust H1",
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2009-08",
+"active": [
+"asian_range_breakout H4",
+"dual_thrust H1",
+"simple_momentum H4"
+]
+},
+{
+"month": "2009-09",
+"active": [
+"adx_smas H4",
+"asian_range_breakout H4",
+"dual_thrust H1",
+"simple_momentum H4"
+]
+},
+{
+"month": "2009-10",
+"active": [
+"adx_smas H4",
+"asian_range_breakout H4",
+"dual_thrust H1",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2009-11",
+"active": [
+"asian_range_breakout H4",
+"dual_thrust H1",
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2009-12",
+"active": [
+"asian_range_breakout H4",
+"dual_thrust H1",
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2010-01",
+"active": [
+"asian_range_breakout H4",
+"dual_thrust H1",
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2010-02",
+"active": [
+"asian_range_breakout H4",
+"dual_thrust H1",
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2010-03",
+"active": [
+"asian_range_breakout H4",
+"dual_thrust H1",
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2010-04",
+"active": [
+"asian_range_breakout H4",
+"dual_thrust H1",
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2010-05",
+"active": [
+"adx_smas H4",
+"asian_range_breakout H4",
+"dual_thrust H1",
+"simple_momentum H4"
+]
+},
+{
+"month": "2010-06",
+"active": [
+"asian_range_breakout H4",
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2010-07",
+"active": [
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2010-08",
+"active": [
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2010-09",
+"active": [
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2010-10",
+"active": [
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2010-11",
+"active": [
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2010-12",
+"active": [
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2011-01",
+"active": [
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2011-02",
+"active": [
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2011-03",
+"active": [
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2011-04",
+"active": [
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2011-05",
+"active": [
+"bos_choch H4",
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2011-06",
+"active": [
+"bos_choch H4",
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2011-07",
+"active": [
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2011-08",
+"active": [
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2011-09",
+"active": [
+"bos_choch H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2011-10",
+"active": [
+"bos_choch H4",
+"dual_thrust H1",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2011-11",
+"active": [
+"bos_choch H4",
+"dual_thrust H1",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2011-12",
+"active": [
+"bos_choch H4",
+"dual_thrust H1",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2012-01",
+"active": [
+"bos_choch H4",
+"dual_thrust H1",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2012-02",
+"active": [
+"bos_choch H4",
+"dual_thrust H1",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2012-03",
+"active": [
+"bos_choch H4",
+"dual_thrust H1",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2012-04",
+"active": [
+"bos_choch H4",
+"dual_thrust H1",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2012-05",
+"active": [
+"bos_choch H4",
+"dual_thrust H1",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2012-06",
+"active": [
+"bos_choch H4",
+"dual_thrust H1",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2012-07",
+"active": [
+"bos_choch H4",
+"dual_thrust H1",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2012-08",
+"active": [
+"bos_choch H4",
+"dual_thrust H1",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2012-09",
+"active": [
+"bos_choch H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2012-10",
+"active": [
+"bos_choch H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2012-11",
+"active": [
+"bos_choch H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2012-12",
+"active": [
+"bos_choch H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2013-01",
+"active": [
+"bos_choch H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2013-02",
+"active": [
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2013-03",
+"active": [
+"bos_choch H4",
+"dual_thrust H1",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2013-04",
+"active": [
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2013-05",
+"active": [
+"bos_choch H4",
+"dual_thrust H1",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2013-06",
+"active": [
+"bos_choch H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2013-07",
+"active": [
+"bos_choch H4",
+"dual_thrust H1",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2013-08",
+"active": [
+"dual_thrust H1",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2013-09",
+"active": [
+"bos_choch H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2013-10",
+"active": [
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2013-11",
+"active": [
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2013-12",
+"active": [
+"bos_choch H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2014-01",
+"active": [
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2014-02",
+"active": [
+"ema_stack_pullback H4",
+"ichimoku H4"
+]
+},
+{
+"month": "2014-03",
+"active": [
+"ema_stack_pullback H4",
+"ichimoku H4"
+]
+},
+{
+"month": "2014-04",
+"active": [
+"dual_thrust H1",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2014-05",
+"active": [
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2014-06",
+"active": [
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2014-07",
+"active": [
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2014-08",
+"active": [
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2014-09",
+"active": [
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2014-10",
+"active": [
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2014-11",
+"active": [
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2014-12",
+"active": [
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2015-01",
+"active": [
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2015-02",
+"active": [
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2015-03",
+"active": [
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2015-04",
+"active": [
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2015-05",
+"active": [
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2015-06",
+"active": [
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2015-07",
+"active": [
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2015-08",
+"active": [
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2015-09",
+"active": [
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2015-10",
+"active": [
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2015-11",
+"active": [
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2015-12",
+"active": [
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2016-01",
+"active": [
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2016-02",
+"active": [
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2016-03",
+"active": [
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2016-04",
+"active": [
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2016-05",
+"active": [
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2016-06",
+"active": [
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2016-07",
+"active": [
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2016-08",
+"active": [
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2016-09",
+"active": [
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2016-10",
+"active": [
+"bos_choch H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2016-11",
+"active": [
+"bos_choch H4",
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2016-12",
+"active": [
+"bos_choch H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2017-01",
+"active": [
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2017-02",
+"active": [
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2017-03",
+"active": [
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2017-04",
+"active": [
+"bos_choch H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2017-05",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2017-06",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2017-07",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"force_index H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2017-08",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"force_index H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2017-09",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"force_index H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2017-10",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"force_index H4",
+"ichimoku H4",
+"obv_trend H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2017-11",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"force_index H4",
+"ichimoku H4",
+"obv_trend H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2017-12",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2018-01",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2018-02",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"force_index H4",
+"ichimoku H4",
+"obv_trend H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2018-03",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2018-04",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2018-05",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2018-06",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2018-07",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2018-08",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2018-09",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4",
+"trend_rider H4"
+]
+},
+{
+"month": "2018-10",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4",
+"trend_rider H4"
+]
+},
+{
+"month": "2018-11",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2018-12",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2019-01",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2019-02",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2019-03",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2019-04",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2019-05",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2019-06",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2019-07",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2019-08",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2019-09",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_stack_pullback H4",
+"ichimoku H4"
+]
+},
+{
+"month": "2019-10",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_stack_pullback H4"
+]
+},
+{
+"month": "2019-11",
+"active": [
+"atr_breakout H4"
+]
+},
+{
+"month": "2019-12",
+"active": [
+"atr_breakout H4",
+"bos_choch H4"
+]
+},
+{
+"month": "2020-01",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ichimoku H4"
+]
+},
+{
+"month": "2020-02",
+"active": [
+"atr_breakout H4",
+"bos_choch H4"
+]
+},
+{
+"month": "2020-03",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ichimoku H4"
+]
+},
+{
+"month": "2020-04",
+"active": [
+"atr_breakout H4",
+"ema_stack_pullback H4",
+"ichimoku H4"
+]
+},
+{
+"month": "2020-05",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_stack_pullback H4",
+"ichimoku H4"
+]
+},
+{
+"month": "2020-06",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4"
+]
+},
+{
+"month": "2020-07",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4"
+]
+},
+{
+"month": "2020-08",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2020-09",
+"active": [
+"atr_breakout H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4"
+]
+},
+{
+"month": "2020-10",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4"
+]
+},
+{
+"month": "2020-11",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4"
+]
+},
+{
+"month": "2020-12",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4"
+]
+},
+{
+"month": "2021-01",
+"active": [
+"atr_breakout H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4"
+]
+},
+{
+"month": "2021-02",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4"
+]
+},
+{
+"month": "2021-03",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4"
+]
+},
+{
+"month": "2021-04",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4"
+]
+},
+{
+"month": "2021-05",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4"
+]
+},
+{
+"month": "2021-06",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4"
+]
+},
+{
+"month": "2021-07",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4"
+]
+},
+{
+"month": "2021-08",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4"
+]
+},
+{
+"month": "2021-09",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2021-10",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2021-11",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2021-12",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2022-01",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2022-02",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4"
+]
+},
+{
+"month": "2022-03",
+"active": [
+"atr_breakout H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2022-04",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2022-05",
+"active": [
+"atr_breakout H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2022-06",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2022-07",
+"active": [
+"atr_breakout H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4"
+]
+},
+{
+"month": "2022-08",
+"active": [
+"atr_breakout H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2022-09",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2022-10",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2022-11",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2022-12",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2023-01",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2023-02",
+"active": [
+"atr_breakout H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2023-03",
+"active": [
+"atr_breakout H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2023-04",
+"active": [
+"atr_breakout H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2023-05",
+"active": [
+"atr_breakout H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2023-06",
+"active": [
+"atr_breakout H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2023-07",
+"active": [
+"atr_breakout H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2023-08",
+"active": [
+"atr_breakout H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2023-09",
+"active": [
+"atr_breakout H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2023-10",
+"active": [
+"atr_breakout H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2023-11",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2023-12",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2024-01",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2024-02",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2024-03",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2024-04",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2024-05",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2024-06",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2024-07",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2024-08",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2024-09",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2024-10",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2024-11",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2024-12",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"simple_momentum H4"
+]
+},
+{
+"month": "2025-01",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"simple_momentum H4",
+"triangle_breakout H1"
+]
+},
+{
+"month": "2025-02",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"simple_momentum H4",
+"triangle_breakout H1"
+]
+},
+{
+"month": "2025-03",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"simple_momentum H4",
+"triangle_breakout H1"
+]
+},
+{
+"month": "2025-04",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"simple_momentum H4",
+"triangle_breakout H1"
+]
+},
+{
+"month": "2025-05",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4",
+"triangle_breakout H1"
+]
+},
+{
+"month": "2025-06",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"simple_momentum H4",
+"triangle_breakout H1"
+]
+},
+{
+"month": "2025-07",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4",
+"triangle_breakout H1"
+]
+},
+{
+"month": "2025-08",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4",
+"triangle_breakout H1"
+]
+},
+{
+"month": "2025-09",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4",
+"triangle_breakout H1"
+]
+},
+{
+"month": "2025-10",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4",
+"triangle_breakout H1"
+]
+},
+{
+"month": "2025-11",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4",
+"triangle_breakout H1"
+]
+},
+{
+"month": "2025-12",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4",
+"triangle_breakout H1"
+]
+},
+{
+"month": "2026-01",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4",
+"triangle_breakout H1"
+]
+},
+{
+"month": "2026-02",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4",
+"triangle_breakout H1"
+]
+},
+{
+"month": "2026-03",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4",
+"triangle_breakout H1"
+]
+},
+{
+"month": "2026-04",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4",
+"triangle_breakout H1"
+]
+},
+{
+"month": "2026-05",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4",
+"triangle_breakout H1"
+]
+},
+{
+"month": "2026-06",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4",
+"triangle_breakout H1"
+]
+},
+{
+"month": "2026-07",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4",
+"triangle_breakout H1"
+]
+},
+{
+"month": "2026-08",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4",
+"triangle_breakout H1"
+]
+},
+{
+"month": "2026-09",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"dual_thrust M15",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4",
+"triangle_breakout H1"
+]
+},
+{
+"month": "2026-10",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"dual_thrust M15",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4",
+"triangle_breakout H1"
+]
+},
+{
+"month": "2026-11",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"dual_thrust M15",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4",
+"triangle_breakout H1"
+]
+},
+{
+"month": "2026-12",
+"active": [
+"atr_breakout H4",
+"bos_choch H4",
+"dual_thrust M15",
+"ema_pullback H4",
+"ema_stack_pullback H4",
+"ichimoku H4",
+"simple_momentum H4",
+"triangle_breakout H1"
+]
+}
+]

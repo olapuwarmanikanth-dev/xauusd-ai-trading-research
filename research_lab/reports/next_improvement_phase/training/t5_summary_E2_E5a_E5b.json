@@ -1,0 +1,68 @@
+[
+ {
+  "experiment": "E2_corrected_execution",
+  "trades": 745,
+  "orig_recorded_pnl": 36.04,
+  "orig_resim_pnl": 408.43,
+  "orig_reason_match_%": 98.4,
+  "SL_losers": 432,
+  "SL_losers_mfe_R_reached_%": {
+   ">= 0.25R": 63.0,
+   ">= 0.5R": 42.8,
+   ">= 0.75R": 26.9,
+   ">= 1.0R": 17.1,
+   ">= 1.5R": 5.3
+  },
+  "SL_losers_mfe_usd_reached_%": {
+   ">= $3": 69.7,
+   ">= $5": 57.9,
+   ">= $9": 41.0,
+   ">= $15": 25.2
+  },
+  "best_rule_on_train": "TRAIL1.5"
+ },
+ {
+  "experiment": "E5a_regime_align",
+  "trades": 515,
+  "orig_recorded_pnl": 2674.43,
+  "orig_resim_pnl": 2977.5,
+  "orig_reason_match_%": 99.2,
+  "SL_losers": 300,
+  "SL_losers_mfe_R_reached_%": {
+   ">= 0.25R": 65.3,
+   ">= 0.5R": 46.0,
+   ">= 0.75R": 30.7,
+   ">= 1.0R": 20.0,
+   ">= 1.5R": 9.7
+  },
+  "SL_losers_mfe_usd_reached_%": {
+   ">= $3": 75.7,
+   ">= $5": 61.3,
+   ">= $9": 42.7,
+   ">= $15": 24.7
+  },
+  "best_rule_on_train": "BE0.5_TP1.5"
+ },
+ {
+  "experiment": "E5b_regime_cells",
+  "trades": 660,
+  "orig_recorded_pnl": 2381.02,
+  "orig_resim_pnl": 2712.65,
+  "orig_reason_match_%": 99.1,
+  "SL_losers": 373,
+  "SL_losers_mfe_R_reached_%": {
+   ">= 0.25R": 63.0,
+   ">= 0.5R": 42.1,
+   ">= 0.75R": 26.5,
+   ">= 1.0R": 16.6,
+   ">= 1.5R": 6.2
+  },
+  "SL_losers_mfe_usd_reached_%": {
+   ">= $3": 71.6,
+   ">= $5": 58.7,
+   ">= $9": 39.1,
+   ">= $15": 24.1
+  },
+  "best_rule_on_train": "TRAIL1.5"
+ }
+]

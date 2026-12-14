@@ -1,0 +1,2 @@
+strategy,trades,wins,losses,win_rate,net_usd,gross_profit,gross_loss,profit_factor,avg_win,avg_loss,exp_usd,exp_r,max_dd_usd_closed
+dual_thrust H1,1,0,1,0.0,-2.07,0.0,-2.07,0.0,,-2.07,-2.07,-1.051,2.07

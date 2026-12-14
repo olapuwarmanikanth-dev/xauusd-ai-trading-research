@@ -1,0 +1,153 @@
+{
+ "prereg_sha256": "c7cbd9d5a9cd101cabc9c9dc0d81f8f329cbe192797b0bcf02d799490e5ee347",
+ "universes": {
+  "ROBUST4": {
+   "P1": {
+    "n": 2349,
+    "flagged": 502,
+    "flagged_pct": 21.4,
+    "mean_r_flagged": 0.2077,
+    "mean_r_unflagged": 0.159,
+    "welch_t": 0.62,
+    "p_one_sided": 0.7308,
+    "BASE": {
+     "net": 8589.89,
+     "taken": 443,
+     "max_dd_pct": 13.04,
+     "latched": false
+    },
+    "HALF": {
+     "net": 7356.29,
+     "taken": 443,
+     "max_dd_pct": 12.52,
+     "latched": false
+    }
+   },
+   "P2": {
+    "n": 3487,
+    "flagged": 849,
+    "flagged_pct": 24.3,
+    "mean_r_flagged": 0.1968,
+    "mean_r_unflagged": 0.1804,
+    "welch_t": 0.29,
+    "p_one_sided": 0.6134,
+    "BASE": {
+     "net": 5340.76,
+     "taken": 617,
+     "max_dd_pct": 13.15,
+     "latched": false
+    },
+    "HALF": {
+     "net": 4968.62,
+     "taken": 611,
+     "max_dd_pct": 13.09,
+     "latched": false
+    }
+   },
+   "FULL": {
+    "n": 5836,
+    "flagged": 1351,
+    "flagged_pct": 23.1,
+    "mean_r_flagged": 0.2008,
+    "mean_r_unflagged": 0.1716,
+    "welch_t": 0.63,
+    "p_one_sided": 0.7364,
+    "BASE": {
+     "net": 20097.35,
+     "taken": 1061,
+     "max_dd_pct": 14.85,
+     "latched": false
+    },
+    "HALF": {
+     "net": 14764.79,
+     "taken": 1062,
+     "max_dd_pct": 14.59,
+     "latched": false
+    },
+    "placebo_p95_net": 21129.57,
+    "placebo_mean_net": 12988.54,
+    "p_vs_placebo": 0.5325
+   },
+   "verdict": {
+    "test1": false,
+    "test2": false,
+    "PASS": false
+   }
+  },
+  "E6": {
+   "P1": {
+    "n": 2063,
+    "flagged": 385,
+    "flagged_pct": 18.7,
+    "mean_r_flagged": -0.1042,
+    "mean_r_unflagged": 0.1514,
+    "welch_t": -2.97,
+    "p_one_sided": 0.0015,
+    "BASE": {
+     "net": 3351.28,
+     "taken": 399,
+     "max_dd_pct": 15.09,
+     "latched": true
+    },
+    "HALF": {
+     "net": 4868.99,
+     "taken": 434,
+     "max_dd_pct": 14.16,
+     "latched": false
+    }
+   },
+   "P2": {
+    "n": 3277,
+    "flagged": 743,
+    "flagged_pct": 22.7,
+    "mean_r_flagged": 0.3084,
+    "mean_r_unflagged": 0.248,
+    "welch_t": 0.86,
+    "p_one_sided": 0.8046,
+    "BASE": {
+     "net": 2820.94,
+     "taken": 226,
+     "max_dd_pct": 15.32,
+     "latched": true
+    },
+    "HALF": {
+     "net": -27.97,
+     "taken": 124,
+     "max_dd_pct": 15.26,
+     "latched": true
+    }
+   },
+   "FULL": {
+    "n": 5340,
+    "flagged": 1128,
+    "flagged_pct": 21.1,
+    "mean_r_flagged": 0.1675,
+    "mean_r_unflagged": 0.2095,
+    "welch_t": -0.76,
+    "p_one_sided": 0.223,
+    "BASE": {
+     "net": 3351.28,
+     "taken": 399,
+     "max_dd_pct": 15.09,
+     "latched": true
+    },
+    "HALF": {
+     "net": 4842.56,
+     "taken": 558,
+     "max_dd_pct": 15.51,
+     "latched": true
+    },
+    "placebo_p95_net": 10259.4,
+    "placebo_mean_net": 5884.53,
+    "p_vs_placebo": 0.6873
+   },
+   "verdict": {
+    "test1": false,
+    "test2": false,
+    "PASS": false
+   }
+  }
+ },
+ "DECISION": "REJECTED",
+ "seconds": 33
+}

@@ -1,0 +1,223 @@
+{
+ "pattern": "REGIME_TRANSITION",
+ "registered_utc": "2026-12-01 (demo)",
+ "forward_bucket": 1,
+ "solutions": {
+  "SKIP_WHEN": {
+   "status": "REJECTED",
+   "failed": [
+    "1_delta_pos_train_val_oos",
+    "2_holm_p_lt_0.05",
+    "3_random_benchmark_95",
+    "4_never_seen_delta_ge_0",
+    "5_cost_stress_delta_pos",
+    "6_portfolio_dd_not_worse"
+   ],
+   "p_raw": 1.0,
+   "p_bonferroni": 1.0,
+   "forward_mean_delta": 0.1105,
+   "opportunity_cost": {
+    "winners_rejected": 585,
+    "winner_R_rejected": 1300.64,
+    "R_lost_on_winners": 1300.64,
+    "R_saved_on_losers": 934.98
+   },
+   "by_period": {
+    "never_seen": {
+     "n": 2067,
+     "mean_delta": -0.0482,
+     "base_R": 236.31,
+     "variant_R": 136.62
+    },
+    "train": {
+     "n": 2089,
+     "mean_delta": -0.0732,
+     "base_R": 459.44,
+     "variant_R": 306.6
+    },
+    "validation": {
+     "n": 476,
+     "mean_delta": -0.1325,
+     "base_R": 127.94,
+     "variant_R": 64.87
+    },
+    "oos": {
+     "n": 507,
+     "mean_delta": -0.1068,
+     "base_R": 248.11,
+     "variant_R": 193.96
+    },
+    "forward": {
+     "n": 37,
+     "mean_delta": 0.1105,
+     "base_R": 13.89,
+     "variant_R": 17.98
+    }
+   },
+   "random_pct": 0.304,
+   "stress_mean_delta": -0.1153,
+   "decision": "REJECT"
+  },
+  "HALF_SIZE_WHEN": {
+   "status": "REJECTED",
+   "failed": [
+    "1_delta_pos_train_val_oos",
+    "2_holm_p_lt_0.05",
+    "4_never_seen_delta_ge_0",
+    "5_cost_stress_delta_pos",
+    "6_portfolio_dd_not_worse"
+   ],
+   "p_raw": 1.0,
+   "p_bonferroni": 1.0,
+   "forward_mean_delta": 0.0553,
+   "opportunity_cost": {
+    "winners_rejected": 0,
+    "winner_R_rejected": 0.0,
+    "R_lost_on_winners": 650.32,
+    "R_saved_on_losers": 467.49
+   },
+   "by_period": {
+    "never_seen": {
+     "n": 2067,
+     "mean_delta": -0.0241,
+     "base_R": 236.31,
+     "variant_R": 186.47
+    },
+    "train": {
+     "n": 2089,
+     "mean_delta": -0.0366,
+     "base_R": 459.44,
+     "variant_R": 383.02
+    },
+    "validation": {
+     "n": 476,
+     "mean_delta": -0.0663,
+     "base_R": 127.94,
+     "variant_R": 96.41
+    },
+    "oos": {
+     "n": 507,
+     "mean_delta": -0.0534,
+     "base_R": 248.11,
+     "variant_R": 221.03
+    },
+    "forward": {
+     "n": 37,
+     "mean_delta": 0.0553,
+     "base_R": 13.89,
+     "variant_R": 15.93
+    }
+   },
+   "random_pct": null,
+   "stress_mean_delta": -0.0577,
+   "decision": "REJECT"
+  },
+  "DELAY_WHEN": {
+   "status": "REJECTED",
+   "failed": [
+    "2_holm_p_lt_0.05",
+    "4_never_seen_delta_ge_0",
+    "6_portfolio_dd_not_worse"
+   ],
+   "p_raw": 0.0282,
+   "p_bonferroni": 0.282,
+   "forward_mean_delta": 0.0183,
+   "opportunity_cost": {
+    "winners_rejected": 0,
+    "winner_R_rejected": 0.0,
+    "R_lost_on_winners": 274.65,
+    "R_saved_on_losers": 104.55
+   },
+   "by_period": {
+    "never_seen": {
+     "n": 2067,
+     "mean_delta": -0.0181,
+     "base_R": 236.31,
+     "variant_R": 198.95
+    },
+    "train": {
+     "n": 2089,
+     "mean_delta": 0.0151,
+     "base_R": 459.44,
+     "variant_R": 491.03
+    },
+    "validation": {
+     "n": 476,
+     "mean_delta": 0.0121,
+     "base_R": 127.94,
+     "variant_R": 133.7
+    },
+    "oos": {
+     "n": 507,
+     "mean_delta": 0.0993,
+     "base_R": 248.11,
+     "variant_R": 298.44
+    },
+    "forward": {
+     "n": 37,
+     "mean_delta": 0.0183,
+     "base_R": 13.89,
+     "variant_R": 14.56
+    }
+   },
+   "random_pct": null,
+   "stress_mean_delta": 0.0499,
+   "decision": "REJECT"
+  },
+  "BE_WHEN": {
+   "status": "REJECTED",
+   "failed": [
+    "1_delta_pos_train_val_oos",
+    "2_holm_p_lt_0.05",
+    "4_never_seen_delta_ge_0",
+    "5_cost_stress_delta_pos",
+    "6_portfolio_dd_not_worse"
+   ],
+   "p_raw": 0.9745,
+   "p_bonferroni": 1.0,
+   "forward_mean_delta": 0.0069,
+   "opportunity_cost": {
+    "winners_rejected": 0,
+    "winner_R_rejected": 0.0,
+    "R_lost_on_winners": 317.05,
+    "R_saved_on_losers": 228.97
+   },
+   "by_period": {
+    "never_seen": {
+     "n": 2067,
+     "mean_delta": -0.0092,
+     "base_R": 236.31,
+     "variant_R": 217.28
+    },
+    "train": {
+     "n": 2089,
+     "mean_delta": -0.0212,
+     "base_R": 459.44,
+     "variant_R": 415.22
+    },
+    "validation": {
+     "n": 476,
+     "mean_delta": -0.0426,
+     "base_R": 127.94,
+     "variant_R": 107.67
+    },
+    "oos": {
+     "n": 507,
+     "mean_delta": -0.0095,
+     "base_R": 248.11,
+     "variant_R": 243.3
+    },
+    "forward": {
+     "n": 37,
+     "mean_delta": 0.0069,
+     "base_R": 13.89,
+     "variant_R": 14.14
+    }
+   },
+   "random_pct": null,
+   "stress_mean_delta": -0.0156,
+   "decision": "REJECT"
+  }
+ },
+ "demo": "forced research on a WATCH pattern; not triggered by the pipeline"
+}

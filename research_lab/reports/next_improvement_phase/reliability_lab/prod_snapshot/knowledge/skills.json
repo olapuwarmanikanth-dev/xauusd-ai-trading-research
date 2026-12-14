@@ -1,0 +1,413 @@
+[
+ {
+  "level": 1,
+  "skill": "Instrument & costs",
+  "what": "XAUUSD 100 oz/lot, $0.01 point, spread, slippage, swap, gaps, broker EET time",
+  "families": [],
+  "missing": [],
+  "optimised_cells": "-",
+  "validated_families": 0,
+  "passed": [],
+  "gap": null,
+  "status": "BUILT"
+ },
+ {
+  "level": 1,
+  "skill": "Order types & fills",
+  "what": "market / stop / limit, fill on next tick, SL-first in an ambiguous bar",
+  "families": [],
+  "missing": [],
+  "optimised_cells": "-",
+  "validated_families": 0,
+  "passed": [],
+  "gap": null,
+  "status": "BUILT"
+ },
+ {
+  "level": 1,
+  "skill": "Sessions",
+  "what": "Asia / London / New York, overlaps, rollover, weekend gap",
+  "families": [
+   "asian_range_breakout",
+   "london_breakout",
+   "ny_breakout",
+   "orb_ny"
+  ],
+  "missing": [],
+  "optimised_cells": "12/12",
+  "validated_families": 4,
+  "passed": [],
+  "gap": null,
+  "status": "LEARNED (tested, no edge yet)"
+ },
+ {
+  "level": 2,
+  "skill": "Candles & price action",
+  "what": "body / wick, rejection, engulfing, pin bar, inside bar, Heikin Ashi",
+  "families": [
+   "candle_patterns",
+   "hammer_reversal",
+   "inside_bar",
+   "heikin_ashi",
+   "ema_ha_cross"
+  ],
+  "missing": [],
+  "optimised_cells": "15/15",
+  "validated_families": 5,
+  "passed": [],
+  "gap": null,
+  "status": "LEARNED (tested, no edge yet)"
+ },
+ {
+  "level": 3,
+  "skill": "Market structure",
+  "what": "swings, HH/HL - LH/LL, BOS, CHOCH, ranges",
+  "families": [
+   "bos_choch",
+   "bos_continuation"
+  ],
+  "missing": [],
+  "optimised_cells": "6/6",
+  "validated_families": 2,
+  "passed": [],
+  "gap": null,
+  "status": "LEARNED (tested, no edge yet)"
+ },
+ {
+  "level": 3,
+  "skill": "Trend",
+  "what": "trend definition, pullbacks, trend strength (ADX), trend following",
+  "families": [
+   "ema_cross",
+   "ema_pullback",
+   "ema_stack_pullback",
+   "trend_rider",
+   "adx_dmi",
+   "adx_momentum",
+   "donchian_breakout",
+   "supertrend"
+  ],
+  "missing": [],
+  "optimised_cells": "24/24",
+  "validated_families": 8,
+  "passed": [],
+  "gap": null,
+  "status": "LEARNED (tested, no edge yet)"
+ },
+ {
+  "level": 4,
+  "skill": "Support & resistance",
+  "what": "horizontal S/R, zones, flips, supply / demand",
+  "families": [
+   "sr_bounce",
+   "sr_break_retest"
+  ],
+  "missing": [],
+  "optimised_cells": "6/6",
+  "validated_families": 2,
+  "passed": [],
+  "gap": null,
+  "status": "LEARNED (tested, no edge yet)"
+ },
+ {
+  "level": 4,
+  "skill": "Key levels",
+  "what": "PDH/PDL, weekly high/low, round numbers, pivots",
+  "families": [
+   "round_numbers",
+   "pivot_points",
+   "topdown_confluence"
+  ],
+  "missing": [],
+  "optimised_cells": "9/9",
+  "validated_families": 3,
+  "passed": [],
+  "gap": null,
+  "status": "LEARNED (tested, no edge yet)"
+ },
+ {
+  "level": 4,
+  "skill": "Fibonacci",
+  "what": "retracements 38.2-78.6, OTE, extensions",
+  "families": [
+   "ote_fib"
+  ],
+  "missing": [],
+  "optimised_cells": "3/3",
+  "validated_families": 1,
+  "passed": [],
+  "gap": null,
+  "status": "LEARNED (tested, no edge yet)"
+ },
+ {
+  "level": 4,
+  "skill": "Trendlines & channels",
+  "what": "two-touch lines, channel breaks, retests",
+  "families": [
+   "trendline_break",
+   "donchian_breakout",
+   "keltner_breakout"
+  ],
+  "missing": [],
+  "optimised_cells": "9/9",
+  "validated_families": 3,
+  "passed": [],
+  "gap": null,
+  "status": "LEARNED (tested, no edge yet)"
+ },
+ {
+  "level": 5,
+  "skill": "Chart patterns",
+  "what": "double top/bottom, H&S, triangles, flags",
+  "families": [
+   "double_top_bottom",
+   "head_shoulders",
+   "triangle_breakout",
+   "flag_breakout"
+  ],
+  "missing": [],
+  "optimised_cells": "12/12",
+  "validated_families": 4,
+  "passed": [],
+  "gap": null,
+  "status": "LEARNED (tested, no edge yet)"
+ },
+ {
+  "level": 6,
+  "skill": "Moving averages",
+  "what": "EMA/SMA/HMA/KAMA, crosses, stacks, dynamic S/R",
+  "families": [
+   "ema_cross",
+   "hull_ma",
+   "kama_cross",
+   "multi_rsi"
+  ],
+  "missing": [],
+  "optimised_cells": "12/12",
+  "validated_families": 4,
+  "passed": [],
+  "gap": null,
+  "status": "LEARNED (tested, no edge yet)"
+ },
+ {
+  "level": 6,
+  "skill": "Momentum oscillators",
+  "what": "RSI, Stochastic, CCI, Williams %R, MFI, CMO, Fisher, RVI, DeMarker, divergence",
+  "families": [
+   "rsi_reversion",
+   "stochastic",
+   "williams_r",
+   "cmc_winner",
+   "swing_cci_rsi",
+   "fisher_transform",
+   "rvi",
+   "demarker",
+   "rsi_divergence",
+   "connors_rsi2"
+  ],
+  "missing": [],
+  "optimised_cells": "30/30",
+  "validated_families": 10,
+  "passed": [],
+  "gap": null,
+  "status": "LEARNED (tested, no edge yet)"
+ },
+ {
+  "level": 6,
+  "skill": "Volatility tools",
+  "what": "ATR, Bollinger, Keltner, squeeze, z-score",
+  "families": [
+   "atr_breakout",
+   "bollinger_breakout",
+   "bollinger_reversion",
+   "squeeze_breakout",
+   "zscore_reversion",
+   "keltner_breakout"
+  ],
+  "missing": [],
+  "optimised_cells": "18/18",
+  "validated_families": 6,
+  "passed": [],
+  "gap": null,
+  "status": "LEARNED (tested, no edge yet)"
+ },
+ {
+  "level": 6,
+  "skill": "Volume",
+  "what": "tick volume, OBV, force index, volume spikes",
+  "families": [
+   "obv_trend",
+   "force_index",
+   "vwap_bands",
+   "vwap_bands_trend",
+   "volume_profile",
+   "volume_profile_accept"
+  ],
+  "missing": [],
+  "optimised_cells": "18/18",
+  "validated_families": 6,
+  "passed": [],
+  "gap": null,
+  "status": "LEARNED (tested, no edge yet)"
+ },
+ {
+  "level": 7,
+  "skill": "Smart money (ICT/SMC)",
+  "what": "liquidity pools, sweeps, FVG, order blocks, premium/discount, PO3, silver bullet",
+  "families": [
+   "liquidity_sweep",
+   "fvg_retest",
+   "order_block",
+   "power_of_3",
+   "silver_bullet",
+   "ote_fib"
+  ],
+  "missing": [],
+  "optimised_cells": "18/18",
+  "validated_families": 6,
+  "passed": [],
+  "gap": null,
+  "status": "LEARNED (tested, no edge yet)"
+ },
+ {
+  "level": 7,
+  "skill": "Wyckoff",
+  "what": "accumulation / distribution, spring, upthrust",
+  "families": [
+   "wyckoff_spring"
+  ],
+  "missing": [],
+  "optimised_cells": "3/3",
+  "validated_families": 1,
+  "passed": [],
+  "gap": null,
+  "status": "LEARNED (tested, no edge yet)"
+ },
+ {
+  "level": 8,
+  "skill": "Multi-timeframe & confluence",
+  "what": "HTF bias -> LTF entry, confluence zones, top-down analysis",
+  "families": [
+   "topdown_confluence"
+  ],
+  "missing": [],
+  "optimised_cells": "3/3",
+  "validated_families": 1,
+  "passed": [],
+  "gap": null,
+  "status": "LEARNED (tested, no edge yet)"
+ },
+ {
+  "level": 9,
+  "skill": "Macro & news",
+  "what": "Fed, CPI, NFP, DXY, real yields, risk-off flows",
+  "families": [
+   "nfp_breakout"
+  ],
+  "missing": [],
+  "optimised_cells": "3/3",
+  "validated_families": 1,
+  "passed": [],
+  "gap": "CPI release dates missing (bls.gov refuses automated clients); FOMC / NFP / yields / COT / DXY in place",
+  "status": "GAP"
+ },
+ {
+  "level": 9,
+  "skill": "Seasonality",
+  "what": "day-of-week, Monday gap, month effects",
+  "families": [
+   "dow_seasonal",
+   "monday_gap_fade"
+  ],
+  "missing": [],
+  "optimised_cells": "6/6",
+  "validated_families": 2,
+  "passed": [],
+  "gap": null,
+  "status": "LEARNED (tested, no edge yet)"
+ },
+ {
+  "level": 10,
+  "skill": "Risk management",
+  "what": "1 % risk, ATR / structure stops, RR, max drawdown, no martingale / averaging",
+  "families": [],
+  "missing": [],
+  "optimised_cells": "-",
+  "validated_families": 0,
+  "passed": [],
+  "gap": null,
+  "status": "BUILT"
+ },
+ {
+  "level": 11,
+  "skill": "Trade management",
+  "what": "trailing stops, breakeven, partial exits, time exits",
+  "families": [],
+  "missing": [],
+  "optimised_cells": "-",
+  "validated_families": 0,
+  "passed": [],
+  "gap": null,
+  "status": "BUILT"
+ },
+ {
+  "level": 12,
+  "skill": "Scenario planning",
+  "what": "if-then plans, invalidation, no-trade decisions",
+  "families": [],
+  "missing": [],
+  "optimised_cells": "-",
+  "validated_families": 0,
+  "passed": [],
+  "gap": null,
+  "status": "BUILT"
+ },
+ {
+  "level": 13,
+  "skill": "Research science",
+  "what": "no look-ahead, costs, train/validation/OOS, walk-forward, Monte Carlo, stability",
+  "families": [],
+  "missing": [],
+  "optimised_cells": "-",
+  "validated_families": 0,
+  "passed": [],
+  "gap": null,
+  "status": "BUILT"
+ },
+ {
+  "level": 13,
+  "skill": "Regime awareness",
+  "what": "trend / range / volatility regimes, what works where",
+  "families": [],
+  "missing": [],
+  "optimised_cells": "-",
+  "validated_families": 0,
+  "passed": [],
+  "gap": null,
+  "status": "BUILT"
+ },
+ {
+  "level": 13,
+  "skill": "Lucky-winner control",
+  "what": "multiple testing: deflated Sharpe, random-entry benchmark, clean forward holdout",
+  "families": [],
+  "missing": [],
+  "optimised_cells": "-",
+  "validated_families": 0,
+  "passed": [],
+  "gap": null,
+  "status": "BUILT"
+ },
+ {
+  "level": 14,
+  "skill": "Psychology & discipline",
+  "what": "patience, no revenge trading, rules over feelings",
+  "families": [],
+  "missing": [],
+  "optimised_cells": "-",
+  "validated_families": 0,
+  "passed": [],
+  "gap": null,
+  "status": "BUILT"
+ }
+]

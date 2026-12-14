@@ -1,0 +1,2 @@
+id,ts_utc,action,strategy,confidence,wait,why,type,client_id,side,planned_entry,fill,pnl_usd
+16.0,2014-02-04 06:01:00+00:00,WAIT,,,"[""C10 risk engine: account_dd_stop_latched, consecutive_losses_pause""]","C10 risk engine: account_dd_stop_latched, consecutive_losses_pause",risk_engine_pre_trade,,,,,0.0

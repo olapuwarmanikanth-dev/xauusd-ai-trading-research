@@ -1,0 +1,29 @@
+{
+ "vol_counts": {
+  "low": 828,
+  "high": 632,
+  "mid": 601
+ },
+ "expR_by_vol": {
+  "high": -0.051,
+  "low": 0.237,
+  "mid": 0.124
+ },
+ "BASE": {
+  "trades": 451,
+  "final": 1202.44,
+  "pf": 1.171,
+  "closed_max_dd%": 27.1,
+  "min_closed_equity": 425.38,
+  "years_positive": "6/10"
+ },
+ "V_SKIP_HIGH": {
+  "trades": 336,
+  "final": 1110.06,
+  "pf": 1.234,
+  "closed_max_dd%": 19.4,
+  "min_closed_equity": 463.74,
+  "years_positive": "6/10"
+ },
+ "PASS": false
+}

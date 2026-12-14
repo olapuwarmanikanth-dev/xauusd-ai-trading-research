@@ -1,0 +1,126 @@
+{
+ "passed": 17,
+ "total": 17,
+ "production_snapshot": {
+  "verdict": "OK",
+  "seconds": 0.56,
+  "mb": 14.9,
+  "path": "<HOME>\\AppData\\Local\\Temp\\snap_prod__et93y1z\\20261209T193820934Z",
+  "freshness": {
+   "last_m1": "2026-12-09 19:36:00+00:00",
+   "market_minutes_old": 15,
+   "limit": 180,
+   "fresh": true
+  }
+ },
+ "results": [
+  {
+   "id": "X1",
+   "test": "ORIGINAL reader (plain open) blocks production's atomic_write_table (risk reproduced)",
+   "result": "PASS",
+   "detail": "PermissionError winerror=32"
+  },
+  {
+   "id": "X2",
+   "test": "FIX: share-delete reader - production's atomic_write_table succeeds mid-read; the changed file is re-read (stability check) and the snapshot is valid",
+   "result": "PASS",
+   "detail": "prod_write=True verdict=OK reasons=[]"
+  },
+  {
+   "id": "X2b",
+   "test": "LIMITATION (documented): a single-step os.replace(tmp, dest) onto an open dest is still refused by Windows; production does not use it (dest->.prev, then tmp->dest), and the read window is milliseconds",
+   "result": "PASS",
+   "detail": "blocked"
+  },
+  {
+   "id": "X3",
+   "test": "fresh complete source -> OK; manifest has source, creation time, hashes, completeness, freshness",
+   "result": "PASS",
+   "detail": "verdict=OK files=5"
+  },
+  {
+   "id": "X4",
+   "test": "snapshot files are read-only (write attempt refused)",
+   "result": "PASS",
+   "detail": "ro=True wrote=False"
+  },
+  {
+   "id": "X5",
+   "test": "tampering after sealing is detected by re-hash",
+   "result": "PASS",
+   "detail": "before={'ok': True, 'changed': [], 'files': 5} after={'ok': False, 'changed': ['M1/year=2026/part.parquet'], 'files': 5}"
+  },
+  {
+   "id": "X6",
+   "test": "edited manifest is rejected (MANIFEST.sha256 mismatch)",
+   "result": "PASS",
+   "detail": true
+  },
+  {
+   "id": "X7",
+   "test": "timestamped folders are distinct; unchanged files are hard-linked (no extra disk)",
+   "result": "PASS",
+   "detail": "linked 5/5"
+  },
+  {
+   "id": "X9",
+   "test": "weekday, last M1 2 days old -> WAIT STALE",
+   "result": "PASS",
+   "detail": "verdict=WAIT reasons=['STALE: last M1 2026-12-06 15:00:00+00:00, 210 market minutes old (limit 180)']"
+  },
+  {
+   "id": "X10",
+   "test": "weekend: last M1 Fri 20:59, now Sun 12:00 -> still fresh (OK)",
+   "result": "PASS",
+   "detail": "verdict=OK reasons=[]"
+  },
+  {
+   "id": "X11",
+   "test": "required TF H4 missing -> WAIT incomplete",
+   "result": "PASS",
+   "detail": "verdict=WAIT reasons=['H4: no year files >= 2025', 'H4: missing or unreadable']"
+  },
+  {
+   "id": "X12",
+   "test": "H4 lags M1 by 2 days (half-updated set) -> WAIT incomplete",
+   "result": "PASS",
+   "detail": "verdict=WAIT reasons=['H4: last bar 2026-12-06 12:00:00+00:00 lags M1 2026-12-08 15:00:00+00:00 by 3060 min (incomplete update)']"
+  },
+  {
+   "id": "X13",
+   "test": "corrupted source file -> WAIT (never silently used)",
+   "result": "PASS",
+   "detail": [
+    "H1/year=2026/part.parquet: unreadable OSError",
+    "H1: missing or unreadable"
+   ]
+  },
+  {
+   "id": "X14",
+   "test": "source changing during every read (3 tries) -> WAIT, never a torn copy",
+   "result": "PASS",
+   "detail": [
+    "M1/year=2026/part.parquet: source kept changing / vanished during read",
+    "M15/year=2026/part.parquet: source kept changing / vanished during read"
+   ]
+  },
+  {
+   "id": "X15",
+   "test": "shadow forward with a stale snapshot -> WAIT recorded with reason, no trades computed",
+   "result": "PASS",
+   "detail": "action=WAIT reason=data snapshot not usable: STALE: last M1 2026-12-01 15:00:00+00:00, 210 market minutes old (limit 180) rc=0 "
+  },
+  {
+   "id": "X8",
+   "test": "real production snapshot: no file created in production; verdict recorded",
+   "result": "PASS",
+   "detail": "verdict=OK reasons=[] files=10 s=0.56 new_in_prod=[] changed_by_feed=[]"
+  },
+  {
+   "id": "X8b",
+   "test": "snapshot bytes are identical to production (sha256) for every file not rewritten since",
+   "result": "PASS",
+   "detail": "10/10"
+  }
+ ]
+}

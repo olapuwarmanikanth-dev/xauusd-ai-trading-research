@@ -1,0 +1,2 @@
+client_id,agent_reason,engine_reason,agent_entry,engine_entry,agent_exit,engine_exit,agent_price_pnl,engine_price_pnl,anchored_benchmark_pnl,exit_match
+xr-paper-10239,SL,SL,1282.85,1282.85,1284.92,1284.92,-2.07,-2.07,-2.12,True

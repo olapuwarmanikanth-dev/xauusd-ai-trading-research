@@ -1,0 +1,214 @@
+2004 {'W2_EDGE': 0, 'W2_2R': 0, 'W3_E20': 2, 'W3_E50': 0, 'W4_2R': 0}
+2005 {'W2_EDGE': 1, 'W2_2R': 1, 'W3_E20': 4, 'W3_E50': 6, 'W4_2R': 0}
+2006 {'W2_EDGE': 22, 'W2_2R': 22, 'W3_E20': 25, 'W3_E50': 23, 'W4_2R': 0}
+2007 {'W2_EDGE': 52, 'W2_2R': 52, 'W3_E20': 38, 'W3_E50': 36, 'W4_2R': 0}
+2008 {'W2_EDGE': 165, 'W2_2R': 165, 'W3_E20': 89, 'W3_E50': 69, 'W4_2R': 0}
+2009 {'W2_EDGE': 296, 'W2_2R': 295, 'W3_E20': 135, 'W3_E50': 110, 'W4_2R': 0}
+2010 {'W2_EDGE': 407, 'W2_2R': 403, 'W3_E20': 177, 'W3_E50': 138, 'W4_2R': 0}
+2011 {'W2_EDGE': 555, 'W2_2R': 544, 'W3_E20': 286, 'W3_E50': 216, 'W4_2R': 0}
+2012 {'W2_EDGE': 711, 'W2_2R': 691, 'W3_E20': 359, 'W3_E50': 272, 'W4_2R': 0}
+2013 {'W2_EDGE': 818, 'W2_2R': 795, 'W3_E20': 413, 'W3_E50': 320, 'W4_2R': 0}
+2014 {'W2_EDGE': 925, 'W2_2R': 898, 'W3_E20': 461, 'W3_E50': 359, 'W4_2R': 0}
+2015 {'W2_EDGE': 995, 'W2_2R': 967, 'W3_E20': 501, 'W3_E50': 384, 'W4_2R': 0}
+2016 {'W2_EDGE': 1099, 'W2_2R': 1067, 'W3_E20': 563, 'W3_E50': 428, 'W4_2R': 1}
+2017 {'W2_EDGE': 1137, 'W2_2R': 1105, 'W3_E20': 586, 'W3_E50': 446, 'W4_2R': 1}
+2018 {'W2_EDGE': 1160, 'W2_2R': 1127, 'W3_E20': 610, 'W3_E50': 462, 'W4_2R': 1}
+2019 {'W2_EDGE': 1226, 'W2_2R': 1191, 'W3_E20': 645, 'W3_E50': 486, 'W4_2R': 1}
+2020 {'W2_EDGE': 1377, 'W2_2R': 1336, 'W3_E20': 740, 'W3_E50': 561, 'W4_2R': 3}
+2021 {'W2_EDGE': 1531, 'W2_2R': 1486, 'W3_E20': 819, 'W3_E50': 617, 'W4_2R': 5}
+2022 {'W2_EDGE': 1690, 'W2_2R': 1640, 'W3_E20': 907, 'W3_E50': 688, 'W4_2R': 9}
+2023 {'W2_EDGE': 1836, 'W2_2R': 1783, 'W3_E20': 996, 'W3_E50': 749, 'W4_2R': 11}
+2024 {'W2_EDGE': 2011, 'W2_2R': 1951, 'W3_E20': 1101, 'W3_E50': 797, 'W4_2R': 12}
+2025 {'W2_EDGE': 2107, 'W2_2R': 2046, 'W3_E20': 1239, 'W3_E50': 889, 'W4_2R': 13}
+2026 {'W2_EDGE': 2111, 'W2_2R': 2050, 'W3_E20': 1363, 'W3_E50': 971, 'W4_2R': 14}
+{
+  "prereg_sha256": "e4b4c1305dee7e89cb86738825016109c4a322872285623a28466430b61814a7",
+  "W2_EDGE": {
+    "periods": {
+      "Discovery": {
+        "trades": 925,
+        "pf": 0.639,
+        "mean_r": -0.2284,
+        "total_r": -211.24,
+        "win": 0.366
+      },
+      "OOS": {
+        "trades": 885,
+        "pf": 0.803,
+        "mean_r": -0.1209,
+        "total_r": -107.01,
+        "win": 0.385
+      },
+      "Validation": {
+        "trades": 301,
+        "pf": 0.755,
+        "mean_r": -0.1411,
+        "total_r": -42.47,
+        "win": 0.422
+      }
+    },
+    "trades": 2111,
+    "full_pf": 0.723,
+    "full_total_r": -360.72,
+    "boot_p": 1.0,
+    "random_p95": -315.53,
+    "stress_pf": 0.513,
+    "holm_p": 1.0,
+    "checks": {
+      "pf_all_periods": false,
+      "holm": false,
+      "beats_random": false,
+      "stress": false
+    },
+    "verdict": "REJECTED"
+  },
+  "W2_2R": {
+    "periods": {
+      "Discovery": {
+        "trades": 898,
+        "pf": 0.739,
+        "mean_r": -0.187,
+        "total_r": -167.89,
+        "win": 0.28
+      },
+      "OOS": {
+        "trades": 859,
+        "pf": 0.769,
+        "mean_r": -0.1658,
+        "total_r": -142.46,
+        "win": 0.281
+      },
+      "Validation": {
+        "trades": 293,
+        "pf": 0.844,
+        "mean_r": -0.1069,
+        "total_r": -31.33,
+        "win": 0.307
+      }
+    },
+    "trades": 2050,
+    "full_pf": 0.766,
+    "full_total_r": -341.67,
+    "boot_p": 1.0,
+    "random_p95": -268.9,
+    "stress_pf": 0.586,
+    "holm_p": 1.0,
+    "checks": {
+      "pf_all_periods": false,
+      "holm": false,
+      "beats_random": false,
+      "stress": false
+    },
+    "verdict": "REJECTED"
+  },
+  "W3_E20": {
+    "periods": {
+      "Discovery": {
+        "trades": 461,
+        "pf": 0.706,
+        "mean_r": -0.2111,
+        "total_r": -97.3,
+        "win": 0.275
+      },
+      "OOS": {
+        "trades": 718,
+        "pf": 0.827,
+        "mean_r": -0.1205,
+        "total_r": -86.51,
+        "win": 0.299
+      },
+      "Validation": {
+        "trades": 184,
+        "pf": 0.777,
+        "mean_r": -0.1532,
+        "total_r": -28.2,
+        "win": 0.304
+      }
+    },
+    "trades": 1363,
+    "full_pf": 0.779,
+    "full_total_r": -212.01,
+    "boot_p": 1.0,
+    "random_p95": -126.97,
+    "stress_pf": 0.572,
+    "holm_p": 1.0,
+    "checks": {
+      "pf_all_periods": false,
+      "holm": false,
+      "beats_random": false,
+      "stress": false
+    },
+    "verdict": "REJECTED"
+  },
+  "W3_E50": {
+    "periods": {
+      "Discovery": {
+        "trades": 359,
+        "pf": 0.694,
+        "mean_r": -0.2214,
+        "total_r": -79.48,
+        "win": 0.265
+      },
+      "OOS": {
+        "trades": 485,
+        "pf": 0.755,
+        "mean_r": -0.1739,
+        "total_r": -84.33,
+        "win": 0.282
+      },
+      "Validation": {
+        "trades": 127,
+        "pf": 0.559,
+        "mean_r": -0.3267,
+        "total_r": -41.5,
+        "win": 0.244
+      }
+    },
+    "trades": 971,
+    "full_pf": 0.706,
+    "full_total_r": -205.3,
+    "boot_p": 1.0,
+    "random_p95": -79.29,
+    "stress_pf": 0.565,
+    "holm_p": 1.0,
+    "checks": {
+      "pf_all_periods": false,
+      "holm": false,
+      "beats_random": false,
+      "stress": false
+    },
+    "verdict": "REJECTED"
+  },
+  "W4_2R": {
+    "periods": {
+      "OOS": {
+        "trades": 13,
+        "pf": 0.801,
+        "mean_r": -0.1297,
+        "total_r": -1.69,
+        "win": 0.308
+      },
+      "Validation": {
+        "trades": 1,
+        "pf": Infinity,
+        "mean_r": 2.0,
+        "total_r": 2.0,
+        "win": 1.0
+      }
+    },
+    "trades": 14,
+    "full_pf": 1.037,
+    "full_total_r": 0.31,
+    "boot_p": 0.4753,
+    "random_p95": 8.27,
+    "stress_pf": 0.896,
+    "holm_p": 1.0,
+    "checks": {
+      "pf_all_periods": false,
+      "holm": false,
+      "beats_random": false,
+      "stress": false
+    },
+    "verdict": "INSUFFICIENT"
+  }
+}

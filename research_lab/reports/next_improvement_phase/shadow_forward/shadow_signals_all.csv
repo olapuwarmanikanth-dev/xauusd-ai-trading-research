@@ -1,0 +1,2 @@
+entry_utc,exit_utc,direction,entry,exit,stop,target,reason,r,tag,pnl_usd,strategy,partial_exit,ambiguous,swap_usd,r_net,status
+2026-12-11 02:00:00+00:00,2026-12-14 00:07:00+00:00,-1,3663.27,3742.76,3782.364728775448,3387.9695652914975,EXPIRE,-0.6674518748002518,simple_momentum,-79.49000000000024,simple_momentum H4,,False,0.0,-0.6674518748002518,OPEN

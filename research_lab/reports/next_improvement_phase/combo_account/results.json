@@ -1,0 +1,246 @@
+{
+ "results": {
+  "BASE": {
+   "D": {
+    "balance": 13389.86,
+    "net": 3389.86,
+    "taken": 232,
+    "closed": 232,
+    "max_dd_pct": 9.56,
+    "dd_latch_utc": null,
+    "skipped": {
+     "slots_full": 257,
+     "streak_pause": 3
+    },
+    "signals": 492,
+    "win_pct": null
+   },
+   "V": {
+    "balance": 10566.32,
+    "net": 566.32,
+    "taken": 117,
+    "closed": 117,
+    "max_dd_pct": 9.56,
+    "dd_latch_utc": null,
+    "skipped": {
+     "slots_full": 166,
+     "streak_pause": 4
+    },
+    "signals": 287,
+    "win_pct": null
+   },
+   "O": {
+    "balance": 15103.2,
+    "net": 5103.2,
+    "taken": 165,
+    "closed": 165,
+    "max_dd_pct": 7.79,
+    "dd_latch_utc": null,
+    "skipped": {
+     "slots_full": 227,
+     "streak_pause": 1
+    },
+    "signals": 393,
+    "win_pct": null
+   },
+   "FULL": {
+    "balance": 22311.45,
+    "net": 12311.45,
+    "taken": 514,
+    "closed": 514,
+    "max_dd_pct": 10.17,
+    "dd_latch_utc": null,
+    "skipped": {
+     "slots_full": 650,
+     "streak_pause": 8
+    },
+    "signals": 1172,
+    "win_pct": null
+   }
+  },
+  "ESP_OBV": {
+   "D": {
+    "balance": 11850.15,
+    "net": 1850.15,
+    "taken": 115,
+    "closed": 115,
+    "max_dd_pct": 5.64,
+    "dd_latch_utc": null,
+    "skipped": {
+     "slots_full": 156
+    },
+    "signals": 271,
+    "win_pct": null
+   },
+   "V": {
+    "balance": 10915.2,
+    "net": 915.2,
+    "taken": 53,
+    "closed": 53,
+    "max_dd_pct": 8.63,
+    "dd_latch_utc": null,
+    "skipped": {
+     "slots_full": 101
+    },
+    "signals": 154,
+    "win_pct": null
+   },
+   "O": {
+    "balance": 13875.01,
+    "net": 3875.01,
+    "taken": 89,
+    "closed": 89,
+    "max_dd_pct": 5.18,
+    "dd_latch_utc": null,
+    "skipped": {
+     "slots_full": 121,
+     "streak_pause": 2
+    },
+    "signals": 212,
+    "win_pct": null
+   },
+   "FULL": {
+    "balance": 17547.73,
+    "net": 7547.73,
+    "taken": 257,
+    "closed": 257,
+    "max_dd_pct": 8.59,
+    "dd_latch_utc": null,
+    "skipped": {
+     "slots_full": 378,
+     "streak_pause": 2
+    },
+    "signals": 637,
+    "win_pct": null
+   }
+  },
+  "RSI_FI": {
+   "D": {
+    "balance": 11512.94,
+    "net": 1512.94,
+    "taken": 89,
+    "closed": 89,
+    "max_dd_pct": 10.58,
+    "dd_latch_utc": null,
+    "skipped": {
+     "slots_full": 10,
+     "streak_pause": 2
+    },
+    "signals": 101,
+    "win_pct": null
+   },
+   "V": {
+    "balance": 11172.66,
+    "net": 1172.66,
+    "taken": 53,
+    "closed": 53,
+    "max_dd_pct": 7.38,
+    "dd_latch_utc": null,
+    "skipped": {
+     "slots_full": 11
+    },
+    "signals": 64,
+    "win_pct": null
+   },
+   "O": {
+    "balance": 13223.64,
+    "net": 3223.64,
+    "taken": 54,
+    "closed": 54,
+    "max_dd_pct": 7.22,
+    "dd_latch_utc": null,
+    "skipped": {
+     "slots_full": 7
+    },
+    "signals": 61,
+    "win_pct": null
+   },
+   "FULL": {
+    "balance": 16924.03,
+    "net": 6924.03,
+    "taken": 196,
+    "closed": 196,
+    "max_dd_pct": 10.58,
+    "dd_latch_utc": null,
+    "skipped": {
+     "slots_full": 28,
+     "streak_pause": 2
+    },
+    "signals": 226,
+    "win_pct": null
+   }
+  },
+  "ESP_RSI": {
+   "D": {
+    "balance": 12112.09,
+    "net": 2112.09,
+    "taken": 38,
+    "closed": 38,
+    "max_dd_pct": 4.25,
+    "dd_latch_utc": null,
+    "skipped": {
+     "slots_full": 9
+    },
+    "signals": 47,
+    "win_pct": null
+   },
+   "V": {
+    "balance": 10661.45,
+    "net": 661.45,
+    "taken": 23,
+    "closed": 23,
+    "max_dd_pct": 5.65,
+    "dd_latch_utc": null,
+    "skipped": {
+     "slots_full": 11
+    },
+    "signals": 34,
+    "win_pct": null
+   },
+   "O": {
+    "balance": 12018.5,
+    "net": 2018.5,
+    "taken": 26,
+    "closed": 26,
+    "max_dd_pct": 2.83,
+    "dd_latch_utc": null,
+    "skipped": {
+     "slots_full": 9
+    },
+    "signals": 35,
+    "win_pct": null
+   },
+   "FULL": {
+    "balance": 15533.56,
+    "net": 5533.56,
+    "taken": 87,
+    "closed": 87,
+    "max_dd_pct": 6.49,
+    "dd_latch_utc": null,
+    "skipped": {
+     "slots_full": 29
+    },
+    "signals": 116,
+    "win_pct": null
+   }
+  }
+ },
+ "qualify": [
+  [
+   "ESP_OBV",
+   false,
+   3875.01
+  ],
+  [
+   "RSI_FI",
+   false,
+   3223.64
+  ],
+  [
+   "ESP_RSI",
+   false,
+   2018.5
+  ]
+ ],
+ "winner": null
+}

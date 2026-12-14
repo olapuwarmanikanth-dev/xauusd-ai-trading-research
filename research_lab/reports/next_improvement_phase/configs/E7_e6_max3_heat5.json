@@ -1,0 +1,7 @@
+{
+ "execution_fix": "symmetric exec_ref (code in research copy)",
+ "allow": ["ema_stack_pullback H4", "ema_pullback H4", "atr_breakout H4"],
+ "allow_rule": "ex-ante E6 selection (unchanged)",
+ "multi": {"max_open": 3, "heat_pct": 5.0},
+ "multi_rule": "pre-registered 2026-12-09 in FINAL_RECOMMENDATION.md: MAX3_ANY + heat cap 5 % (X chosen on TRAIN lab trades). Pass = random-benchmark p < 0.05 AND replay max DD <= 35 %. Research only."
+}

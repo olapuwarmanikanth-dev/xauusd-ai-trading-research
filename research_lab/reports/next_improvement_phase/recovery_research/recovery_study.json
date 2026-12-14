@@ -1,0 +1,2559 @@
+{
+ "1_investigation": {
+  "E3a_dd10": {
+   "trigger": "2014-02-04 06:01",
+   "equity_at_trigger": 463.26,
+   "peak": 526.56,
+   "dd_pct": 12.02,
+   "E2_stream": {
+    "trades_missed": 740,
+    "net_if_continued": 72.78,
+    "final_if_continued": 536.04,
+    "min_equity_if_continued": 47.45,
+    "min_equity_time": "2021-10-08 13:16:00+00:00",
+    "max_dd_pct_if_continued": 95.23,
+    "first_12m_net": 61.75,
+    "by_year": {
+     "2014": 46.48,
+     "2015": 52.98,
+     "2016": 241.42,
+     "2017": 150.33,
+     "2018": -159.96,
+     "2019": -6.58,
+     "2020": -355.86,
+     "2021": -324.45,
+     "2022": 476.95,
+     "2023": 22.02,
+     "2024": 430.16,
+     "2025": 833.74,
+     "2026": -1334.45
+    },
+    "by_split": {
+     "train": -355.64,
+     "validation": 498.97,
+     "oos": 1263.9,
+     "forward": -1334.45
+    }
+   },
+   "E1_stream": {
+    "trades_missed": 755,
+    "net_if_continued": 1651.03,
+    "final_if_continued": 2114.29,
+    "min_equity_if_continued": 181.7,
+    "min_equity_time": "2021-02-24 14:32:00+00:00",
+    "max_dd_pct_if_continued": 78.13,
+    "first_12m_net": -53.65,
+    "by_year": {
+     "2014": 20.81,
+     "2015": -53.04,
+     "2016": 248.92,
+     "2017": 110.61,
+     "2018": -151.23,
+     "2019": 78.82,
+     "2020": -341.27,
+     "2021": -17.21,
+     "2022": 243.79,
+     "2023": 71.89,
+     "2024": 401.34,
+     "2025": 1237.26,
+     "2026": -199.66
+    },
+    "by_split": {
+     "train": -103.59,
+     "validation": 315.68,
+     "oos": 1638.6,
+     "forward": -199.66
+    }
+   }
+  },
+  "E3b_dd15": {
+   "trigger": "2014-07-31 17:01",
+   "equity_at_trigger": 484.19,
+   "peak": 570.2,
+   "dd_pct": 15.08,
+   "E2_stream": {
+    "trades_missed": 708,
+    "net_if_continued": 55.45,
+    "final_if_continued": 539.64,
+    "min_equity_if_continued": 51.05,
+    "min_equity_time": "2021-10-08 13:16:00+00:00",
+    "max_dd_pct_if_continued": 94.89,
+    "first_12m_net": -77.75,
+    "by_year": {
+     "2014": 29.15,
+     "2015": 52.98,
+     "2016": 241.42,
+     "2017": 150.33,
+     "2018": -159.96,
+     "2019": -6.58,
+     "2020": -355.86,
+     "2021": -324.45,
+     "2022": 476.95,
+     "2023": 22.02,
+     "2024": 430.16,
+     "2025": 833.74,
+     "2026": -1334.45
+    },
+    "by_split": {
+     "train": -372.97,
+     "validation": 498.97,
+     "oos": 1263.9,
+     "forward": -1334.45
+    }
+   },
+   "E1_stream": {
+    "trades_missed": 723,
+    "net_if_continued": 1620.18,
+    "final_if_continued": 2104.37,
+    "min_equity_if_continued": 171.78,
+    "min_equity_time": "2021-02-24 14:32:00+00:00",
+    "max_dd_pct_if_continued": 79.08,
+    "first_12m_net": -178.97,
+    "by_year": {
+     "2014": -10.04,
+     "2015": -53.04,
+     "2016": 248.92,
+     "2017": 110.61,
+     "2018": -151.23,
+     "2019": 78.82,
+     "2020": -341.27,
+     "2021": -17.21,
+     "2022": 243.79,
+     "2023": 71.89,
+     "2024": 401.34,
+     "2025": 1237.26,
+     "2026": -199.66
+    },
+    "by_split": {
+     "train": -134.44,
+     "validation": 315.68,
+     "oos": 1638.6,
+     "forward": -199.66
+    }
+   }
+  },
+  "guard_vs_trade_risk": {
+   "median_actual_risk_pct": 2.99,
+   "mean_actual_risk_pct": 4.26,
+   "losses_to_hit_10pct_at_median": 3.3,
+   "losses_to_hit_15pct_at_median": 5.0,
+   "win_rate_E2": 0.372,
+   "dd10_episodes_in_E2_uncapped": 10,
+   "dd15_episodes_in_E2_uncapped": 7
+  }
+ },
+ "2_train_grid_chosen": {
+  "A_dd10": {
+   "policy": "A",
+   "dd": 10,
+   "hard": 25,
+   "final": 463.26,
+   "net": -36.74,
+   "max_dd_pct": 12.02,
+   "min_equity": 463.26,
+   "trades": 5,
+   "cooldown": NaN,
+   "shadow_n": NaN,
+   "cap": NaN,
+   "mar": -0.6113144758735441
+  },
+  "A_dd15": {
+   "policy": "A",
+   "dd": 15,
+   "hard": 30,
+   "final": 440.85,
+   "net": -59.15,
+   "max_dd_pct": 16.28,
+   "min_equity": 440.85,
+   "trades": 8,
+   "cooldown": NaN,
+   "shadow_n": NaN,
+   "cap": NaN,
+   "mar": -0.7266584766584766
+  },
+  "B_dd10": {
+   "policy": "B",
+   "dd": 10,
+   "hard": 25,
+   "final": 390.53,
+   "net": -109.47,
+   "max_dd_pct": 25.83,
+   "min_equity": 390.53,
+   "trades": 18,
+   "cooldown": 90.0,
+   "shadow_n": 0.0,
+   "cap": NaN,
+   "mar": -0.8476190476190476
+  },
+  "B_dd15": {
+   "policy": "B",
+   "dd": 15,
+   "hard": 30,
+   "final": 366.25,
+   "net": -133.75,
+   "max_dd_pct": 30.44,
+   "min_equity": 366.25,
+   "trades": 16,
+   "cooldown": 90.0,
+   "shadow_n": 0.0,
+   "cap": NaN,
+   "mar": -0.878777923784494
+  },
+  "C_dd10": {
+   "policy": "C",
+   "dd": 10,
+   "hard": 25,
+   "final": 815.54,
+   "net": 315.54,
+   "max_dd_pct": 23.03,
+   "min_equity": 447.35,
+   "trades": 142,
+   "cooldown": 90.0,
+   "shadow_n": 10.0,
+   "cap": 3.0,
+   "mar": 2.740251845419019
+  },
+  "C_dd15": {
+   "policy": "C",
+   "dd": 15,
+   "hard": 30,
+   "final": 763.5,
+   "net": 263.5,
+   "max_dd_pct": 17.94,
+   "min_equity": 440.85,
+   "trades": 249,
+   "cooldown": 60.0,
+   "shadow_n": 0.0,
+   "cap": 3.0,
+   "mar": 2.9375696767001114
+  }
+ },
+ "3_full_period": {
+  "E2|none(daily/weekly/streak only)": {
+   "final": -13.75,
+   "net": -513.75,
+   "max_dd_pct": 101.43,
+   "min_equity": -13.75,
+   "trades": 429,
+   "taken": null,
+   "skipped": null,
+   "events": null,
+   "net_usd": -513.75,
+   "pf": 0.874,
+   "win": 0.35,
+   "exp_r": 0.024,
+   "t_r": 0.34
+  },
+  "E2|A_dd10": {
+   "params": {
+    "dd": 10,
+    "hard": 25,
+    "review": 30,
+    "probation": 20
+   },
+   "final": 463.26,
+   "net": -36.74,
+   "max_dd_pct": 12.02,
+   "min_equity": 463.26,
+   "return_over_dd": -0.61,
+   "trades": 5,
+   "net_usd": -36.74,
+   "pf": 0.42,
+   "win": 0.2,
+   "exp_r": -0.595,
+   "t_r": -1.44,
+   "halts": 1,
+   "resumes": 0,
+   "hard_latch": false,
+   "review_fails": 0,
+   "trades_after_first_resume": 0,
+   "net_after_first_resume": 0.0,
+   "losses_after_first_resume": 0.0,
+   "skipped_trades": 740,
+   "skipped_net": 72.78,
+   "missed_winners": 276,
+   "missed_winner_usd": 11550.26,
+   "avoided_losers_usd": -11477.48,
+   "recovery_days_per_halt": [
+    null
+   ],
+   "by_split_net": {
+    "train": -36.74,
+    "validation": 0.0,
+    "oos": 0.0,
+    "forward": 0.0
+   },
+   "by_year_net": {
+    "2014": -36.74
+   },
+   "events": [
+    {
+     "time": "2014-02-03 16:05:00+00:00",
+     "event": "DD HALT",
+     "equity": 463.26,
+     "dd_segment_pct": 12.02,
+     "dd_all_pct": 12.02
+    }
+   ]
+  },
+  "E2|A_dd15": {
+   "params": {
+    "dd": 15,
+    "hard": 30,
+    "review": 30,
+    "probation": 20
+   },
+   "final": 440.85,
+   "net": -59.15,
+   "max_dd_pct": 16.28,
+   "min_equity": 440.85,
+   "return_over_dd": -0.73,
+   "trades": 8,
+   "net_usd": -59.15,
+   "pf": 0.31,
+   "win": 0.125,
+   "exp_r": -0.752,
+   "t_r": -2.91,
+   "halts": 1,
+   "resumes": 0,
+   "hard_latch": false,
+   "review_fails": 0,
+   "trades_after_first_resume": 0,
+   "net_after_first_resume": 0.0,
+   "losses_after_first_resume": 0.0,
+   "skipped_trades": 737,
+   "skipped_net": 95.19,
+   "missed_winners": 276,
+   "missed_winner_usd": 11550.26,
+   "avoided_losers_usd": -11455.07,
+   "recovery_days_per_halt": [
+    null
+   ],
+   "by_split_net": {
+    "train": -59.15,
+    "validation": 0.0,
+    "oos": 0.0,
+    "forward": 0.0
+   },
+   "by_year_net": {
+    "2014": -59.15
+   },
+   "events": [
+    {
+     "time": "2014-02-25 15:05:00+00:00",
+     "event": "DD HALT",
+     "equity": 440.85,
+     "dd_segment_pct": 16.28,
+     "dd_all_pct": 16.28
+    }
+   ]
+  },
+  "E2|B_dd10": {
+   "params": {
+    "dd": 10,
+    "hard": 25,
+    "cooldown": 90,
+    "shadow_n": 0,
+    "review": 30,
+    "probation": 20
+   },
+   "final": 390.53,
+   "net": -109.47,
+   "max_dd_pct": 25.83,
+   "min_equity": 390.53,
+   "return_over_dd": -0.85,
+   "trades": 18,
+   "net_usd": -109.47,
+   "pf": 0.447,
+   "win": 0.222,
+   "exp_r": -0.245,
+   "t_r": -0.72,
+   "halts": 2,
+   "resumes": 2,
+   "hard_latch": true,
+   "review_fails": 1,
+   "trades_after_first_resume": 13,
+   "net_after_first_resume": -72.73,
+   "losses_after_first_resume": -134.58,
+   "skipped_trades": 727,
+   "skipped_net": 145.51,
+   "missed_winners": 273,
+   "missed_winner_usd": 11488.41,
+   "avoided_losers_usd": -11342.9,
+   "recovery_days_per_halt": [
+    null,
+    null
+   ],
+   "by_split_net": {
+    "train": -109.47,
+    "validation": 0.0,
+    "oos": 0.0,
+    "forward": 0.0
+   },
+   "by_year_net": {
+    "2014": -109.47
+   },
+   "events": [
+    {
+     "time": "2014-02-03 16:05:00+00:00",
+     "event": "DD HALT",
+     "equity": 463.26,
+     "dd_segment_pct": 12.02,
+     "dd_all_pct": 12.02
+    },
+    {
+     "time": "2014-05-05 05:01:00+00:00",
+     "event": "RESUME (operator-approved when all rules pass)",
+     "equity": 463.26,
+     "dd_from_all_time_peak_pct": 12.02,
+     "evidence": {
+      "n": 596,
+      "mean_r": 0.166,
+      "pf": 1.27
+     }
+    },
+    {
+     "time": "2014-07-14 12:27:00+00:00",
+     "event": "DD HALT",
+     "equity": 427.81,
+     "dd_segment_pct": 10.45,
+     "dd_all_pct": 18.75
+    },
+    {
+     "time": "2014-10-16 17:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 427.81
+    },
+    {
+     "time": "2014-11-17 02:01:00+00:00",
+     "event": "RESUME (operator-approved when all rules pass)",
+     "equity": 427.81,
+     "dd_from_all_time_peak_pct": 18.75,
+     "evidence": {
+      "n": 954,
+      "mean_r": 0.214,
+      "pf": 1.36
+     }
+    },
+    {
+     "time": "2014-11-21 13:10:00+00:00",
+     "event": "HARD DD LATCH (permanent, operator only)",
+     "equity": 390.53,
+     "dd_pct": 25.83
+    }
+   ]
+  },
+  "E2|B_dd15": {
+   "params": {
+    "dd": 15,
+    "hard": 30,
+    "cooldown": 90,
+    "shadow_n": 0,
+    "review": 30,
+    "probation": 20
+   },
+   "final": 366.25,
+   "net": -133.75,
+   "max_dd_pct": 30.44,
+   "min_equity": 366.25,
+   "return_over_dd": -0.88,
+   "trades": 16,
+   "net_usd": -133.75,
+   "pf": 0.183,
+   "win": 0.125,
+   "exp_r": -0.801,
+   "t_r": -5.4,
+   "halts": 1,
+   "resumes": 1,
+   "hard_latch": true,
+   "review_fails": 1,
+   "trades_after_first_resume": 8,
+   "net_after_first_resume": -74.6,
+   "losses_after_first_resume": -77.99,
+   "skipped_trades": 729,
+   "skipped_net": 169.79,
+   "missed_winners": 275,
+   "missed_winner_usd": 11546.87,
+   "avoided_losers_usd": -11377.08,
+   "recovery_days_per_halt": [
+    null
+   ],
+   "by_split_net": {
+    "train": -133.75,
+    "validation": 0.0,
+    "oos": 0.0,
+    "forward": 0.0
+   },
+   "by_year_net": {
+    "2014": -133.75
+   },
+   "events": [
+    {
+     "time": "2014-02-25 15:05:00+00:00",
+     "event": "DD HALT",
+     "equity": 440.85,
+     "dd_segment_pct": 16.28,
+     "dd_all_pct": 16.28
+    },
+    {
+     "time": "2014-05-28 17:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 440.85
+    },
+    {
+     "time": "2014-07-02 01:01:00+00:00",
+     "event": "RESUME (operator-approved when all rules pass)",
+     "equity": 440.85,
+     "dd_from_all_time_peak_pct": 16.28,
+     "evidence": {
+      "n": 882,
+      "mean_r": 0.247,
+      "pf": 1.42
+     }
+    },
+    {
+     "time": "2014-08-15 13:20:00+00:00",
+     "event": "HARD DD LATCH (permanent, operator only)",
+     "equity": 366.25,
+     "dd_pct": 30.44
+    }
+   ]
+  },
+  "E2|C_dd10": {
+   "params": {
+    "dd": 10,
+    "hard": 25,
+    "cooldown": 90,
+    "shadow_n": 10,
+    "cap": 3.0,
+    "review": 30,
+    "probation": 20
+   },
+   "final": 665.7,
+   "net": 165.7,
+   "max_dd_pct": 26.69,
+   "min_equity": 447.35,
+   "return_over_dd": 1.24,
+   "trades": 173,
+   "net_usd": 165.7,
+   "pf": 1.109,
+   "win": 0.37,
+   "exp_r": 0.144,
+   "t_r": 1.2,
+   "halts": 8,
+   "resumes": 8,
+   "hard_latch": true,
+   "review_fails": 41,
+   "trades_after_first_resume": 168,
+   "net_after_first_resume": 202.44,
+   "losses_after_first_resume": -1456.04,
+   "skipped_trades": 572,
+   "skipped_net": -129.66,
+   "missed_winners": 213,
+   "missed_winner_usd": 9891.78,
+   "avoided_losers_usd": -10021.44,
+   "recovery_days_per_halt": [
+    220,
+    481,
+    295,
+    365,
+    983,
+    null,
+    null,
+    null
+   ],
+   "by_split_net": {
+    "train": 315.54,
+    "validation": -149.84,
+    "oos": 0.0,
+    "forward": 0.0
+   },
+   "by_year_net": {
+    "2014": 9.45,
+    "2015": -11.12,
+    "2016": 64.54,
+    "2017": 150.09,
+    "2018": -48.09,
+    "2020": 177.16,
+    "2021": -26.49,
+    "2022": -44.47,
+    "2023": -105.37
+   },
+   "events": [
+    {
+     "time": "2014-02-03 16:05:00+00:00",
+     "event": "DD HALT",
+     "equity": 463.26,
+     "dd_segment_pct": 12.02,
+     "dd_all_pct": 12.02
+    },
+    {
+     "time": "2014-05-05 05:01:00+00:00",
+     "event": "RESUME (operator-approved when all rules pass)",
+     "equity": 463.26,
+     "dd_from_all_time_peak_pct": 12.02,
+     "evidence": {
+      "n": 596,
+      "mean_r": 0.166,
+      "pf": 1.27
+     }
+    },
+    {
+     "time": "2014-11-21 13:10:00+00:00",
+     "event": "DD HALT",
+     "equity": 509.45,
+     "dd_segment_pct": 12.35,
+     "dd_all_pct": 12.35
+    },
+    {
+     "time": "2015-02-23 02:01:00+00:00",
+     "event": "RESUME (operator-approved when all rules pass)",
+     "equity": 509.45,
+     "dd_from_all_time_peak_pct": 12.35,
+     "evidence": {
+      "n": 931,
+      "mean_r": 0.127,
+      "pf": 1.21
+     }
+    },
+    {
+     "time": "2015-05-26 06:56:00+00:00",
+     "event": "DD HALT",
+     "equity": 447.35,
+     "dd_segment_pct": 12.19,
+     "dd_all_pct": 23.03
+    },
+    {
+     "time": "2015-08-24 14:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 447.35
+    },
+    {
+     "time": "2015-09-24 14:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 447.35
+    },
+    {
+     "time": "2015-10-29 18:01:00+00:00",
+     "event": "RESUME (operator-approved when all rules pass)",
+     "equity": 447.35,
+     "dd_from_all_time_peak_pct": 23.03,
+     "evidence": {
+      "n": 940,
+      "mean_r": 0.167,
+      "pf": 1.28
+     }
+    },
+    {
+     "time": "2016-05-09 11:57:00+00:00",
+     "event": "DD HALT",
+     "equity": 562.87,
+     "dd_segment_pct": 11.98,
+     "dd_all_pct": 11.98
+    },
+    {
+     "time": "2016-08-09 14:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence",
+      "shadow_performance"
+     ],
+     "equity": 562.87
+    },
+    {
+     "time": "2016-09-12 01:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence",
+      "shadow_performance"
+     ],
+     "equity": 562.87
+    },
+    {
+     "time": "2016-10-17 05:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence",
+      "shadow_performance"
+     ],
+     "equity": 562.87
+    },
+    {
+     "time": "2016-11-22 14:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 562.87
+    },
+    {
+     "time": "2016-12-28 06:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 562.87
+    },
+    {
+     "time": "2017-02-01 14:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 562.87
+    },
+    {
+     "time": "2017-03-06 06:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "shadow_performance"
+     ],
+     "equity": 562.87
+    },
+    {
+     "time": "2017-04-12 20:01:00+00:00",
+     "event": "RESUME (operator-approved when all rules pass)",
+     "equity": 562.87,
+     "dd_from_all_time_peak_pct": 11.98,
+     "evidence": {
+      "n": 953,
+      "mean_r": 0.312,
+      "pf": 1.58
+     }
+    },
+    {
+     "time": "2018-03-16 14:20:00+00:00",
+     "event": "DD HALT",
+     "equity": 664.87,
+     "dd_segment_pct": 11.74,
+     "dd_all_pct": 11.74
+    },
+    {
+     "time": "2018-06-19 17:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence",
+      "shadow_performance"
+     ],
+     "equity": 664.87
+    },
+    {
+     "time": "2018-07-23 05:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence",
+      "shadow_performance"
+     ],
+     "equity": 664.87
+    },
+    {
+     "time": "2018-08-23 01:16:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 664.87
+    },
+    {
+     "time": "2018-10-04 01:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence",
+      "shadow_performance"
+     ],
+     "equity": 664.87
+    },
+    {
+     "time": "2018-11-09 10:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence",
+      "shadow_performance"
+     ],
+     "equity": 664.87
+    },
+    {
+     "time": "2018-12-17 08:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence",
+      "shadow_performance"
+     ],
+     "equity": 664.87
+    },
+    {
+     "time": "2019-01-22 10:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 664.87
+    },
+    {
+     "time": "2019-02-28 10:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 664.87
+    },
+    {
+     "time": "2019-04-10 09:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence",
+      "shadow_performance"
+     ],
+     "equity": 664.87
+    },
+    {
+     "time": "2019-05-20 17:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence",
+      "shadow_performance"
+     ],
+     "equity": 664.87
+    },
+    {
+     "time": "2019-06-24 01:16:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 664.87
+    },
+    {
+     "time": "2019-07-31 14:16:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 664.87
+    },
+    {
+     "time": "2019-09-06 01:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 664.87
+    },
+    {
+     "time": "2019-10-08 05:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence",
+      "shadow_performance"
+     ],
+     "equity": 664.87
+    },
+    {
+     "time": "2019-11-18 02:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence",
+      "shadow_performance"
+     ],
+     "equity": 664.87
+    },
+    {
+     "time": "2019-12-24 16:16:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence",
+      "shadow_performance"
+     ],
+     "equity": 664.87
+    },
+    {
+     "time": "2020-01-28 10:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 664.87
+    },
+    {
+     "time": "2020-03-09 02:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 664.87
+    },
+    {
+     "time": "2020-04-09 08:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "shadow_performance"
+     ],
+     "equity": 664.87
+    },
+    {
+     "time": "2020-05-15 09:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "shadow_performance"
+     ],
+     "equity": 664.87
+    },
+    {
+     "time": "2020-06-23 13:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "shadow_performance"
+     ],
+     "equity": 664.87
+    },
+    {
+     "time": "2020-07-28 01:01:00+00:00",
+     "event": "RESUME (operator-approved when all rules pass)",
+     "equity": 664.87,
+     "dd_from_all_time_peak_pct": 11.74,
+     "evidence": {
+      "n": 917,
+      "mean_r": 0.404,
+      "pf": 1.77
+     }
+    }
+   ]
+  },
+  "E2|C_dd15": {
+   "params": {
+    "dd": 15,
+    "hard": 30,
+    "cooldown": 60,
+    "shadow_n": 0,
+    "cap": 3.0,
+    "review": 30,
+    "probation": 20
+   },
+   "final": 1381.99,
+   "net": 881.99,
+   "max_dd_pct": 24.69,
+   "min_equity": 440.85,
+   "return_over_dd": 7.14,
+   "trades": 350,
+   "net_usd": 881.99,
+   "pf": 1.241,
+   "win": 0.383,
+   "exp_r": 0.181,
+   "t_r": 2.16,
+   "halts": 7,
+   "resumes": 7,
+   "hard_latch": false,
+   "review_fails": 34,
+   "trades_after_first_resume": 342,
+   "net_after_first_resume": 941.14,
+   "losses_after_first_resume": -3573.03,
+   "skipped_trades": 395,
+   "skipped_net": -845.95,
+   "missed_winners": 143,
+   "missed_winner_usd": 7036.09,
+   "avoided_losers_usd": -7882.04,
+   "recovery_days_per_halt": [
+    198,
+    278,
+    223,
+    818,
+    581,
+    455,
+    null
+   ],
+   "by_split_net": {
+    "train": 263.5,
+    "validation": 8.15,
+    "oos": 652.01,
+    "forward": -41.67
+   },
+   "by_year_net": {
+    "2014": 29.37,
+    "2015": 34.53,
+    "2016": 62.06,
+    "2017": 188.3,
+    "2018": -95.64,
+    "2020": 159.86,
+    "2021": -114.98,
+    "2022": 54.6,
+    "2023": -46.45,
+    "2024": 390.98,
+    "2025": 261.03,
+    "2026": -41.67
+   },
+   "events": [
+    {
+     "time": "2014-02-25 15:05:00+00:00",
+     "event": "DD HALT",
+     "equity": 440.85,
+     "dd_segment_pct": 16.28,
+     "dd_all_pct": 16.28
+    },
+    {
+     "time": "2014-04-28 06:01:00+00:00",
+     "event": "RESUME (operator-approved when all rules pass)",
+     "equity": 440.85,
+     "dd_from_all_time_peak_pct": 16.28,
+     "evidence": {
+      "n": 550,
+      "mean_r": 0.245,
+      "pf": 1.42
+     }
+    },
+    {
+     "time": "2015-04-24 14:00:00+00:00",
+     "event": "DD HALT",
+     "equity": 492.92,
+     "dd_segment_pct": 16.23,
+     "dd_all_pct": 16.23
+    },
+    {
+     "time": "2015-07-06 02:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 492.92
+    },
+    {
+     "time": "2015-08-10 05:01:00+00:00",
+     "event": "RESUME (operator-approved when all rules pass)",
+     "equity": 492.92,
+     "dd_from_all_time_peak_pct": 16.23,
+     "evidence": {
+      "n": 972,
+      "mean_r": 0.144,
+      "pf": 1.24
+     }
+    },
+    {
+     "time": "2016-09-27 14:01:00+00:00",
+     "event": "DD HALT",
+     "equity": 625.96,
+     "dd_segment_pct": 15.31,
+     "dd_all_pct": 15.31
+    },
+    {
+     "time": "2016-12-05 14:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 625.96
+    },
+    {
+     "time": "2017-01-05 18:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 625.96
+    },
+    {
+     "time": "2017-02-13 02:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 625.96
+    },
+    {
+     "time": "2017-03-16 06:01:00+00:00",
+     "event": "RESUME (operator-approved when all rules pass)",
+     "equity": 625.96,
+     "dd_from_all_time_peak_pct": 15.31,
+     "evidence": {
+      "n": 928,
+      "mean_r": 0.294,
+      "pf": 1.53
+     }
+    },
+    {
+     "time": "2018-10-08 12:24:00+00:00",
+     "event": "DD HALT",
+     "equity": 718.62,
+     "dd_segment_pct": 15.91,
+     "dd_all_pct": 15.91
+    },
+    {
+     "time": "2018-12-17 08:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 718.62
+    },
+    {
+     "time": "2019-01-22 10:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 718.62
+    },
+    {
+     "time": "2019-02-28 10:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 718.62
+    },
+    {
+     "time": "2019-04-10 09:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 718.62
+    },
+    {
+     "time": "2019-05-20 17:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 718.62
+    },
+    {
+     "time": "2019-06-24 01:16:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 718.62
+    },
+    {
+     "time": "2019-07-31 14:16:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 718.62
+    },
+    {
+     "time": "2019-09-06 01:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 718.62
+    },
+    {
+     "time": "2019-10-08 05:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 718.62
+    },
+    {
+     "time": "2019-11-18 02:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 718.62
+    },
+    {
+     "time": "2019-12-24 16:16:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 718.62
+    },
+    {
+     "time": "2020-01-28 10:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 718.62
+    },
+    {
+     "time": "2020-03-09 02:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 718.62
+    },
+    {
+     "time": "2020-04-09 08:01:00+00:00",
+     "event": "RESUME (operator-approved when all rules pass)",
+     "equity": 718.62,
+     "dd_from_all_time_peak_pct": 15.91,
+     "evidence": {
+      "n": 886,
+      "mean_r": 0.23,
+      "pf": 1.41
+     }
+    },
+    {
+     "time": "2021-08-13 12:59:00+00:00",
+     "event": "DD HALT",
+     "equity": 763.5,
+     "dd_segment_pct": 16.97,
+     "dd_all_pct": 16.97
+    },
+    {
+     "time": "2021-10-13 09:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 763.5
+    },
+    {
+     "time": "2021-11-15 14:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 763.5
+    },
+    {
+     "time": "2021-12-15 16:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 763.5
+    },
+    {
+     "time": "2022-01-24 02:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 763.5
+    },
+    {
+     "time": "2022-02-24 10:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 763.5
+    },
+    {
+     "time": "2022-03-30 05:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 763.5
+    },
+    {
+     "time": "2022-04-29 17:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 763.5
+    },
+    {
+     "time": "2022-06-08 05:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 763.5
+    },
+    {
+     "time": "2022-07-21 09:01:00+00:00",
+     "event": "RESUME (operator-approved when all rules pass)",
+     "equity": 763.5,
+     "dd_from_all_time_peak_pct": 16.97,
+     "evidence": {
+      "n": 966,
+      "mean_r": 0.206,
+      "pf": 1.34
+     }
+    },
+    {
+     "time": "2023-04-13 12:31:00+00:00",
+     "event": "DD HALT",
+     "equity": 770.23,
+     "dd_segment_pct": 16.76,
+     "dd_all_pct": 16.76
+    },
+    {
+     "time": "2023-06-21 01:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 770.23
+    },
+    {
+     "time": "2023-07-24 17:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 770.23
+    },
+    {
+     "time": "2023-08-24 17:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 770.23
+    },
+    {
+     "time": "2023-09-27 17:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 770.23
+    }
+   ]
+  },
+  "E1|none(daily/weekly/streak only)": {
+   "final": 1786.35,
+   "net": 1286.35,
+   "max_dd_pct": 87.99,
+   "min_equity": 97.24,
+   "trades": 676,
+   "taken": null,
+   "skipped": null,
+   "events": null,
+   "net_usd": 1286.35,
+   "pf": 1.143,
+   "win": 0.348,
+   "exp_r": 0.117,
+   "t_r": 1.99
+  },
+  "E1|A_dd10": {
+   "params": {
+    "dd": 10,
+    "hard": 25,
+    "review": 30,
+    "probation": 20
+   },
+   "final": 463.26,
+   "net": -36.74,
+   "max_dd_pct": 12.02,
+   "min_equity": 463.26,
+   "return_over_dd": -0.61,
+   "trades": 5,
+   "net_usd": -36.74,
+   "pf": 0.42,
+   "win": 0.2,
+   "exp_r": -0.595,
+   "t_r": -1.44,
+   "halts": 1,
+   "resumes": 0,
+   "hard_latch": false,
+   "review_fails": 0,
+   "trades_after_first_resume": 0,
+   "net_after_first_resume": 0.0,
+   "losses_after_first_resume": 0.0,
+   "skipped_trades": 755,
+   "skipped_net": 1651.03,
+   "missed_winners": 262,
+   "missed_winner_usd": 11724.32,
+   "avoided_losers_usd": -10073.29,
+   "recovery_days_per_halt": [
+    null
+   ],
+   "by_split_net": {
+    "train": -36.74,
+    "validation": 0.0,
+    "oos": 0.0,
+    "forward": 0.0
+   },
+   "by_year_net": {
+    "2014": -36.74
+   },
+   "events": [
+    {
+     "time": "2014-02-03 16:05:00+00:00",
+     "event": "DD HALT",
+     "equity": 463.26,
+     "dd_segment_pct": 12.02,
+     "dd_all_pct": 12.02
+    }
+   ]
+  },
+  "E1|A_dd15": {
+   "params": {
+    "dd": 15,
+    "hard": 30,
+    "review": 30,
+    "probation": 20
+   },
+   "final": 440.85,
+   "net": -59.15,
+   "max_dd_pct": 16.28,
+   "min_equity": 440.85,
+   "return_over_dd": -0.73,
+   "trades": 8,
+   "net_usd": -59.15,
+   "pf": 0.31,
+   "win": 0.125,
+   "exp_r": -0.752,
+   "t_r": -2.91,
+   "halts": 1,
+   "resumes": 0,
+   "hard_latch": false,
+   "review_fails": 0,
+   "trades_after_first_resume": 0,
+   "net_after_first_resume": 0.0,
+   "losses_after_first_resume": 0.0,
+   "skipped_trades": 752,
+   "skipped_net": 1673.44,
+   "missed_winners": 262,
+   "missed_winner_usd": 11724.32,
+   "avoided_losers_usd": -10050.88,
+   "recovery_days_per_halt": [
+    null
+   ],
+   "by_split_net": {
+    "train": -59.15,
+    "validation": 0.0,
+    "oos": 0.0,
+    "forward": 0.0
+   },
+   "by_year_net": {
+    "2014": -59.15
+   },
+   "events": [
+    {
+     "time": "2014-02-25 15:05:00+00:00",
+     "event": "DD HALT",
+     "equity": 440.85,
+     "dd_segment_pct": 16.28,
+     "dd_all_pct": 16.28
+    }
+   ]
+  },
+  "E1|B_dd10": {
+   "params": {
+    "dd": 10,
+    "hard": 25,
+    "cooldown": 90,
+    "shadow_n": 0,
+    "review": 30,
+    "probation": 20
+   },
+   "final": 394.8,
+   "net": -105.2,
+   "max_dd_pct": 25.02,
+   "min_equity": 394.8,
+   "return_over_dd": -0.84,
+   "trades": 21,
+   "net_usd": -105.2,
+   "pf": 0.457,
+   "win": 0.19,
+   "exp_r": -0.218,
+   "t_r": -0.76,
+   "halts": 2,
+   "resumes": 2,
+   "hard_latch": true,
+   "review_fails": 1,
+   "trades_after_first_resume": 16,
+   "net_after_first_resume": -68.46,
+   "losses_after_first_resume": -130.31,
+   "skipped_trades": 739,
+   "skipped_net": 1719.49,
+   "missed_winners": 259,
+   "missed_winner_usd": 11662.47,
+   "avoided_losers_usd": -9942.98,
+   "recovery_days_per_halt": [
+    null,
+    null
+   ],
+   "by_split_net": {
+    "train": -105.2,
+    "validation": 0.0,
+    "oos": 0.0,
+    "forward": 0.0
+   },
+   "by_year_net": {
+    "2014": -105.2
+   },
+   "events": [
+    {
+     "time": "2014-02-03 16:05:00+00:00",
+     "event": "DD HALT",
+     "equity": 463.26,
+     "dd_segment_pct": 12.02,
+     "dd_all_pct": 12.02
+    },
+    {
+     "time": "2014-05-05 05:01:00+00:00",
+     "event": "RESUME (operator-approved when all rules pass)",
+     "equity": 463.26,
+     "dd_from_all_time_peak_pct": 12.02,
+     "evidence": {
+      "n": 596,
+      "mean_r": 0.166,
+      "pf": 1.27
+     }
+    },
+    {
+     "time": "2014-07-14 12:27:00+00:00",
+     "event": "DD HALT",
+     "equity": 427.81,
+     "dd_segment_pct": 10.45,
+     "dd_all_pct": 18.75
+    },
+    {
+     "time": "2014-10-13 01:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 427.81
+    },
+    {
+     "time": "2014-11-13 02:01:00+00:00",
+     "event": "RESUME (operator-approved when all rules pass)",
+     "equity": 427.81,
+     "dd_from_all_time_peak_pct": 18.75,
+     "evidence": {
+      "n": 937,
+      "mean_r": 0.234,
+      "pf": 1.4
+     }
+    },
+    {
+     "time": "2014-12-01 08:47:00+00:00",
+     "event": "HARD DD LATCH (permanent, operator only)",
+     "equity": 394.8,
+     "dd_pct": 25.02
+    }
+   ]
+  },
+  "E1|B_dd15": {
+   "params": {
+    "dd": 15,
+    "hard": 30,
+    "cooldown": 90,
+    "shadow_n": 0,
+    "review": 30,
+    "probation": 20
+   },
+   "final": 364.57,
+   "net": -135.43,
+   "max_dd_pct": 30.76,
+   "min_equity": 364.57,
+   "return_over_dd": -0.88,
+   "trades": 62,
+   "net_usd": -135.43,
+   "pf": 0.599,
+   "win": 0.177,
+   "exp_r": -0.162,
+   "t_r": -1.14,
+   "halts": 2,
+   "resumes": 2,
+   "hard_latch": true,
+   "review_fails": 5,
+   "trades_after_first_resume": 54,
+   "net_after_first_resume": -76.28,
+   "losses_after_first_resume": -251.96,
+   "skipped_trades": 698,
+   "skipped_net": 1749.72,
+   "missed_winners": 252,
+   "missed_winner_usd": 11548.64,
+   "avoided_losers_usd": -9798.92,
+   "recovery_days_per_halt": [
+    null,
+    null
+   ],
+   "by_split_net": {
+    "train": -135.43,
+    "validation": 0.0,
+    "oos": 0.0,
+    "forward": 0.0
+   },
+   "by_year_net": {
+    "2014": -114.73,
+    "2015": -20.7
+   },
+   "events": [
+    {
+     "time": "2014-02-25 15:05:00+00:00",
+     "event": "DD HALT",
+     "equity": 440.85,
+     "dd_segment_pct": 16.28,
+     "dd_all_pct": 16.28
+    },
+    {
+     "time": "2014-05-28 17:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 440.85
+    },
+    {
+     "time": "2014-07-02 01:01:00+00:00",
+     "event": "RESUME (operator-approved when all rules pass)",
+     "equity": 440.85,
+     "dd_from_all_time_peak_pct": 16.28,
+     "evidence": {
+      "n": 882,
+      "mean_r": 0.247,
+      "pf": 1.42
+     }
+    },
+    {
+     "time": "2014-12-15 01:24:00+00:00",
+     "event": "DD HALT",
+     "equity": 385.27,
+     "dd_segment_pct": 16.31,
+     "dd_all_pct": 26.83
+    },
+    {
+     "time": "2015-03-23 02:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 385.27
+    },
+    {
+     "time": "2015-04-23 17:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 385.27
+    },
+    {
+     "time": "2015-05-27 10:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 385.27
+    },
+    {
+     "time": "2015-07-06 02:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 385.27
+    },
+    {
+     "time": "2015-08-10 05:01:00+00:00",
+     "event": "RESUME (operator-approved when all rules pass)",
+     "equity": 385.27,
+     "dd_from_all_time_peak_pct": 26.83,
+     "evidence": {
+      "n": 972,
+      "mean_r": 0.144,
+      "pf": 1.24
+     }
+    },
+    {
+     "time": "2015-09-09 15:49:00+00:00",
+     "event": "HARD DD LATCH (permanent, operator only)",
+     "equity": 364.57,
+     "dd_pct": 30.76
+    }
+   ]
+  },
+  "E1|C_dd10": {
+   "params": {
+    "dd": 10,
+    "hard": 25,
+    "cooldown": 90,
+    "shadow_n": 10,
+    "cap": 3.0,
+    "review": 30,
+    "probation": 20
+   },
+   "final": 485.82,
+   "net": -14.18,
+   "max_dd_pct": 25.7,
+   "min_equity": 427.91,
+   "return_over_dd": -0.11,
+   "trades": 98,
+   "net_usd": -14.18,
+   "pf": 0.978,
+   "win": 0.306,
+   "exp_r": 0.04,
+   "t_r": 0.26,
+   "halts": 5,
+   "resumes": 5,
+   "hard_latch": true,
+   "review_fails": 28,
+   "trades_after_first_resume": 93,
+   "net_after_first_resume": 22.56,
+   "losses_after_first_resume": -568.64,
+   "skipped_trades": 662,
+   "skipped_net": 1628.47,
+   "missed_winners": 233,
+   "missed_winner_usd": 11133.12,
+   "avoided_losers_usd": -9504.65,
+   "recovery_days_per_halt": [
+    1023,
+    834,
+    538,
+    null,
+    null
+   ],
+   "by_split_net": {
+    "train": -14.18,
+    "validation": 0.0,
+    "oos": 0.0,
+    "forward": 0.0
+   },
+   "by_year_net": {
+    "2014": -42.35,
+    "2015": -10.44,
+    "2016": 174.03,
+    "2017": -90.38,
+    "2020": -21.65,
+    "2021": -23.39
+   },
+   "events": [
+    {
+     "time": "2014-02-03 16:05:00+00:00",
+     "event": "DD HALT",
+     "equity": 463.26,
+     "dd_segment_pct": 12.02,
+     "dd_all_pct": 12.02
+    },
+    {
+     "time": "2014-05-05 05:01:00+00:00",
+     "event": "RESUME (operator-approved when all rules pass)",
+     "equity": 463.26,
+     "dd_from_all_time_peak_pct": 12.02,
+     "evidence": {
+      "n": 596,
+      "mean_r": 0.166,
+      "pf": 1.27
+     }
+    },
+    {
+     "time": "2014-08-12 07:48:00+00:00",
+     "event": "DD HALT",
+     "equity": 458.91,
+     "dd_segment_pct": 10.74,
+     "dd_all_pct": 12.85
+    },
+    {
+     "time": "2014-11-13 02:01:00+00:00",
+     "event": "RESUME (operator-approved when all rules pass)",
+     "equity": 458.91,
+     "dd_from_all_time_peak_pct": 12.85,
+     "evidence": {
+      "n": 937,
+      "mean_r": 0.234,
+      "pf": 1.4
+     }
+    },
+    {
+     "time": "2015-06-04 14:10:00+00:00",
+     "event": "DD HALT",
+     "equity": 427.91,
+     "dd_segment_pct": 10.64,
+     "dd_all_pct": 18.73
+    },
+    {
+     "time": "2015-09-07 02:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 427.91
+    },
+    {
+     "time": "2015-10-19 02:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 427.91
+    },
+    {
+     "time": "2015-11-30 18:01:00+00:00",
+     "event": "RESUME (operator-approved when all rules pass)",
+     "equity": 427.91,
+     "dd_from_all_time_peak_pct": 18.73,
+     "evidence": {
+      "n": 892,
+      "mean_r": 0.289,
+      "pf": 1.51
+     }
+    },
+    {
+     "time": "2017-02-15 13:36:00+00:00",
+     "event": "DD HALT",
+     "equity": 586.12,
+     "dd_segment_pct": 10.36,
+     "dd_all_pct": 10.36
+    },
+    {
+     "time": "2017-05-18 17:01:00+00:00",
+     "event": "RESUME (operator-approved when all rules pass)",
+     "equity": 586.12,
+     "dd_from_all_time_peak_pct": 10.36,
+     "evidence": {
+      "n": 912,
+      "mean_r": 0.393,
+      "pf": 1.74
+     }
+    },
+    {
+     "time": "2017-12-01 16:29:00+00:00",
+     "event": "DD HALT",
+     "equity": 530.86,
+     "dd_segment_pct": 11.66,
+     "dd_all_pct": 18.81
+    },
+    {
+     "time": "2018-03-02 06:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence",
+      "shadow_performance"
+     ],
+     "equity": 530.86
+    },
+    {
+     "time": "2018-04-03 09:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence",
+      "shadow_performance"
+     ],
+     "equity": 530.86
+    },
+    {
+     "time": "2018-05-16 13:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 530.86
+    },
+    {
+     "time": "2018-06-19 17:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence",
+      "shadow_performance"
+     ],
+     "equity": 530.86
+    },
+    {
+     "time": "2018-07-23 09:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence",
+      "shadow_performance"
+     ],
+     "equity": 530.86
+    },
+    {
+     "time": "2018-08-23 01:16:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 530.86
+    },
+    {
+     "time": "2018-10-04 01:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence",
+      "shadow_performance"
+     ],
+     "equity": 530.86
+    },
+    {
+     "time": "2018-11-09 10:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence",
+      "shadow_performance"
+     ],
+     "equity": 530.86
+    },
+    {
+     "time": "2018-12-17 08:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence",
+      "shadow_performance"
+     ],
+     "equity": 530.86
+    },
+    {
+     "time": "2019-01-22 14:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 530.86
+    },
+    {
+     "time": "2019-02-28 14:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 530.86
+    },
+    {
+     "time": "2019-04-01 05:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence",
+      "shadow_performance"
+     ],
+     "equity": 530.86
+    },
+    {
+     "time": "2019-05-02 13:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence",
+      "shadow_performance"
+     ],
+     "equity": 530.86
+    },
+    {
+     "time": "2019-06-06 17:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence",
+      "shadow_performance"
+     ],
+     "equity": 530.86
+    },
+    {
+     "time": "2019-07-08 05:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 530.86
+    },
+    {
+     "time": "2019-08-13 09:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 530.86
+    },
+    {
+     "time": "2019-09-18 13:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 530.86
+    },
+    {
+     "time": "2019-10-29 10:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence",
+      "shadow_performance"
+     ],
+     "equity": 530.86
+    },
+    {
+     "time": "2019-12-03 14:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence",
+      "shadow_performance"
+     ],
+     "equity": 530.86
+    },
+    {
+     "time": "2020-01-06 18:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 530.86
+    },
+    {
+     "time": "2020-02-06 14:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence",
+      "shadow_performance"
+     ],
+     "equity": 530.86
+    },
+    {
+     "time": "2020-03-09 02:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 530.86
+    },
+    {
+     "time": "2020-04-09 08:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "shadow_performance"
+     ],
+     "equity": 530.86
+    },
+    {
+     "time": "2020-05-15 13:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "shadow_performance"
+     ],
+     "equity": 530.86
+    },
+    {
+     "time": "2020-06-23 14:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "shadow_performance"
+     ],
+     "equity": 530.86
+    },
+    {
+     "time": "2020-07-28 01:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "shadow_performance"
+     ],
+     "equity": 530.86
+    },
+    {
+     "time": "2020-09-02 01:01:00+00:00",
+     "event": "RESUME (operator-approved when all rules pass)",
+     "equity": 530.86,
+     "dd_from_all_time_peak_pct": 18.81,
+     "evidence": {
+      "n": 862,
+      "mean_r": 0.317,
+      "pf": 1.58
+     }
+    },
+    {
+     "time": "2021-04-13 06:34:00+00:00",
+     "event": "HARD DD LATCH (permanent, operator only)",
+     "equity": 485.82,
+     "dd_pct": 25.7
+    }
+   ]
+  },
+  "E1|C_dd15": {
+   "params": {
+    "dd": 15,
+    "hard": 30,
+    "cooldown": 60,
+    "shadow_n": 0,
+    "cap": 3.0,
+    "review": 30,
+    "probation": 20
+   },
+   "final": 477.17,
+   "net": -22.83,
+   "max_dd_pct": 28.63,
+   "min_equity": 416.04,
+   "return_over_dd": -0.16,
+   "trades": 174,
+   "net_usd": -22.83,
+   "pf": 0.98,
+   "win": 0.299,
+   "exp_r": 0.06,
+   "t_r": 0.52,
+   "halts": 5,
+   "resumes": 5,
+   "hard_latch": false,
+   "review_fails": 33,
+   "trades_after_first_resume": 166,
+   "net_after_first_resume": 36.32,
+   "losses_after_first_resume": -1072.67,
+   "skipped_trades": 586,
+   "skipped_net": 1637.12,
+   "missed_winners": 211,
+   "missed_winner_usd": 10615.33,
+   "avoided_losers_usd": -8978.21,
+   "recovery_days_per_halt": [
+    247,
+    930,
+    315,
+    null,
+    null
+   ],
+   "by_split_net": {
+    "train": -23.43,
+    "validation": -60.53,
+    "oos": 61.13,
+    "forward": 0.0
+   },
+   "by_year_net": {
+    "2014": -60.73,
+    "2015": 10.47,
+    "2016": -17.49,
+    "2017": 110.31,
+    "2018": -55.45,
+    "2020": -11.15,
+    "2021": 0.61,
+    "2022": -27.75,
+    "2023": -32.78,
+    "2024": 72.79,
+    "2025": -11.66
+   },
+   "events": [
+    {
+     "time": "2014-02-25 15:05:00+00:00",
+     "event": "DD HALT",
+     "equity": 440.85,
+     "dd_segment_pct": 16.28,
+     "dd_all_pct": 16.28
+    },
+    {
+     "time": "2014-04-28 06:01:00+00:00",
+     "event": "RESUME (operator-approved when all rules pass)",
+     "equity": 440.85,
+     "dd_from_all_time_peak_pct": 16.28,
+     "evidence": {
+      "n": 550,
+      "mean_r": 0.245,
+      "pf": 1.42
+     }
+    },
+    {
+     "time": "2014-12-15 19:32:00+00:00",
+     "event": "DD HALT",
+     "equity": 439.27,
+     "dd_segment_pct": 17.24,
+     "dd_all_pct": 17.24
+    },
+    {
+     "time": "2015-02-16 14:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 439.27
+    },
+    {
+     "time": "2015-03-23 02:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 439.27
+    },
+    {
+     "time": "2015-04-23 17:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 439.27
+    },
+    {
+     "time": "2015-05-27 10:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 439.27
+    },
+    {
+     "time": "2015-07-06 02:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 439.27
+    },
+    {
+     "time": "2015-08-10 05:01:00+00:00",
+     "event": "RESUME (operator-approved when all rules pass)",
+     "equity": 439.27,
+     "dd_from_all_time_peak_pct": 17.24,
+     "evidence": {
+      "n": 972,
+      "mean_r": 0.144,
+      "pf": 1.24
+     }
+    },
+    {
+     "time": "2016-08-22 00:23:00+00:00",
+     "event": "DD HALT",
+     "equity": 432.25,
+     "dd_segment_pct": 16.3,
+     "dd_all_pct": 18.56
+    },
+    {
+     "time": "2016-10-26 17:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 432.25
+    },
+    {
+     "time": "2016-12-05 18:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 432.25
+    },
+    {
+     "time": "2017-01-05 06:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 432.25
+    },
+    {
+     "time": "2017-02-13 02:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 432.25
+    },
+    {
+     "time": "2017-03-16 06:01:00+00:00",
+     "event": "RESUME (operator-approved when all rules pass)",
+     "equity": 432.25,
+     "dd_from_all_time_peak_pct": 18.56,
+     "evidence": {
+      "n": 928,
+      "mean_r": 0.294,
+      "pf": 1.53
+     }
+    },
+    {
+     "time": "2018-04-10 11:33:00+00:00",
+     "event": "DD HALT",
+     "equity": 487.11,
+     "dd_segment_pct": 16.43,
+     "dd_all_pct": 16.43
+    },
+    {
+     "time": "2018-06-19 17:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 487.11
+    },
+    {
+     "time": "2018-07-23 09:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 487.11
+    },
+    {
+     "time": "2018-08-23 01:16:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 487.11
+    },
+    {
+     "time": "2018-10-04 01:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 487.11
+    },
+    {
+     "time": "2018-11-09 10:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 487.11
+    },
+    {
+     "time": "2018-12-17 08:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 487.11
+    },
+    {
+     "time": "2019-01-22 14:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 487.11
+    },
+    {
+     "time": "2019-02-28 14:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 487.11
+    },
+    {
+     "time": "2019-04-01 05:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 487.11
+    },
+    {
+     "time": "2019-05-02 13:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 487.11
+    },
+    {
+     "time": "2019-06-06 17:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 487.11
+    },
+    {
+     "time": "2019-07-08 05:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 487.11
+    },
+    {
+     "time": "2019-08-13 09:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 487.11
+    },
+    {
+     "time": "2019-09-18 13:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 487.11
+    },
+    {
+     "time": "2019-10-29 10:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 487.11
+    },
+    {
+     "time": "2019-12-03 14:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 487.11
+    },
+    {
+     "time": "2020-01-06 18:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 487.11
+    },
+    {
+     "time": "2020-02-06 14:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 487.11
+    },
+    {
+     "time": "2020-03-09 02:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 487.11
+    },
+    {
+     "time": "2020-04-09 08:01:00+00:00",
+     "event": "RESUME (operator-approved when all rules pass)",
+     "equity": 487.11,
+     "dd_from_all_time_peak_pct": 16.43,
+     "evidence": {
+      "n": 886,
+      "mean_r": 0.23,
+      "pf": 1.41
+     }
+    },
+    {
+     "time": "2023-06-06 12:21:00+00:00",
+     "event": "DD HALT",
+     "equity": 416.04,
+     "dd_segment_pct": 17.39,
+     "dd_all_pct": 28.63
+    },
+    {
+     "time": "2023-08-07 17:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 416.04
+    },
+    {
+     "time": "2023-09-07 17:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 416.04
+    },
+    {
+     "time": "2023-10-10 09:01:00+00:00",
+     "event": "REVIEW FAIL",
+     "failed": [
+      "recent_lab_evidence"
+     ],
+     "equity": 416.04
+    }
+   ]
+  }
+ },
+ "4_monte_carlo_E2_bootstrap": {
+  "A_dd10": {
+   "runs": 300,
+   "p_net_positive": 0.353,
+   "median_final": 460.57,
+   "p5_final": 368.17,
+   "p95_final": 741.19,
+   "median_max_dd_pct": 12.39,
+   "p_equity_below_250": 0.01
+  },
+  "B_dd10": {
+   "runs": 300,
+   "p_net_positive": 0.33,
+   "median_final": 414.95,
+   "p5_final": 295.84,
+   "p95_final": 916.36,
+   "median_max_dd_pct": 27.61,
+   "p_equity_below_250": 0.017
+  },
+  "C_dd10": {
+   "runs": 300,
+   "p_net_positive": 0.417,
+   "median_final": 459.19,
+   "p5_final": 345.8,
+   "p95_final": 1223.36,
+   "median_max_dd_pct": 25.71,
+   "p_equity_below_250": 0.013
+  },
+  "A_dd15": {
+   "runs": 300,
+   "p_net_positive": 0.29,
+   "median_final": 439.09,
+   "p5_final": 345.14,
+   "p95_final": 749.01,
+   "median_max_dd_pct": 17.94,
+   "p_equity_below_250": 0.01
+  },
+  "B_dd15": {
+   "runs": 300,
+   "p_net_positive": 0.317,
+   "median_final": 412.67,
+   "p5_final": 245.9,
+   "p95_final": 1223.05,
+   "median_max_dd_pct": 32.39,
+   "p_equity_below_250": 0.06
+  },
+  "C_dd15": {
+   "runs": 300,
+   "p_net_positive": 0.367,
+   "median_final": 429.42,
+   "p5_final": 311.19,
+   "p95_final": 1135.57,
+   "median_max_dd_pct": 30.8,
+   "p_equity_below_250": 0.017
+  },
+  "none": {
+   "runs": 300,
+   "p_net_positive": 0.277,
+   "median_final": -6.47,
+   "p5_final": -87.54,
+   "p95_final": 2432.97,
+   "median_max_dd_pct": 100.71,
+   "p_equity_below_250": 0.833
+  }
+ },
+ "5_random_resume_benchmark_E2": {
+  "B_dd10": {
+   "post_first_halt_trades_taken": 13,
+   "of_pool": 740,
+   "policy_net_after_first_halt": -72.73,
+   "random_mean": 4.52,
+   "random_p5": -262.05,
+   "random_p95": 305.1,
+   "p_random_ge_policy": 0.674
+  },
+  "B_dd15": {
+   "post_first_halt_trades_taken": 8,
+   "of_pool": 736,
+   "policy_net_after_first_halt": -74.6,
+   "random_mean": -3.27,
+   "random_p5": -217.33,
+   "random_p95": 248.92,
+   "p_random_ge_policy": 0.712
+  },
+  "C_dd10": {
+   "post_first_halt_trades_taken": 168,
+   "of_pool": 740,
+   "policy_net_after_first_halt": 202.44,
+   "random_mean": 1.32,
+   "random_p5": -928.11,
+   "random_p95": 922.58,
+   "p_random_ge_policy": 0.357
+  },
+  "C_dd15": {
+   "post_first_halt_trades_taken": 342,
+   "of_pool": 736,
+   "policy_net_after_first_halt": 941.14,
+   "random_mean": 10.69,
+   "random_p5": -1092.96,
+   "random_p95": 1145.28,
+   "p_random_ge_policy": 0.086
+  }
+ }
+}

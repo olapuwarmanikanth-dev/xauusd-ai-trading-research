@@ -1,0 +1,139 @@
+"""Agent 7 validation of the H4 Heikin Ashi colour-stop candidate (scripts/research_ha_sl5.py), with the predefined
+rules of settings [validation]. The strategy has no fixed initial risk, so expectancy is in $ per trade (not R).
+Checks: min trades (train), PF train/validation/oos, expectancy > 0 in all splits, yearly walk-forward share,
+Monte Carlo (bootstrap of train..oos trades from $500: p5 net > 0 and p95 max DD <= limit), cost stress (spread x2,
+slippage x2 on validation+oos: PF >= limit), max DD per split (each split from $500), positive months per split,
+parameter stability (stop buffer $3/$4/$6/$7/$10: share with train expectancy > 0).
+    python scripts/validate_ha_sl5.py [TF]"""
+
+import sys
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from agents.validation_agent import monte_carlo  # noqa: E402
+from scripts.research_ha_sl5 import run  # noqa: E402
+from xr import config  # noqa: E402
+from xr import indicators as ind  # noqa: E402
+from xr.data.store import Store  # noqa: E402
+
+START = "2014-01-01"
+BUFFERS = [3.0, 4.0, 6.0, 7.0, 10.0]
+
+
+def cut(tr, a, b):
+    a, b = pd.Timestamp(a, tz="UTC"), pd.Timestamp(b, tz="UTC")
+    return tr[(tr.exit_utc >= a) & (tr.exit_utc < b)]
+
+
+def stats(tr, start_bal=500.0):
+    if tr.empty:
+        return {"trades": 0, "net": 0.0, "pf": 0.0, "exp": -1.0, "win": 0.0, "dd": 0.0, "pos_months": 0.0}
+    p = tr.sort_values("exit_utc").pnl_usd.to_numpy()
+    eq = start_bal + np.cumsum(p)
+    peak = np.maximum.accumulate(np.concatenate([[start_bal], eq]))[1:]
+    dd = float(np.max(np.where(peak > 0, (peak - eq) / peak, 1.0)) * 100)
+    gl = -p[p < 0].sum()
+    months = tr.groupby(tr.exit_utc.dt.strftime("%Y-%m")).pnl_usd.sum()
+    return {"trades": len(p), "net": float(p.sum()), "pf": float(p[p > 0].sum() / gl) if gl > 0 else 99.0,
+            "exp": float(p.mean()), "win": float((p > 0).mean() * 100), "dd": dd,
+            "pos_months": float((months > 0).mean() * 100)}
+
+
+def main(tf):
+    s = config.load()
+    st = Store(s.path("historical"))
+    v, sp = s["validation"], s.splits
+    span = {k: sp[k] for k in ("train", "validation", "oos", "forward")}
+    print(f"[{tf}] base run ...", flush=True)
+    base = run(tf, START, s, st)
+    m = {k: stats(cut(base, *span[k])) for k in span}
+    print(f"[{tf}] cost stress run ...", flush=True)
+    stress_all = run(tf, sp["validation"][0].isoformat(), s, st, cost_mult=2.0)
+    stress = stats(cut(stress_all, sp["validation"][0], sp["oos"][1]))
+    all_tr = cut(base, sp["train"][0], sp["oos"][1])
+    years = all_tr.groupby(all_tr.exit_utc.dt.year).pnl_usd.sum()
+    wf = float((years > 0).mean())
+    mc = monte_carlo(all_tr.sort_values("exit_utc").pnl_usd.to_numpy(), s["account"]["start_balance"], v["mc_runs"])
+    stab = {}
+    for b in BUFFERS:
+        print(f"[{tf}] stability buffer ${b} ...", flush=True)
+        t = run(tf, START, s, st, buf=b)
+        stab[b] = (stats(cut(t, *span["train"])), stats(cut(t, sp["train"][0], sp["oos"][1])))
+    stab_share = float(np.mean([x[0]["exp"] > 0 for x in stab.values()]))
+    # regime: with / against the H4 EMA50 slope at entry (bar closed before entry)
+    h4 = st.read("H4", pd.Timestamp(START, tz="UTC") - pd.Timedelta(days=120))
+    h4["trend"] = np.sign(ind.ema(h4.close, 50).diff(5))
+    h4["avail"] = h4.time + pd.Timedelta(hours=4)
+    lab = pd.merge_asof(all_tr.sort_values("entry_utc"), h4[["avail", "trend"]], left_on="entry_utc",
+                        right_on="avail")
+    lab["reg"] = np.where(lab.trend * lab.direction > 0, "with H4 trend", "against H4 trend")
+    reg = lab.groupby("reg").pnl_usd.agg(["count", "mean", "sum"])
+    side = all_tr.groupby("direction").pnl_usd.agg(["count", "mean", "sum"])
+
+    checks = {
+        "min_trades_train": m["train"]["trades"] >= v["min_trades_train"],
+        "pf_train": m["train"]["pf"] >= v["min_pf_train"],
+        "pf_validation": m["validation"]["pf"] >= v["min_pf_validation"],
+        "pf_oos": m["oos"]["pf"] >= v["min_pf_oos"],
+        "expectancy_all_splits": all(m[k]["exp"] > v["min_expectancy_r"] for k in ("train", "validation", "oos")),
+        "walk_forward_years": wf >= v["min_walkforward_positive_share"],
+        "monte_carlo": (mc["p5_net"] or -1) > 0 and (mc["p95_max_dd_pct"] or 999) <= v["max_mc_p95_dd_pct"],
+        "cost_stress": stress["pf"] >= v["min_pf_cost_stress"],
+        "max_drawdown": all(m[k]["dd"] <= v["max_dd_pct"] for k in ("train", "validation", "oos")),
+        "monthly_consistency": all(m[k]["pos_months"] >= v["min_positive_months_pct"]
+                                   for k in ("train", "validation", "oos")),
+        "parameter_stability": stab_share >= v["min_param_stability_share"],
+    }
+    passed = all(checks.values())
+
+    L = [f"# Agent 7 validation - Heikin Ashi colour-stop ({tf}, buffer $5)", "",
+         f"Generated by scripts/validate_ha_sl5.py. Data {START} .. 2026-10-19, $500, 0.01 lot, spread floor + "
+         "slippage, M1 stop checks, swap NOT included. Expectancy is $ per trade (no fixed initial risk).", "",
+         f"**VERDICT: {'PASS' if passed else 'FAIL'}**" + ("" if passed else " - failed: " +
+                                                          ", ".join(k for k, x in checks.items() if not x)), "",
+         "## Checks", "", "| Check | Result | Value | Rule |", "|---|---|---|---|"]
+    val = {"min_trades_train": (m["train"]["trades"], f">= {v['min_trades_train']}"),
+           "pf_train": (f"{m['train']['pf']:.2f}", f">= {v['min_pf_train']}"),
+           "pf_validation": (f"{m['validation']['pf']:.2f}", f">= {v['min_pf_validation']}"),
+           "pf_oos": (f"{m['oos']['pf']:.2f}", f">= {v['min_pf_oos']}"),
+           "expectancy_all_splits": (" / ".join(f"${m[k]['exp']:+.2f}" for k in ("train", "validation", "oos")),
+                                     "> 0 each"),
+           "walk_forward_years": (f"{wf:.0%} of {len(years)} years", f">= {v['min_walkforward_positive_share']:.0%}"),
+           "monte_carlo": (f"p5 net ${mc['p5_net']:+.0f}, p95 DD {mc['p95_max_dd_pct']}%",
+                           f"p5 > 0 and DD <= {v['max_mc_p95_dd_pct']}%"),
+           "cost_stress": (f"PF {stress['pf']:.2f}, net ${stress['net']:+.0f}", f"PF >= {v['min_pf_cost_stress']}"),
+           "max_drawdown": (" / ".join(f"{m[k]['dd']:.0f}%" for k in ("train", "validation", "oos")),
+                            f"<= {v['max_dd_pct']}% each"),
+           "monthly_consistency": (" / ".join(f"{m[k]['pos_months']:.0f}%" for k in ("train", "validation", "oos")),
+                                   f">= {v['min_positive_months_pct']}% each"),
+           "parameter_stability": (f"{stab_share:.0%} of {len(BUFFERS)} buffers",
+                                   f">= {v['min_param_stability_share']:.0%}")}
+    for k, x in checks.items():
+        L.append(f"| {k} | {'PASS' if x else 'FAIL'} | {val[k][0]} | {val[k][1]} |")
+    L += ["", "## Splits (each split from $500)", "",
+          "| Split | Start Balance | P/L | Return | End Balance | Trades | Win % | PF | Max DD | Positive months |",
+          "|---|---|---|---|---|---|---|---|---|---|"]
+    for k, x in m.items():
+        L.append(f"| {k} | $500.00 | ${x['net']:+.2f} | {x['net'] / 5:+.1f}% | ${500 + x['net']:.2f} | {x['trades']} | "
+                 f"{x['win']:.1f}% | {x['pf']:.2f} | {x['dd']:.1f}% | {x['pos_months']:.0f}% |")
+    L += ["", "## Yearly P/L (2014..2025)", "", "| Year | P/L |", "|---|---|"]
+    L += [f"| {y} | ${p:+.2f} |" for y, p in years.items()]
+    L += ["", "## Stop-buffer stability", "", "| Buffer | Train trades | Train P/L | Train PF | 2014-25 P/L | 2014-25 PF | "
+          "2014-25 max DD |", "|---|---|---|---|---|---|---|"]
+    L += [f"| ${b:.0f} | {a['trades']} | ${a['net']:+.2f} | {a['pf']:.2f} | ${z['net']:+.2f} | {z['pf']:.2f} | "
+          f"{z['dd']:.1f}% |" for b, (a, z) in stab.items()]
+    L += ["", "## Regime / side (2014-2025)", "", "| Group | Trades | Avg $ | Total $ |", "|---|---|---|---|"]
+    L += [f"| {g} | {int(r['count'])} | {r['mean']:+.2f} | {r['sum']:+.2f} |" for g, r in reg.iterrows()]
+    L += [f"| {'long' if d == 1 else 'short'} | {int(r['count'])} | {r['mean']:+.2f} | {r['sum']:+.2f} |"
+          for d, r in side.iterrows()]
+    out = ROOT / "reports" / "rankings" / f"ha_sl5_validation_{tf}.md"
+    out.write_text("\n".join(L) + "\n", encoding="utf-8")
+    print("\n".join(L))
+
+
+if __name__ == "__main__":
+    main(sys.argv[1] if len(sys.argv) > 1 else "H4")

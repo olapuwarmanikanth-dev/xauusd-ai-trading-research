@@ -1,0 +1,29 @@
+{
+ "policy": "fixed_min",
+ "risk_pct": null,
+ "trades": 132,
+ "expected_basis": "fixed 0.01 lot - no risk budget; compared with 1% reference",
+ "actual_risk_usd": {
+  "mean": 16.5,
+  "median": 13.05,
+  "p90": 22.69,
+  "max": 87.33,
+  "min": 7.63
+ },
+ "actual_risk_pct_of_balance": {
+  "mean": 2.17,
+  "median": 1.81,
+  "max": 8.33
+ },
+ "stop_distance_price": {
+  "mean": 15.97,
+  "median": 12.43,
+  "max": 86.98
+ },
+ "trades_above_expected": 132,
+ "trades_above_2x_expected": 51,
+ "trades_above_5pct_of_balance": 5,
+ "sl_exits": 76,
+ "avg_sl_loss_usd": -17.53,
+ "largest_single_loss_usd": -87.13
+}

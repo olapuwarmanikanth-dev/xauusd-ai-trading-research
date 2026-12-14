@@ -1,0 +1,7 @@
+{
+ "execution_fix": "symmetric exec_ref (code in research copy)",
+ "risk": {
+  "sizing": "risk_pct",
+  "risk_pct": 0.5
+ }
+}

@@ -1,0 +1,1 @@
+2026-12-08 ~05:04 UTC laptop power-off interrupted E2 (cycle ~10951), E4a (~3840), E4b (~4201). DB integrity ok, no open positions. Resumed 05:37 UTC from the saved replay_i state (resume_from in replay_progress.log). Equity rows after the last 50-cycle flush may be missing for the gap; trades/balance come from the DB.

@@ -1,0 +1,5 @@
+strategy,trades,wins,losses,win_rate,net_usd,gross_profit,gross_loss,profit_factor,avg_win,avg_loss,exp_usd,exp_r,max_dd_usd_closed
+dual_thrust M15,6,2,4,0.3333,-12.47,3.91,-16.38,0.239,1.96,-4.09,-2.078,-0.3033,12.99
+rsi_reversion H4,7,2,5,0.2857,6.08,35.73,-29.65,1.205,17.86,-5.93,0.869,0.3104,23.77
+dual_thrust H1,42,15,27,0.3571,31.61,157.64,-126.03,1.251,10.51,-4.67,0.753,0.1802,39.2
+triangle_breakout H1,61,21,40,0.3443,51.22,233.55,-182.33,1.281,11.12,-4.56,0.84,0.2306,35.08

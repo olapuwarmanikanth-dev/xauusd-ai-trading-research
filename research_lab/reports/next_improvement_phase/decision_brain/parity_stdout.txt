@@ -1,0 +1,21 @@
+{
+ "n": 3747,
+ "errors": 0,
+ "identical_when_off": 3747,
+ "illegal_wait_to_trade": 0,
+ "old_actions": {
+  "WAIT": 3509,
+  "BUY": 146,
+  "SELL": 92
+ },
+ "gated_actions": {
+  "WAIT": 3615,
+  "BUY": 85,
+  "SELL": 47
+ },
+ "journal_verify": [
+  true,
+  3747
+ ],
+ "seconds": 3022
+}

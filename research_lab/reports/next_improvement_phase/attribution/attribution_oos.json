@@ -1,0 +1,136 @@
+{
+ "window": [
+  "2013-01-01 00:00:00+00:00",
+  "2026-12-11 00:00:00+00:00"
+ ],
+ "segment_latches": [],
+ "lab_trades": 331,
+ "by_cause": [
+  {
+   "cause": "TAKEN",
+   "lab_trades": 136,
+   "sum_R": 28.78,
+   "mean_R": 0.212
+  },
+  {
+   "cause": "C2 choppy regime",
+   "lab_trades": 56,
+   "sum_R": 9.24,
+   "mean_R": 0.165
+  },
+  {
+   "cause": "no agent decision with this signal (agent in another position / signal differs / data)",
+   "lab_trades": 39,
+   "sum_R": 12.88,
+   "mean_R": 0.33
+  },
+  {
+   "cause": "C2 choppy regime + C9 discipline",
+   "lab_trades": 27,
+   "sum_R": 0.75,
+   "mean_R": 0.028
+  },
+  {
+   "cause": "C1 news / abnormal market window + C9 discipline",
+   "lab_trades": 26,
+   "sum_R": 10.4,
+   "mean_R": 0.4
+  },
+  {
+   "cause": "C1 news / abnormal market window",
+   "lab_trades": 22,
+   "sum_R": 5.74,
+   "mean_R": 0.261
+  },
+  {
+   "cause": "C1 news / abnormal market window + C2 choppy regime + C9 discipline",
+   "lab_trades": 5,
+   "sum_R": 2.19,
+   "mean_R": 0.438
+  },
+  {
+   "cause": "C1 news / abnormal market window + C2 choppy regime",
+   "lab_trades": 5,
+   "sum_R": 2.13,
+   "mean_R": 0.426
+  },
+  {
+   "cause": "C11 against the D1 trend (D1 close vs EMA50) + C2 choppy regime",
+   "lab_trades": 4,
+   "sum_R": -0.36,
+   "mean_R": -0.09
+  },
+  {
+   "cause": "C9 discipline",
+   "lab_trades": 3,
+   "sum_R": 5.76,
+   "mean_R": 1.92
+  },
+  {
+   "cause": "C11 against the D1 trend (D1 close vs EMA50) + C2 choppy regime + C9 discipline",
+   "lab_trades": 2,
+   "sum_R": -2.01,
+   "mean_R": -1.004
+  },
+  {
+   "cause": "C1 news / abnormal market window + C11 against the D1 trend (D1 close vs EMA50) + C2 choppy regime",
+   "lab_trades": 1,
+   "sum_R": -1.01,
+   "mean_R": -1.006
+  },
+  {
+   "cause": "C11 against the D1 trend (D1 close vs EMA50)",
+   "lab_trades": 1,
+   "sum_R": -1.01,
+   "mean_R": -1.011
+  },
+  {
+   "cause": "C2 choppy regime + C7 risk/reward 1.37 < 1.5 + C9 discipline",
+   "lab_trades": 1,
+   "sum_R": 2.62,
+   "mean_R": 2.616
+  },
+  {
+   "cause": "C10 risk engine + C9 discipline",
+   "lab_trades": 1,
+   "sum_R": -1.01,
+   "mean_R": -1.007
+  },
+  {
+   "cause": "C1 news / abnormal market window + C7 risk/reward 1.33 < 1.5 + C9 discipline",
+   "lab_trades": 1,
+   "sum_R": -1.01,
+   "mean_R": -1.005
+  },
+  {
+   "cause": "C10 risk engine",
+   "lab_trades": 1,
+   "sum_R": -0.69,
+   "mean_R": -0.686
+  }
+ ],
+ "hypotheses": {
+  "C2": {
+   "n": 56,
+   "mean": 0.165,
+   "sum": 9.23,
+   "t": 0.73,
+   "p": 0.23118938627525962,
+   "holm_p": 0.23118938627525962,
+   "confirmed": false
+  },
+  "C9": {
+   "n": 3,
+   "mean": 1.92,
+   "sum": 5.76,
+   "t": 2.64,
+   "p": 0.004154838117814434,
+   "holm_p": 0.008309676235628867,
+   "confirmed": false
+  }
+ },
+ "control_C1_C9": {
+  "n": 27,
+  "mean": 0.348
+ }
+}

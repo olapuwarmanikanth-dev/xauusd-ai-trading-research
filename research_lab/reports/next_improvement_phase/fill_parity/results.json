@@ -1,0 +1,207 @@
+{
+ "coverage": "21774/24764 lab trades with all three M1 prices",
+ "ref_minus_paper": {
+  "n": 21774,
+  "mean_usd": 0.0607,
+  "median": 0.02,
+  "t": 10.65,
+  "share_pos": 0.524,
+  "p95_abs": 1.4
+ },
+ "live_minus_paper": {
+  "n": 21774,
+  "mean_usd": 0.0011,
+  "median": 0.0,
+  "t": 2.47,
+  "share_pos": 0.32,
+  "p95_abs": 0.1
+ },
+ "ref_minus_live": {
+  "n": 21774,
+  "mean_usd": 0.0596,
+  "median": 0.02,
+  "t": 10.54,
+  "share_pos": 0.525,
+  "p95_abs": 1.38
+ },
+ "by_strategy_ref_minus_paper": {
+  "adx_momentum H4": {
+   "n": 368,
+   "mean_usd": -0.0496,
+   "median": -0.005,
+   "t": -0.83,
+   "share_pos": 0.47,
+   "p95_abs": 2.33
+  },
+  "adx_smas H4": {
+   "n": 118,
+   "mean_usd": 0.0197,
+   "median": 0.035,
+   "t": 0.3,
+   "share_pos": 0.568,
+   "p95_abs": 1.24
+  },
+  "asian_range_breakout H4": {
+   "n": 2438,
+   "mean_usd": 0.0591,
+   "median": 0.02,
+   "t": 3.04,
+   "share_pos": 0.523,
+   "p95_abs": 1.68
+  },
+  "atr_breakout H4": {
+   "n": 224,
+   "mean_usd": 0.067,
+   "median": 0.1,
+   "t": 1.1,
+   "share_pos": 0.567,
+   "p95_abs": 1.71
+  },
+  "awesome_macd H4": {
+   "n": 359,
+   "mean_usd": 0.0023,
+   "median": 0.0,
+   "t": 0.07,
+   "share_pos": 0.474,
+   "p95_abs": 1.16
+  },
+  "bos_choch H4": {
+   "n": 774,
+   "mean_usd": 0.0309,
+   "median": 0.005,
+   "t": 1.09,
+   "share_pos": 0.5,
+   "p95_abs": 1.33
+  },
+  "dual_thrust H1": {
+   "n": 2029,
+   "mean_usd": 0.135,
+   "median": 0.05,
+   "t": 5.58,
+   "share_pos": 0.562,
+   "p95_abs": 1.79
+  },
+  "dual_thrust M15": {
+   "n": 256,
+   "mean_usd": 0.3428,
+   "median": 0.11,
+   "t": 2.18,
+   "share_pos": 0.574,
+   "p95_abs": 2.42
+  },
+  "ema_pullback H4": {
+   "n": 1954,
+   "mean_usd": 0.0848,
+   "median": 0.02,
+   "t": 5.98,
+   "share_pos": 0.537,
+   "p95_abs": 1.07
+  },
+  "ema_stack_pullback H4": {
+   "n": 661,
+   "mean_usd": 0.0779,
+   "median": 0.02,
+   "t": 3.48,
+   "share_pos": 0.531,
+   "p95_abs": 0.96
+  },
+  "force_index H4": {
+   "n": 1489,
+   "mean_usd": 0.0513,
+   "median": 0.02,
+   "t": 2.84,
+   "share_pos": 0.527,
+   "p95_abs": 1.19
+  },
+  "ichimoku H4": {
+   "n": 313,
+   "mean_usd": 0.0107,
+   "median": 0.0,
+   "t": 0.27,
+   "share_pos": 0.482,
+   "p95_abs": 1.57
+  },
+  "macd_cross H4": {
+   "n": 1730,
+   "mean_usd": 0.0313,
+   "median": 0.01,
+   "t": 1.73,
+   "share_pos": 0.514,
+   "p95_abs": 1.3
+  },
+  "obv_trend H4": {
+   "n": 1206,
+   "mean_usd": 0.036,
+   "median": 0.01,
+   "t": 1.83,
+   "share_pos": 0.509,
+   "p95_abs": 1.23
+  },
+  "power_tower H4": {
+   "n": 2130,
+   "mean_usd": 0.0301,
+   "median": 0.01,
+   "t": 1.95,
+   "share_pos": 0.501,
+   "p95_abs": 1.36
+  },
+  "rsi_reversion H4": {
+   "n": 1508,
+   "mean_usd": 0.0407,
+   "median": 0.02,
+   "t": 2.21,
+   "share_pos": 0.521,
+   "p95_abs": 1.31
+  },
+  "simple_momentum H4": {
+   "n": 1194,
+   "mean_usd": 0.0504,
+   "median": 0.02,
+   "t": 2.29,
+   "share_pos": 0.539,
+   "p95_abs": 1.29
+  },
+  "trend_rider H4": {
+   "n": 851,
+   "mean_usd": 0.1102,
+   "median": 0.03,
+   "t": 4.31,
+   "share_pos": 0.548,
+   "p95_abs": 1.28
+  },
+  "trendline_break H4": {
+   "n": 1147,
+   "mean_usd": 0.0578,
+   "median": 0.01,
+   "t": 2.28,
+   "share_pos": 0.508,
+   "p95_abs": 1.42
+  },
+  "triangle_breakout H1": {
+   "n": 1025,
+   "mean_usd": 0.0496,
+   "median": 0.02,
+   "t": 2.44,
+   "share_pos": 0.527,
+   "p95_abs": 1.23
+  }
+ },
+ "lifecycle_cases_usd": {
+  "SL": 0.92,
+  "TP": 1.4,
+  "EXPIRE": 0.51
+ },
+ "strategies_significant_t_gt_2": [
+  "asian_range_breakout H4",
+  "dual_thrust H1",
+  "dual_thrust M15",
+  "ema_pullback H4",
+  "ema_stack_pullback H4",
+  "force_index H4",
+  "rsi_reversion H4",
+  "simple_momentum H4",
+  "trend_rider H4",
+  "trendline_break H4",
+  "triangle_breakout H1"
+ ]
+}

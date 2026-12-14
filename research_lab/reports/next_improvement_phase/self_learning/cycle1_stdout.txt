@@ -1,0 +1,76 @@
+[      0s] regime parity {'rows': 18388, 'direction_match': 1.0, 'vol_match': 1.0}
+[      3s] ema_stack_pullback H4 2004: 26 trades
+[      7s] ema_stack_pullback H4 2005: 41 trades
+[     13s] ema_stack_pullback H4 2006: 50 trades
+[     20s] ema_stack_pullback H4 2007: 45 trades
+[     26s] ema_stack_pullback H4 2008: 31 trades
+[     37s] ema_stack_pullback H4 2009: 44 trades
+[     46s] ema_stack_pullback H4 2010: 41 trades
+[     60s] ema_stack_pullback H4 2011: 55 trades
+[     73s] ema_stack_pullback H4 2012: 49 trades
+[     84s] ema_stack_pullback H4 2013: 48 trades
+[     97s] ema_stack_pullback H4 2014: 62 trades
+[    112s] ema_stack_pullback H4 2015: 64 trades
+[    128s] ema_stack_pullback H4 2016: 53 trades
+[    141s] ema_stack_pullback H4 2017: 51 trades
+[    155s] ema_stack_pullback H4 2018: 68 trades
+[    166s] ema_stack_pullback H4 2019: 51 trades
+[    184s] ema_stack_pullback H4 2020: 65 trades
+[    198s] ema_stack_pullback H4 2021: 59 trades
+[    214s] ema_stack_pullback H4 2022: 71 trades
+[    232s] ema_stack_pullback H4 2023: 51 trades
+[    246s] ema_stack_pullback H4 2024: 59 trades
+[    266s] ema_stack_pullback H4 2025: 53 trades
+[    272s] ema_stack_pullback H4 2026: 33 trades
+[    280s] ema_pullback H4 2004: 66 trades
+[    292s] ema_pullback H4 2005: 114 trades
+[    313s] ema_pullback H4 2006: 145 trades
+[    343s] ema_pullback H4 2007: 158 trades
+[    373s] ema_pullback H4 2008: 123 trades
+[    408s] ema_pullback H4 2009: 133 trades
+[    446s] ema_pullback H4 2010: 153 trades
+[    489s] ema_pullback H4 2011: 162 trades
+[    529s] ema_pullback H4 2012: 165 trades
+[    582s] ema_pullback H4 2013: 187 trades
+[    640s] ema_pullback H4 2014: 183 trades
+[    681s] ema_pullback H4 2015: 174 trades
+[    721s] ema_pullback H4 2016: 160 trades
+[    767s] ema_pullback H4 2017: 143 trades
+[    823s] ema_pullback H4 2018: 217 trades
+[    879s] ema_pullback H4 2019: 185 trades
+[    938s] ema_pullback H4 2020: 205 trades
+[    984s] ema_pullback H4 2021: 179 trades
+[   1031s] ema_pullback H4 2022: 173 trades
+[   1071s] ema_pullback H4 2023: 134 trades
+[   1115s] ema_pullback H4 2024: 189 trades
+[   1169s] ema_pullback H4 2025: 174 trades
+[   1211s] ema_pullback H4 2026: 155 trades
+[   1213s] atr_breakout H4 2004: 14 trades
+[   1218s] atr_breakout H4 2005: 26 trades
+[   1222s] atr_breakout H4 2006: 26 trades
+[   1228s] atr_breakout H4 2007: 26 trades
+[   1235s] atr_breakout H4 2008: 21 trades
+[   1244s] atr_breakout H4 2009: 16 trades
+[   1256s] atr_breakout H4 2010: 29 trades
+[   1266s] atr_breakout H4 2011: 23 trades
+[   1276s] atr_breakout H4 2012: 27 trades
+[   1284s] atr_breakout H4 2013: 24 trades
+[   1296s] atr_breakout H4 2014: 20 trades
+[   1303s] atr_breakout H4 2015: 21 trades
+[   1313s] atr_breakout H4 2016: 21 trades
+[   1322s] atr_breakout H4 2017: 21 trades
+[   1331s] atr_breakout H4 2018: 16 trades
+[   1340s] atr_breakout H4 2019: 22 trades
+[   1345s] atr_breakout H4 2020: 20 trades
+[   1357s] atr_breakout H4 2021: 28 trades
+[   1366s] atr_breakout H4 2022: 21 trades
+[   1377s] atr_breakout H4 2023: 26 trades
+[   1386s] atr_breakout H4 2024: 17 trades
+[   1391s] atr_breakout H4 2025: 15 trades
+[   1394s] atr_breakout H4 2026: 12 trades
+[   1395s] trade parity {'regenerated': 5339, 'stored': 5340, 'matched': 5334, 'only_regenerated': 5, 'only_stored': 6, 'r_match_lt_0.01': 0.9998, 'pass': True}
+[   1395s] valid warning signs: ['HIGH_VOL']
+[   1396s] diagnosis done
+[   1408s] counterfactuals done
+[   1410s] hypotheses evaluated: H1=REJECTED, H2=REJECTED, H3=REJECTED, H4=REJECTED, H5=REJECTED, H6=REJECTED
+[   1411s] written

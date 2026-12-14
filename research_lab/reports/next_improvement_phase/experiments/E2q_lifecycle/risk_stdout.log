@@ -1,0 +1,43 @@
+{
+ "policy": "fixed_min",
+ "risk_pct": null,
+ "trades": 745,
+ "expected_basis": "fixed 0.01 lot - no risk budget; compared with 1% reference",
+ "actual_risk_usd": {
+  "mean": 25.28,
+  "median": 17.52,
+  "p90": 48.35,
+  "max": 285.08,
+  "min": 3.78
+ },
+ "actual_risk_pct_of_balance": {
+  "mean": 4.26,
+  "median": 2.99,
+  "max": 45.91
+ },
+ "stop_distance_price": {
+  "mean": 24.87,
+  "median": 17.1,
+  "max": 284.73
+ },
+ "trades_above_expected": 712,
+ "trades_above_2x_expected": 509,
+ "trades_above_5pct_of_balance": 174,
+ "sl_exits": 432,
+ "avg_sl_loss_usd": -26.03,
+ "largest_single_loss_usd": -284.92
+}
+ year  Trades  Start Balance  Expected Risk avg $  1% Ref avg $  SL Distance avg $/oz  Actual Risk avg $  Actual Risk max $  Actual Risk avg %  Actual Risk max %  Trades > Expected  Avg SL Loss $      P/L
+ 2014    67.0         500.00                  NaN          5.10                 12.91              13.52              34.39               2.66               6.90               65.0         -12.85     9.74
+ 2015    57.0         509.74                  NaN          4.61                 12.02              12.61              23.48               2.74               5.92               57.0         -11.10    52.98
+ 2016    66.0         562.72                  NaN          6.72                 14.59              15.07              41.27               2.25               6.67               60.0         -13.72   241.42
+ 2017    55.0         804.14                  NaN          8.69                 11.44              11.88              17.27               1.38               2.08               48.0         -11.50   150.33
+ 2018    51.0         954.47                  NaN          8.76                 11.16              11.53              18.51               1.31               1.90               45.0         -11.82  -159.96
+ 2019    60.0         794.51                  NaN          8.01                 13.10              13.48              27.27               1.66               3.32               52.0         -13.41    -6.58
+ 2020    54.0         787.93                  NaN          5.77                 27.88              28.26              71.38               5.08              11.18               53.0         -30.69  -355.86
+ 2021    61.0         432.07                  NaN          2.36                 20.28              20.63              35.37              11.60              45.91               61.0         -20.95  -324.45
+ 2022    62.0         107.62                  NaN          3.64                 20.81              21.16              52.69               8.10              31.60               62.0         -20.18   476.95
+ 2023    59.0         584.57                  NaN          5.38                 18.75              19.10              42.25               3.54               6.27               59.0         -19.74    22.02
+ 2024    51.0         606.59                  NaN          7.86                 27.49              27.86              53.56               3.55               6.42               51.0         -27.76   430.16
+ 2025    60.0        1036.75                  NaN         15.01                 48.84              49.19             172.88               3.24               8.45               57.0         -49.84   833.74
+ 2026    42.0        1870.49                  NaN         13.36                108.51             108.86             285.08               9.01              18.22               42.0        -113.67 -1334.45

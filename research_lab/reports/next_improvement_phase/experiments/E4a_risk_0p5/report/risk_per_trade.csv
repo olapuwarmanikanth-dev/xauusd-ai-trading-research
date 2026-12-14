@@ -1,0 +1,2 @@
+client_id,strategy,side,entry_utc,year,lots,balance_at_entry,policy,policy_risk_pct,expected_risk_usd,ref_1pct_risk_usd,entry,stop,stop_distance_price,actual_risk_usd,actual_risk_with_costs_usd,actual_risk_pct,risk_vs_expected,exit_reason,pnl_usd,r,realised_loss_usd
+xr-paper-10239,dual_thrust H1,SELL,2019-05-28 02:01:00+00:00,2019,0.01,500.0,risk_pct,0.5,2.5,5.0,1282.85,1284.82,1.97,1.97,2.32,0.46,0.93,SL,-2.07,-1.051,-2.07

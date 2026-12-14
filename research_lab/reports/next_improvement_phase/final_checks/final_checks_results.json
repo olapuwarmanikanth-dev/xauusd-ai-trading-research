@@ -1,0 +1,998 @@
+{
+ "cost_stop": {
+  "E6_3": {
+   "$5-10": {
+    "train": [
+     0.186,
+     668
+    ],
+    "validation": [
+     -1.011,
+     3
+    ],
+    "oos": [
+     NaN,
+     0
+    ],
+    "forward": [
+     NaN,
+     0
+    ]
+   },
+   "$10-20": {
+    "train": [
+     0.265,
+     1248
+    ],
+    "validation": [
+     0.251,
+     341
+    ],
+    "oos": [
+     0.13,
+     77
+    ],
+    "forward": [
+     NaN,
+     0
+    ]
+   },
+   "$20-40": {
+    "train": [
+     0.036,
+     169
+    ],
+    "validation": [
+     0.43,
+     124
+    ],
+    "oos": [
+     0.488,
+     313
+    ],
+    "forward": [
+     -1.005,
+     1
+    ]
+   },
+   ">$40": {
+    "train": [
+     -1.002,
+     3
+    ],
+    "validation": [
+     -1.002,
+     8
+    ],
+    "oos": [
+     0.73,
+     117
+    ],
+    "forward": [
+     0.182,
+     205
+    ]
+   }
+  },
+  "ALL20": {
+   "<$5": {
+    "train": [
+     0.126,
+     774
+    ],
+    "validation": [
+     0.633,
+     10
+    ],
+    "oos": [
+     NaN,
+     0
+    ],
+    "forward": [
+     -5.743,
+     1
+    ]
+   },
+   "$5-10": {
+    "train": [
+     0.1,
+     3771
+    ],
+    "validation": [
+     0.014,
+     415
+    ],
+    "oos": [
+     0.006,
+     114
+    ],
+    "forward": [
+     -1.011,
+     1
+    ]
+   },
+   "$10-20": {
+    "train": [
+     0.135,
+     8203
+    ],
+    "validation": [
+     0.181,
+     1745
+    ],
+    "oos": [
+     0.254,
+     657
+    ],
+    "forward": [
+     7.042,
+     2
+    ]
+   },
+   "$20-40": {
+    "train": [
+     -0.027,
+     2412
+    ],
+    "validation": [
+     0.111,
+     1581
+    ],
+    "oos": [
+     0.189,
+     2012
+    ],
+    "forward": [
+     0.213,
+     147
+    ]
+   },
+   ">$40": {
+    "train": [
+     -0.019,
+     149
+    ],
+    "validation": [
+     0.071,
+     50
+    ],
+    "oos": [
+     0.181,
+     1099
+    ],
+    "forward": [
+     0.115,
+     1621
+    ]
+   }
+  }
+ },
+ "news": {
+  "E6_3": {
+   "entry_within_2h_FOMC": {
+    "train": [
+     0.288,
+     14
+    ],
+    "validation": [
+     -0.379,
+     7
+    ],
+    "oos": [
+     1.047,
+     4
+    ],
+    "forward": [
+     2.882,
+     1
+    ]
+   },
+   "entry_within_2h_NFP": {
+    "train": [
+     0.265,
+     36
+    ],
+    "validation": [
+     0.698,
+     13
+    ],
+    "oos": [
+     -0.481,
+     5
+    ],
+    "forward": [
+     1.842,
+     3
+    ]
+   },
+   "other_entries": {
+    "train": [
+     0.218,
+     2038
+    ],
+    "validation": [
+     0.267,
+     456
+    ],
+    "oos": [
+     0.495,
+     498
+    ],
+    "forward": [
+     0.138,
+     202
+    ]
+   },
+   "event_during_hold": {
+    "train": [
+     0.648,
+     546
+    ],
+    "validation": [
+     0.473,
+     118
+    ],
+    "oos": [
+     0.567,
+     136
+    ],
+    "forward": [
+     0.97,
+     33
+    ]
+   },
+   "no_event_during_hold": {
+    "train": [
+     0.068,
+     1542
+    ],
+    "validation": [
+     0.202,
+     358
+    ],
+    "oos": [
+     0.461,
+     371
+    ],
+    "forward": [
+     0.025,
+     173
+    ]
+   }
+  },
+  "ALL20": {
+   "entry_within_2h_FOMC": {
+    "train": [
+     0.483,
+     134
+    ],
+    "validation": [
+     0.166,
+     44
+    ],
+    "oos": [
+     0.487,
+     42
+    ],
+    "forward": [
+     0.465,
+     11
+    ]
+   },
+   "entry_within_2h_NFP": {
+    "train": [
+     0.115,
+     279
+    ],
+    "validation": [
+     0.184,
+     79
+    ],
+    "oos": [
+     -0.203,
+     51
+    ],
+    "forward": [
+     0.267,
+     28
+    ]
+   },
+   "other_entries": {
+    "train": [
+     0.095,
+     14896
+    ],
+    "validation": [
+     0.132,
+     3678
+    ],
+    "oos": [
+     0.194,
+     3789
+    ],
+    "forward": [
+     0.123,
+     1733
+    ]
+   },
+   "event_during_hold": {
+    "train": [
+     0.502,
+     3956
+    ],
+    "validation": [
+     0.466,
+     897
+    ],
+    "oos": [
+     0.458,
+     1041
+    ],
+    "forward": [
+     0.679,
+     443
+    ]
+   },
+   "no_event_during_hold": {
+    "train": [
+     -0.042,
+     11353
+    ],
+    "validation": [
+     0.03,
+     2904
+    ],
+    "oos": [
+     0.095,
+     2841
+    ],
+    "forward": [
+     -0.057,
+     1329
+    ]
+   }
+  }
+ },
+ "heat": {
+  "E6_3": {
+   "ONE": {
+    "final": 2890.11,
+    "maxdd%": 54.6,
+    "lowest": 425.75,
+    "trades": 587,
+    "by_split": {
+     "train": {
+      "net": 275.25,
+      "maxdd%": 54.6,
+      "n": 372
+     },
+     "validation": {
+      "net": 513.84,
+      "maxdd%": 32.2,
+      "n": 90
+     },
+     "oos": {
+      "net": 271.71,
+      "maxdd%": 26.6,
+      "n": 86
+     },
+     "forward": {
+      "net": 1329.31,
+      "maxdd%": 13.7,
+      "n": 39
+     }
+    }
+   },
+   "PYRAMID_MAX3": {
+    "grid": {
+     "None": {
+      "final": 4404.21,
+      "maxdd%": 57.7,
+      "lowest": 479.55,
+      "trades": 1233,
+      "by_split": {
+       "train": {
+        "net": 248.24,
+        "maxdd%": 55.5,
+        "n": 776
+       },
+       "validation": {
+        "net": 722.76,
+        "maxdd%": 57.7,
+        "n": 184
+       },
+       "oos": {
+        "net": 1485.94,
+        "maxdd%": 30.3,
+        "n": 186
+       },
+       "forward": {
+        "net": 1447.27,
+        "maxdd%": 29.9,
+        "n": 87
+       }
+      }
+     },
+     "5": {
+      "final": 4349.79,
+      "maxdd%": 44.2,
+      "lowest": 469.08,
+      "trades": 1079,
+      "by_split": {
+       "train": {
+        "net": 466.19,
+        "maxdd%": 44.2,
+        "n": 665
+       },
+       "validation": {
+        "net": 512.56,
+        "maxdd%": 35.4,
+        "n": 167
+       },
+       "oos": {
+        "net": 1563.54,
+        "maxdd%": 25.3,
+        "n": 175
+       },
+       "forward": {
+        "net": 1307.5,
+        "maxdd%": 23.1,
+        "n": 72
+       }
+      }
+     },
+     "8": {
+      "final": 4717.26,
+      "maxdd%": 58.0,
+      "lowest": 476.07,
+      "trades": 1212,
+      "by_split": {
+       "train": {
+        "net": 208.14,
+        "maxdd%": 58.0,
+        "n": 767
+       },
+       "validation": {
+        "net": 628.5,
+        "maxdd%": 56.4,
+        "n": 176
+       },
+       "oos": {
+        "net": 1549.01,
+        "maxdd%": 31.9,
+        "n": 185
+       },
+       "forward": {
+        "net": 1831.62,
+        "maxdd%": 25.9,
+        "n": 84
+       }
+      }
+     },
+     "10": {
+      "final": 4478.48,
+      "maxdd%": 65.0,
+      "lowest": 460.15,
+      "trades": 1225,
+      "by_split": {
+       "train": {
+        "net": 101.69,
+        "maxdd%": 59.2,
+        "n": 775
+       },
+       "validation": {
+        "net": 687.75,
+        "maxdd%": 65.0,
+        "n": 179
+       },
+       "oos": {
+        "net": 1485.94,
+        "maxdd%": 32.5,
+        "n": 186
+       },
+       "forward": {
+        "net": 1703.09,
+        "maxdd%": 27.2,
+        "n": 85
+       }
+      }
+     },
+     "15": {
+      "final": 4445.99,
+      "maxdd%": 55.5,
+      "lowest": 479.55,
+      "trades": 1232,
+      "by_split": {
+       "train": {
+        "net": 248.24,
+        "maxdd%": 55.5,
+        "n": 776
+       },
+       "validation": {
+        "net": 764.54,
+        "maxdd%": 54.5,
+        "n": 183
+       },
+       "oos": {
+        "net": 1485.94,
+        "maxdd%": 29.8,
+        "n": 186
+       },
+       "forward": {
+        "net": 1447.27,
+        "maxdd%": 29.7,
+        "n": 87
+       }
+      }
+     }
+    },
+    "chosen_on_train": "5"
+   },
+   "MAX3_ANY": {
+    "grid": {
+     "None": {
+      "final": 4815.21,
+      "maxdd%": 79.7,
+      "lowest": 259.63,
+      "trades": 1477,
+      "by_split": {
+       "train": {
+        "net": 350.73,
+        "maxdd%": 79.7,
+        "n": 922
+       },
+       "validation": {
+        "net": 1014.34,
+        "maxdd%": 38.9,
+        "n": 232
+       },
+       "oos": {
+        "net": 1769.14,
+        "maxdd%": 33.6,
+        "n": 221
+       },
+       "forward": {
+        "net": 1181.01,
+        "maxdd%": 30.6,
+        "n": 102
+       }
+      }
+     },
+     "5": {
+      "final": 5848.91,
+      "maxdd%": 47.8,
+      "lowest": 479.55,
+      "trades": 1343,
+      "by_split": {
+       "train": {
+        "net": 617.81,
+        "maxdd%": 47.8,
+        "n": 814
+       },
+       "validation": {
+        "net": 997.9,
+        "maxdd%": 25.5,
+        "n": 222
+       },
+       "oos": {
+        "net": 2071.23,
+        "maxdd%": 22.0,
+        "n": 213
+       },
+       "forward": {
+        "net": 1661.97,
+        "maxdd%": 20.7,
+        "n": 94
+       }
+      }
+     },
+     "8": {
+      "final": 5448.17,
+      "maxdd%": 61.4,
+      "lowest": 470.87,
+      "trades": 1441,
+      "by_split": {
+       "train": {
+        "net": 427.24,
+        "maxdd%": 61.4,
+        "n": 893
+       },
+       "validation": {
+        "net": 968.19,
+        "maxdd%": 36.0,
+        "n": 230
+       },
+       "oos": {
+        "net": 1911.2,
+        "maxdd%": 28.6,
+        "n": 219
+       },
+       "forward": {
+        "net": 1641.53,
+        "maxdd%": 25.3,
+        "n": 99
+       }
+      }
+     },
+     "10": {
+      "final": 4983.01,
+      "maxdd%": 72.8,
+      "lowest": 352.04,
+      "trades": 1452,
+      "by_split": {
+       "train": {
+        "net": 348.08,
+        "maxdd%": 72.8,
+        "n": 899
+       },
+       "validation": {
+        "net": 1056.27,
+        "maxdd%": 38.9,
+        "n": 231
+       },
+       "oos": {
+        "net": 1769.14,
+        "maxdd%": 33.2,
+        "n": 221
+       },
+       "forward": {
+        "net": 1309.53,
+        "maxdd%": 29.7,
+        "n": 101
+       }
+      }
+     },
+     "15": {
+      "final": 4617.62,
+      "maxdd%": 80.7,
+      "lowest": 247.17,
+      "trades": 1465,
+      "by_split": {
+       "train": {
+        "net": 153.14,
+        "maxdd%": 80.7,
+        "n": 910
+       },
+       "validation": {
+        "net": 1014.34,
+        "maxdd%": 54.3,
+        "n": 232
+       },
+       "oos": {
+        "net": 1769.14,
+        "maxdd%": 36.0,
+        "n": 221
+       },
+       "forward": {
+        "net": 1181.01,
+        "maxdd%": 31.7,
+        "n": 102
+       }
+      }
+     }
+    },
+    "chosen_on_train": "5"
+   }
+  },
+  "ALL20": {
+   "ONE": {
+    "final": 4449.93,
+    "maxdd%": 57.8,
+    "lowest": 341.34,
+    "trades": 1034,
+    "by_split": {
+     "train": {
+      "net": 217.06,
+      "maxdd%": 39.7,
+      "n": 639
+     },
+     "validation": {
+      "net": 67.47,
+      "maxdd%": 57.8,
+      "n": 161
+     },
+     "oos": {
+      "net": 2279.21,
+      "maxdd%": 24.8,
+      "n": 158
+     },
+     "forward": {
+      "net": 1386.18,
+      "maxdd%": 21.7,
+      "n": 76
+     }
+    }
+   },
+   "PYRAMID_MAX3": {
+    "grid": {
+     "None": {
+      "final": 5765.16,
+      "maxdd%": 48.5,
+      "lowest": 426.18,
+      "trades": 2528,
+      "by_split": {
+       "train": {
+        "net": 1480.82,
+        "maxdd%": 48.5,
+        "n": 1554
+       },
+       "validation": {
+        "net": 811.83,
+        "maxdd%": 21.7,
+        "n": 399
+       },
+       "oos": {
+        "net": 2183.68,
+        "maxdd%": 28.8,
+        "n": 401
+       },
+       "forward": {
+        "net": 788.83,
+        "maxdd%": 34.5,
+        "n": 174
+       }
+      }
+     },
+     "5": {
+      "final": 5851.0,
+      "maxdd%": 44.4,
+      "lowest": 470.04,
+      "trades": 2485,
+      "by_split": {
+       "train": {
+        "net": 1480.01,
+        "maxdd%": 44.4,
+        "n": 1525
+       },
+       "validation": {
+        "net": 877.16,
+        "maxdd%": 18.8,
+        "n": 397
+       },
+       "oos": {
+        "net": 1393.27,
+        "maxdd%": 34.1,
+        "n": 398
+       },
+       "forward": {
+        "net": 1600.56,
+        "maxdd%": 28.9,
+        "n": 165
+       }
+      }
+     },
+     "8": {
+      "final": 6368.09,
+      "maxdd%": 42.2,
+      "lowest": 487.12,
+      "trades": 2526,
+      "by_split": {
+       "train": {
+        "net": 1747.64,
+        "maxdd%": 42.2,
+        "n": 1551
+       },
+       "validation": {
+        "net": 811.83,
+        "maxdd%": 19.4,
+        "n": 399
+       },
+       "oos": {
+        "net": 2226.8,
+        "maxdd%": 27.4,
+        "n": 401
+       },
+       "forward": {
+        "net": 1081.82,
+        "maxdd%": 30.1,
+        "n": 175
+       }
+      }
+     },
+     "10": {
+      "final": 6018.39,
+      "maxdd%": 54.5,
+      "lowest": 344.69,
+      "trades": 2525,
+      "by_split": {
+       "train": {
+        "net": 1447.8,
+        "maxdd%": 54.5,
+        "n": 1552
+       },
+       "validation": {
+        "net": 811.83,
+        "maxdd%": 22.0,
+        "n": 399
+       },
+       "oos": {
+        "net": 2183.68,
+        "maxdd%": 29.0,
+        "n": 401
+       },
+       "forward": {
+        "net": 1075.08,
+        "maxdd%": 30.9,
+        "n": 173
+       }
+      }
+     },
+     "15": {
+      "final": 5765.16,
+      "maxdd%": 48.5,
+      "lowest": 426.18,
+      "trades": 2528,
+      "by_split": {
+       "train": {
+        "net": 1480.82,
+        "maxdd%": 48.5,
+        "n": 1554
+       },
+       "validation": {
+        "net": 811.83,
+        "maxdd%": 21.7,
+        "n": 399
+       },
+       "oos": {
+        "net": 2183.68,
+        "maxdd%": 28.8,
+        "n": 401
+       },
+       "forward": {
+        "net": 788.83,
+        "maxdd%": 34.5,
+        "n": 174
+       }
+      }
+     }
+    },
+    "chosen_on_train": "8"
+   },
+   "MAX3_ANY": {
+    "grid": {
+     "None": {
+      "final": 11260.83,
+      "maxdd%": 55.0,
+      "lowest": 340.79,
+      "trades": 2998,
+      "by_split": {
+       "train": {
+        "net": 982.04,
+        "maxdd%": 55.0,
+        "n": 1846
+       },
+       "validation": {
+        "net": 964.52,
+        "maxdd%": 34.4,
+        "n": 459
+       },
+       "oos": {
+        "net": 3867.64,
+        "maxdd%": 20.1,
+        "n": 473
+       },
+       "forward": {
+        "net": 4946.63,
+        "maxdd%": 20.0,
+        "n": 220
+       }
+      }
+     },
+     "5": {
+      "final": 8057.6,
+      "maxdd%": 41.2,
+      "lowest": 486.12,
+      "trades": 3022,
+      "by_split": {
+       "train": {
+        "net": 1115.31,
+        "maxdd%": 41.2,
+        "n": 1865
+       },
+       "validation": {
+        "net": 1140.91,
+        "maxdd%": 38.2,
+        "n": 460
+       },
+       "oos": {
+        "net": 2909.36,
+        "maxdd%": 20.9,
+        "n": 483
+       },
+       "forward": {
+        "net": 2392.02,
+        "maxdd%": 22.2,
+        "n": 214
+       }
+      }
+     },
+     "8": {
+      "final": 11649.59,
+      "maxdd%": 51.3,
+      "lowest": 423.14,
+      "trades": 3005,
+      "by_split": {
+       "train": {
+        "net": 975.0,
+        "maxdd%": 51.3,
+        "n": 1858
+       },
+       "validation": {
+        "net": 964.52,
+        "maxdd%": 34.5,
+        "n": 459
+       },
+       "oos": {
+        "net": 3867.64,
+        "maxdd%": 20.1,
+        "n": 473
+       },
+       "forward": {
+        "net": 5342.42,
+        "maxdd%": 10.9,
+        "n": 215
+       }
+      }
+     },
+     "10": {
+      "final": 11876.92,
+      "maxdd%": 61.3,
+      "lowest": 282.67,
+      "trades": 3057,
+      "by_split": {
+       "train": {
+        "net": 681.25,
+        "maxdd%": 61.3,
+        "n": 1910
+       },
+       "validation": {
+        "net": 964.52,
+        "maxdd%": 40.2,
+        "n": 459
+       },
+       "oos": {
+        "net": 3867.64,
+        "maxdd%": 22.0,
+        "n": 473
+       },
+       "forward": {
+        "net": 5863.51,
+        "maxdd%": 10.7,
+        "n": 215
+       }
+      }
+     },
+     "15": {
+      "final": 11242.69,
+      "maxdd%": 56.4,
+      "lowest": 322.65,
+      "trades": 2996,
+      "by_split": {
+       "train": {
+        "net": 963.9,
+        "maxdd%": 56.4,
+        "n": 1844
+       },
+       "validation": {
+        "net": 964.52,
+        "maxdd%": 34.7,
+        "n": 459
+       },
+       "oos": {
+        "net": 3867.64,
+        "maxdd%": 20.2,
+        "n": 473
+       },
+       "forward": {
+        "net": 4946.63,
+        "maxdd%": 20.0,
+        "n": 220
+       }
+      }
+     }
+    },
+    "chosen_on_train": "5"
+   }
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "strategies_tradeable": 11,
+ "NONE": {
+  "kept_R": 1835.9,
+  "quarantined": 0,
+  "false_quarantines(skipped mean R>0)": 0,
+  "skipped_trades": 0,
+  "skipped_mean_R": null
+ },
+ "STREAK8": {
+  "kept_R": 211.1,
+  "quarantined": 10,
+  "false_quarantines(skipped mean R>0)": 10,
+  "skipped_trades": 12078,
+  "skipped_mean_R": 0.135
+ },
+ "SPRT": {
+  "kept_R": 1527.4,
+  "quarantined": 2,
+  "false_quarantines(skipped mean R>0)": 2,
+  "skipped_trades": 1203,
+  "skipped_mean_R": 0.256
+ },
+ "PASS_SPRT_replaces_STREAK8": false
+}

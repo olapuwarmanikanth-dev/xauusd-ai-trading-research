@@ -1,0 +1,17 @@
+{
+ "n": 937,
+ "errors": 0,
+ "identical_when_off": 937,
+ "illegal_wait_to_trade": 0,
+ "old_actions": {
+  "WAIT": 937
+ },
+ "gated_actions": {
+  "WAIT": 937
+ },
+ "journal_verify": [
+  true,
+  937
+ ],
+ "seconds": 702
+}

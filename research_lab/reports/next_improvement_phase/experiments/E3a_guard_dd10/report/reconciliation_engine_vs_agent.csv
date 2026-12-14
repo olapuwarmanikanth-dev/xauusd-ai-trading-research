@@ -1,0 +1,6 @@
+client_id,agent_reason,engine_reason,agent_entry,engine_entry,agent_exit,engine_exit,agent_price_pnl,engine_price_pnl,anchored_benchmark_pnl,exit_match
+xr-paper-1,EXPIRE,EXPIRE,1222.02,1222.0,1249.71,1249.71,27.69,27.71,27.71,True
+xr-paper-2,SL,SL,1251.46,1251.47,1244.41,1244.41,-7.05,-7.06,-7.52,True
+xr-paper-9,SL,SL,1248.6,1248.65,1265.1,1265.1,-16.5,-16.45,-16.5,True
+xr-paper-10,SL,SL,1262.39,1262.34,1245.57,1245.57,-16.82,-16.77,-17.23,True
+xr-paper-13,SL,SL,1243.79,1243.79,1265.24,1265.24,-21.45,-21.45,-21.5,True

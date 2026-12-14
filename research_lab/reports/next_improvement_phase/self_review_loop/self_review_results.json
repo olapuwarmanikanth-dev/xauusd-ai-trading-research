@@ -1,0 +1,649 @@
+{
+ "rule": {
+  "min_n": 50,
+  "min_exp_r": 0.1,
+  "min_t": 2.0,
+  "recent_months": 24
+ },
+ "SELF_REVIEW": {
+  "trades": 1079,
+  "final": 1917.78,
+  "pf": 1.088,
+  "win%": 36.3,
+  "closed_max_dd%": 86.4,
+  "min_closed_equity": 148.16,
+  "years_positive": "11/19",
+  "by_split": {
+   "clean_2008_13": 115.7,
+   "clean_22_26": 1365.03,
+   "insample_14_21": -62.95
+  },
+  "yearly": [
+   {
+    "Year": 2008,
+    "Start Balance": 500.0,
+    "P/L": 78.03,
+    "Return %": 15.6,
+    "End Balance": 578.03,
+    "Trades": 49,
+    "Win %": 38.8,
+    "Max DD %": 21.8
+   },
+   {
+    "Year": 2009,
+    "Start Balance": 578.03,
+    "P/L": -14.58,
+    "Return %": -2.5,
+    "End Balance": 563.45,
+    "Trades": 64,
+    "Win %": 37.5,
+    "Max DD %": 22.4
+   },
+   {
+    "Year": 2010,
+    "Start Balance": 563.45,
+    "P/L": -92.68,
+    "Return %": -16.4,
+    "End Balance": 470.77,
+    "Trades": 58,
+    "Win %": 31.0,
+    "Max DD %": 36.0
+   },
+   {
+    "Year": 2011,
+    "Start Balance": 470.77,
+    "P/L": 438.53,
+    "Return %": 93.1,
+    "End Balance": 909.3,
+    "Trades": 56,
+    "Win %": 48.2,
+    "Max DD %": 14.9
+   },
+   {
+    "Year": 2012,
+    "Start Balance": 909.3,
+    "P/L": -318.5,
+    "Return %": -35.0,
+    "End Balance": 590.8,
+    "Trades": 77,
+    "Win %": 26.0,
+    "Max DD %": 51.6
+   },
+   {
+    "Year": 2013,
+    "Start Balance": 590.8,
+    "P/L": 24.9,
+    "Return %": 4.2,
+    "End Balance": 615.7,
+    "Trades": 62,
+    "Win %": 37.1,
+    "Max DD %": 17.8
+   },
+   {
+    "Year": 2014,
+    "Start Balance": 615.7,
+    "P/L": -97.8,
+    "Return %": -15.9,
+    "End Balance": 517.9,
+    "Trades": 50,
+    "Win %": 38.0,
+    "Max DD %": 20.4
+   },
+   {
+    "Year": 2015,
+    "Start Balance": 517.9,
+    "P/L": -8.48,
+    "Return %": -1.6,
+    "End Balance": 509.42,
+    "Trades": 53,
+    "Win %": 32.1,
+    "Max DD %": 30.4
+   },
+   {
+    "Year": 2016,
+    "Start Balance": 509.42,
+    "P/L": -220.32,
+    "Return %": -43.2,
+    "End Balance": 289.1,
+    "Trades": 56,
+    "Win %": 33.9,
+    "Max DD %": 73.6
+   },
+   {
+    "Year": 2017,
+    "Start Balance": 289.1,
+    "P/L": 112.38,
+    "Return %": 38.9,
+    "End Balance": 401.48,
+    "Trades": 52,
+    "Win %": 40.4,
+    "Max DD %": 19.1
+   },
+   {
+    "Year": 2018,
+    "Start Balance": 401.48,
+    "P/L": -56.3,
+    "Return %": -14.0,
+    "End Balance": 345.18,
+    "Trades": 55,
+    "Win %": 32.7,
+    "Max DD %": 34.5
+   },
+   {
+    "Year": 2019,
+    "Start Balance": 345.18,
+    "P/L": -42.39,
+    "Return %": -12.3,
+    "End Balance": 302.79,
+    "Trades": 47,
+    "Win %": 34.0,
+    "Max DD %": 33.1
+   },
+   {
+    "Year": 2020,
+    "Start Balance": 302.79,
+    "P/L": -108.07,
+    "Return %": -35.7,
+    "End Balance": 194.72,
+    "Trades": 52,
+    "Win %": 30.8,
+    "Max DD %": 63.8
+   },
+   {
+    "Year": 2021,
+    "Start Balance": 194.72,
+    "P/L": 370.81,
+    "Return %": 190.4,
+    "End Balance": 565.53,
+    "Trades": 52,
+    "Win %": 40.4,
+    "Max DD %": 16.4
+   },
+   {
+    "Year": 2022,
+    "Start Balance": 565.53,
+    "P/L": 69.08,
+    "Return %": 12.2,
+    "End Balance": 634.61,
+    "Trades": 56,
+    "Win %": 35.7,
+    "Max DD %": 42.0
+   },
+   {
+    "Year": 2023,
+    "Start Balance": 634.61,
+    "P/L": 290.9,
+    "Return %": 45.8,
+    "End Balance": 925.51,
+    "Trades": 52,
+    "Win %": 42.3,
+    "Max DD %": 29.8
+   },
+   {
+    "Year": 2024,
+    "Start Balance": 925.51,
+    "P/L": 196.15,
+    "Return %": 21.2,
+    "End Balance": 1121.66,
+    "Trades": 57,
+    "Win %": 40.4,
+    "Max DD %": 24.2
+   },
+   {
+    "Year": 2025,
+    "Start Balance": 1121.66,
+    "P/L": 246.93,
+    "Return %": 22.0,
+    "End Balance": 1368.59,
+    "Trades": 63,
+    "Win %": 36.5,
+    "Max DD %": 58.0
+   },
+   {
+    "Year": 2026,
+    "Start Balance": 1368.59,
+    "P/L": 549.19,
+    "Return %": 40.1,
+    "End Balance": 1917.78,
+    "Trades": 68,
+    "Win %": 38.2,
+    "Max DD %": 48.8
+   }
+  ]
+ },
+ "STATIC_ALL20": {
+  "trades": 1495,
+  "final": 4835.77,
+  "pf": 1.228,
+  "win%": 37.6,
+  "closed_max_dd%": 60.3,
+  "min_closed_equity": 406.15,
+  "years_positive": "14/19",
+  "by_split": {
+   "clean_2008_13": 241.84,
+   "clean_22_26": 3039.2,
+   "insample_14_21": 1054.73
+  },
+  "yearly": [
+   {
+    "Year": 2008,
+    "Start Balance": 500.0,
+    "P/L": 493.87,
+    "Return %": 98.8,
+    "End Balance": 993.87,
+    "Trades": 69,
+    "Win %": 43.5,
+    "Max DD %": 25.9
+   },
+   {
+    "Year": 2009,
+    "Start Balance": 993.87,
+    "P/L": 172.34,
+    "Return %": 17.3,
+    "End Balance": 1166.22,
+    "Trades": 72,
+    "Win %": 38.9,
+    "Max DD %": 15.2
+   },
+   {
+    "Year": 2010,
+    "Start Balance": 1166.22,
+    "P/L": -29.84,
+    "Return %": -2.6,
+    "End Balance": 1136.38,
+    "Trades": 82,
+    "Win %": 34.1,
+    "Max DD %": 19.3
+   },
+   {
+    "Year": 2011,
+    "Start Balance": 1136.38,
+    "P/L": -142.95,
+    "Return %": -12.6,
+    "End Balance": 993.43,
+    "Trades": 83,
+    "Win %": 34.9,
+    "Max DD %": 33.6
+   },
+   {
+    "Year": 2012,
+    "Start Balance": 993.43,
+    "P/L": -338.64,
+    "Return %": -34.1,
+    "End Balance": 654.79,
+    "Trades": 72,
+    "Win %": 31.9,
+    "Max DD %": 42.8
+   },
+   {
+    "Year": 2013,
+    "Start Balance": 654.79,
+    "P/L": 87.05,
+    "Return %": 13.3,
+    "End Balance": 741.84,
+    "Trades": 92,
+    "Win %": 34.8,
+    "Max DD %": 26.8
+   },
+   {
+    "Year": 2014,
+    "Start Balance": 741.84,
+    "P/L": 54.72,
+    "Return %": 7.4,
+    "End Balance": 796.56,
+    "Trades": 95,
+    "Win %": 36.8,
+    "Max DD %": 15.7
+   },
+   {
+    "Year": 2015,
+    "Start Balance": 796.56,
+    "P/L": 150.83,
+    "Return %": 18.9,
+    "End Balance": 947.4,
+    "Trades": 77,
+    "Win %": 39.0,
+    "Max DD %": 13.3
+   },
+   {
+    "Year": 2016,
+    "Start Balance": 947.4,
+    "P/L": 99.27,
+    "Return %": 10.5,
+    "End Balance": 1046.67,
+    "Trades": 72,
+    "Win %": 38.9,
+    "Max DD %": 17.1
+   },
+   {
+    "Year": 2017,
+    "Start Balance": 1046.67,
+    "P/L": 163.67,
+    "Return %": 15.6,
+    "End Balance": 1210.34,
+    "Trades": 79,
+    "Win %": 36.7,
+    "Max DD %": 6.2
+   },
+   {
+    "Year": 2018,
+    "Start Balance": 1210.34,
+    "P/L": 74.67,
+    "Return %": 6.2,
+    "End Balance": 1285.01,
+    "Trades": 58,
+    "Win %": 37.9,
+    "Max DD %": 5.7
+   },
+   {
+    "Year": 2019,
+    "Start Balance": 1285.01,
+    "P/L": -136.81,
+    "Return %": -10.6,
+    "End Balance": 1148.2,
+    "Trades": 86,
+    "Win %": 31.4,
+    "Max DD %": 14.4
+   },
+   {
+    "Year": 2020,
+    "Start Balance": 1148.2,
+    "P/L": 637.12,
+    "Return %": 55.5,
+    "End Balance": 1785.32,
+    "Trades": 75,
+    "Win %": 46.7,
+    "Max DD %": 11.5
+   },
+   {
+    "Year": 2021,
+    "Start Balance": 1785.32,
+    "P/L": 11.26,
+    "Return %": 0.6,
+    "End Balance": 1796.57,
+    "Trades": 81,
+    "Win %": 34.6,
+    "Max DD %": 12.7
+   },
+   {
+    "Year": 2022,
+    "Start Balance": 1796.57,
+    "P/L": 101.96,
+    "Return %": 5.7,
+    "End Balance": 1898.53,
+    "Trades": 84,
+    "Win %": 38.1,
+    "Max DD %": 6.3
+   },
+   {
+    "Year": 2023,
+    "Start Balance": 1898.53,
+    "P/L": 273.64,
+    "Return %": 14.4,
+    "End Balance": 2172.17,
+    "Trades": 76,
+    "Win %": 43.4,
+    "Max DD %": 9.5
+   },
+   {
+    "Year": 2024,
+    "Start Balance": 2172.17,
+    "P/L": 169.92,
+    "Return %": 7.8,
+    "End Balance": 2342.09,
+    "Trades": 85,
+    "Win %": 37.6,
+    "Max DD %": 15.3
+   },
+   {
+    "Year": 2025,
+    "Start Balance": 2342.09,
+    "P/L": 1464.25,
+    "Return %": 62.5,
+    "End Balance": 3806.34,
+    "Trades": 78,
+    "Win %": 39.7,
+    "Max DD %": 14.1
+   },
+   {
+    "Year": 2026,
+    "Start Balance": 3806.34,
+    "P/L": 1029.44,
+    "Return %": 27.0,
+    "End Balance": 4835.77,
+    "Trades": 79,
+    "Win %": 38.0,
+    "Max DD %": 17.1
+   }
+  ]
+ },
+ "STATIC_E6_3": {
+  "trades": 874,
+  "final": 3329.72,
+  "pf": 1.235,
+  "win%": 34.7,
+  "closed_max_dd%": 32.3,
+  "min_closed_equity": 497.6,
+  "years_positive": "15/19",
+  "by_split": {
+   "clean_2008_13": 680.3,
+   "clean_22_26": 1974.49,
+   "insample_14_21": 174.93
+  },
+  "yearly": [
+   {
+    "Year": 2008,
+    "Start Balance": 500.0,
+    "P/L": 168.01,
+    "Return %": 33.6,
+    "End Balance": 668.01,
+    "Trades": 44,
+    "Win %": 31.8,
+    "Max DD %": 17.5
+   },
+   {
+    "Year": 2009,
+    "Start Balance": 668.01,
+    "P/L": 92.15,
+    "Return %": 13.8,
+    "End Balance": 760.17,
+    "Trades": 43,
+    "Win %": 32.6,
+    "Max DD %": 12.4
+   },
+   {
+    "Year": 2010,
+    "Start Balance": 760.17,
+    "P/L": 166.99,
+    "Return %": 22.0,
+    "End Balance": 927.15,
+    "Trades": 50,
+    "Win %": 38.0,
+    "Max DD %": 13.6
+   },
+   {
+    "Year": 2011,
+    "Start Balance": 927.15,
+    "P/L": 401.16,
+    "Return %": 43.3,
+    "End Balance": 1328.31,
+    "Trades": 43,
+    "Win %": 44.2,
+    "Max DD %": 13.4
+   },
+   {
+    "Year": 2012,
+    "Start Balance": 1328.31,
+    "P/L": -168.44,
+    "Return %": -12.7,
+    "End Balance": 1159.88,
+    "Trades": 48,
+    "Win %": 27.1,
+    "Max DD %": 25.3
+   },
+   {
+    "Year": 2013,
+    "Start Balance": 1159.88,
+    "P/L": 38.83,
+    "Return %": 3.3,
+    "End Balance": 1198.7,
+    "Trades": 51,
+    "Win %": 35.3,
+    "Max DD %": 11.5
+   },
+   {
+    "Year": 2014,
+    "Start Balance": 1198.7,
+    "P/L": 42.99,
+    "Return %": 3.6,
+    "End Balance": 1241.7,
+    "Trades": 40,
+    "Win %": 40.0,
+    "Max DD %": 8.3
+   },
+   {
+    "Year": 2015,
+    "Start Balance": 1241.7,
+    "P/L": 2.4,
+    "Return %": 0.2,
+    "End Balance": 1244.1,
+    "Trades": 47,
+    "Win %": 29.8,
+    "Max DD %": 12.4
+   },
+   {
+    "Year": 2016,
+    "Start Balance": 1244.1,
+    "P/L": -2.58,
+    "Return %": -0.2,
+    "End Balance": 1241.51,
+    "Trades": 50,
+    "Win %": 28.0,
+    "Max DD %": 21.2
+   },
+   {
+    "Year": 2017,
+    "Start Balance": 1241.51,
+    "P/L": 216.45,
+    "Return %": 17.4,
+    "End Balance": 1457.96,
+    "Trades": 41,
+    "Win %": 41.5,
+    "Max DD %": 2.6
+   },
+   {
+    "Year": 2018,
+    "Start Balance": 1457.96,
+    "P/L": -51.21,
+    "Return %": -3.5,
+    "End Balance": 1406.75,
+    "Trades": 49,
+    "Win %": 30.6,
+    "Max DD %": 8.2
+   },
+   {
+    "Year": 2019,
+    "Start Balance": 1406.75,
+    "P/L": -94.63,
+    "Return %": -6.7,
+    "End Balance": 1312.12,
+    "Trades": 52,
+    "Win %": 25.0,
+    "Max DD %": 10.0
+   },
+   {
+    "Year": 2020,
+    "Start Balance": 1312.12,
+    "P/L": -272.3,
+    "Return %": -20.8,
+    "End Balance": 1039.83,
+    "Trades": 50,
+    "Win %": 28.0,
+    "Max DD %": 26.2
+   },
+   {
+    "Year": 2021,
+    "Start Balance": 1039.83,
+    "P/L": 315.4,
+    "Return %": 30.3,
+    "End Balance": 1355.23,
+    "Trades": 47,
+    "Win %": 40.4,
+    "Max DD %": 7.4
+   },
+   {
+    "Year": 2022,
+    "Start Balance": 1355.23,
+    "P/L": 146.11,
+    "Return %": 10.8,
+    "End Balance": 1501.34,
+    "Trades": 43,
+    "Win %": 37.2,
+    "Max DD %": 13.6
+   },
+   {
+    "Year": 2023,
+    "Start Balance": 1501.34,
+    "P/L": 358.64,
+    "Return %": 23.9,
+    "End Balance": 1859.98,
+    "Trades": 48,
+    "Win %": 39.6,
+    "Max DD %": 13.7
+   },
+   {
+    "Year": 2024,
+    "Start Balance": 1859.98,
+    "P/L": 21.48,
+    "Return %": 1.2,
+    "End Balance": 1881.47,
+    "Trades": 44,
+    "Win %": 34.1,
+    "Max DD %": 10.8
+   },
+   {
+    "Year": 2025,
+    "Start Balance": 1881.47,
+    "P/L": 196.75,
+    "Return %": 10.5,
+    "End Balance": 2078.22,
+    "Trades": 44,
+    "Win %": 38.6,
+    "Max DD %": 21.7
+   },
+   {
+    "Year": 2026,
+    "Start Balance": 2078.22,
+    "P/L": 1251.5,
+    "Return %": 60.2,
+    "End Balance": 3329.72,
+    "Trades": 40,
+    "Win %": 42.5,
+    "Max DD %": 11.8
+   }
+  ]
+ },
+ "active_count": {
+  "mean": 4.7,
+  "min": 0,
+  "max": 8,
+  "months_with_none": 2
+ },
+ "months_active_by_strategy": {
+  "ema_stack_pullback H4": 203,
+  "simple_momentum H4": 199,
+  "ichimoku H4": 170,
+  "bos_choch H4": 143,
+  "ema_pullback H4": 134,
+  "atr_breakout H4": 116,
+  "dual_thrust H1": 31,
+  "asian_range_breakout H4": 28,
+  "triangle_breakout H1": 24,
+  "force_index H4": 6,
+  "dual_thrust M15": 4,
+  "adx_smas H4": 3,
+  "obv_trend H4": 3,
+  "power_tower H4": 2,
+  "trend_rider H4": 2
+ }
+}

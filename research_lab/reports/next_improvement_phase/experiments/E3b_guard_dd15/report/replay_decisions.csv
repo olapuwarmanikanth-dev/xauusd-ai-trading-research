@@ -1,0 +1,176 @@
+id,ts_utc,action,strategy,confidence,wait,why
+1,2014-01-02 10:01:00+00:00,BUY,macd_cross H4,,[],"macd_cross H4 (UNPROVEN) signal, regime weak_down / high vol / expansion, RR 3.43, supports 3 vs 6"
+2,2014-01-13 02:01:00+00:00,BUY,dual_thrust H1,,[],"dual_thrust H1 (UNPROVEN) signal, regime weak_up / mid vol / steady, RR 3.18, supports 6 vs 2"
+3,2014-01-13 14:01:00+00:00,WAIT,,,"[""C9 discipline: cool-down after a loss""]",C9 discipline: cool-down after a loss
+4,2014-01-13 14:16:00+00:00,WAIT,,,"[""C9 discipline: cool-down after a loss"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C9 discipline: cool-down after a loss; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+5,2014-01-14 02:01:00+00:00,WAIT,,,"[""C4 opposite strategy signals at the same time""]",C4 opposite strategy signals at the same time
+6,2014-01-14 02:16:00+00:00,WAIT,,,"[""C4 opposite strategy signals at the same time""]",C4 opposite strategy signals at the same time
+7,2014-01-14 06:01:00+00:00,WAIT,,,"[""C6 against a strong H4 trend without a market-structure shift""]",C6 against a strong H4 trend without a market-structure shift
+8,2014-01-14 06:16:00+00:00,WAIT,,,"[""C6 against a strong H4 trend without a market-structure shift""]",C6 against a strong H4 trend without a market-structure shift
+9,2014-01-14 10:01:00+00:00,SELL,macd_cross H4,,[],"macd_cross H4 (UNPROVEN) signal, regime strong_up / low vol / contraction, RR 3.5, supports 4 vs 4"
+10,2014-01-23 18:01:00+00:00,BUY,simple_momentum H4,,[],"simple_momentum H4 (UNPROVEN) signal, regime strong_up / low vol / expansion, RR 2.34, supports 4 vs 3"
+11,2014-01-30 14:01:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C9 discipline: cool-down after a loss""]",C1 news / abnormal market window; C9 discipline: cool-down after a loss
+12,2014-01-30 14:16:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C9 discipline: cool-down after a loss"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C1 news / abnormal market window; C9 discipline: cool-down after a loss; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+13,2014-01-30 18:01:00+00:00,SELL,awesome_macd H4,,[],"awesome_macd H4 (UNPROVEN) signal, regime range / high vol / expansion, RR 3.88, supports 2 vs 4"
+14,2014-02-03 18:01:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C9 discipline: cool-down after a loss""]",C1 news / abnormal market window; C9 discipline: cool-down after a loss
+15,2014-02-03 18:16:00+00:00,WAIT,,,"[""C1 news / abnormal market window""]",C1 news / abnormal market window
+16,2014-02-04 06:01:00+00:00,WAIT,,,"[""C10 risk engine: consecutive_losses_pause""]",C10 risk engine: consecutive_losses_pause
+17,2014-02-04 06:16:00+00:00,WAIT,,,"[""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+18,2014-02-04 14:01:00+00:00,WAIT,,,"[""C10 risk engine: consecutive_losses_pause""]",C10 risk engine: consecutive_losses_pause
+19,2014-02-04 14:16:00+00:00,WAIT,,,"[""C10 risk engine: consecutive_losses_pause""]",C10 risk engine: consecutive_losses_pause
+20,2014-02-04 18:01:00+00:00,WAIT,,,"[""C2 choppy regime""]",C2 choppy regime
+21,2014-02-04 18:16:00+00:00,WAIT,,,"[""C2 choppy regime"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C2 choppy regime; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+22,2014-02-05 02:01:00+00:00,WAIT,,,"[""C2 choppy regime""]",C2 choppy regime
+23,2014-02-05 02:16:00+00:00,WAIT,,,"[""C2 choppy regime"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C2 choppy regime; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+24,2014-02-05 08:01:00+00:00,WAIT,,,"[""C2 choppy regime"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C2 choppy regime; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+25,2014-02-05 08:16:00+00:00,WAIT,,,"[""C2 choppy regime"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C2 choppy regime; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+26,2014-02-05 14:01:00+00:00,WAIT,,,"[""C1 news / abnormal market window""]",C1 news / abnormal market window
+27,2014-02-05 14:16:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C1 news / abnormal market window; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+28,2014-02-05 18:01:00+00:00,WAIT,,,"[""C1 news / abnormal market window""]",C1 news / abnormal market window
+29,2014-02-05 18:16:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C1 news / abnormal market window; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+30,2014-02-06 06:01:00+00:00,BUY,trend_rider H4,,[],"trend_rider H4 (UNPROVEN) signal, regime weak_up / low vol / steady, RR 4.04, supports 3 vs 3"
+31,2014-02-14 12:01:00+00:00,WAIT,,,"[""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+32,2014-02-14 12:16:00+00:00,BUY,dual_thrust H1,,[],"dual_thrust H1 (UNPROVEN) signal, regime strong_up / low vol / steady, RR 3.37, supports 6 vs 2"
+33,2014-02-18 10:01:00+00:00,WAIT,,,"[""C6 against a strong H4 trend without a market-structure shift""]",C6 against a strong H4 trend without a market-structure shift
+34,2014-02-18 10:16:00+00:00,WAIT,,,"[""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+35,2014-02-18 18:01:00+00:00,BUY,force_index H4,,[],"force_index H4 (UNPROVEN) signal, regime strong_up / low vol / steady, RR 2.31, supports 4 vs 2"
+36,2014-02-19 21:01:00+00:00,WAIT,,,"[""C9 discipline: cool-down after a loss"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C9 discipline: cool-down after a loss; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+37,2014-02-19 21:16:00+00:00,WAIT,,,"[""C6 against a strong H4 trend without a market-structure shift"",""C9 discipline: cool-down after a loss"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C6 against a strong H4 trend without a market-structure shift; C9 discipline: cool-down after a loss; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+38,2014-02-20 06:01:00+00:00,BUY,rsi_reversion H4,,[],"rsi_reversion H4 (UNPROVEN) signal, regime strong_up / low vol / steady, RR 3.41, supports 7 vs 1"
+39,2014-03-03 08:01:00+00:00,BUY,dual_thrust H1,,[],"dual_thrust H1 (UNPROVEN) signal, regime weak_up / mid vol / steady, RR 3.14, supports 6 vs 1"
+40,2014-03-03 10:16:00+00:00,WAIT,,,"[""C9 discipline: cool-down after a loss"",""C9 discipline: no revenge re-entry in the same direction after a stop""]",C9 discipline: cool-down after a loss; C9 discipline: no revenge re-entry in the same direction after a stop
+41,2014-03-03 18:01:00+00:00,BUY,asian_range_breakout H4,,[],"asian_range_breakout H4 (UNPROVEN) signal, regime weak_up / mid vol / steady, RR 3.93, supports 5 vs 4"
+42,2014-03-04 14:01:00+00:00,SELL,macd_cross H4,,[],"macd_cross H4 (UNPROVEN) signal, regime weak_up / mid vol / steady, RR 3.48, supports 6 vs 4"
+43,2014-03-07 02:01:00+00:00,WAIT,,,"[""C2 choppy regime""]",C2 choppy regime
+44,2014-03-07 02:16:00+00:00,WAIT,,,"[""C2 choppy regime""]",C2 choppy regime
+45,2014-03-07 14:01:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C2 choppy regime"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C1 news / abnormal market window; C2 choppy regime; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+46,2014-03-07 14:16:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C2 choppy regime""]",C1 news / abnormal market window; C2 choppy regime
+47,2014-03-07 18:01:00+00:00,WAIT,,,"[""C2 choppy regime""]",C2 choppy regime
+48,2014-03-07 18:16:00+00:00,WAIT,,,"[""C2 choppy regime""]",C2 choppy regime
+49,2014-03-10 02:01:00+00:00,WAIT,,,"[""C2 choppy regime""]",C2 choppy regime
+50,2014-03-10 02:16:00+00:00,WAIT,,,"[""C2 choppy regime""]",C2 choppy regime
+51,2014-03-10 06:01:00+00:00,WAIT,,,"[""C2 choppy regime"",""C4 opposite strategy signals at the same time""]",C2 choppy regime; C4 opposite strategy signals at the same time
+52,2014-03-10 06:16:00+00:00,WAIT,,,"[""C2 choppy regime"",""C4 opposite strategy signals at the same time""]",C2 choppy regime; C4 opposite strategy signals at the same time
+53,2014-03-10 14:01:00+00:00,BUY,force_index H4,,[],"force_index H4 (UNPROVEN) signal, regime weak_down / mid vol / steady, RR 2.46, supports 5 vs 3"
+54,2014-03-13 10:01:00+00:00,BUY,power_tower H4,,[],"power_tower H4 (UNPROVEN) signal, regime weak_up / mid vol / steady, RR 2.36, supports 4 vs 3"
+55,2014-03-18 14:01:00+00:00,WAIT,,,"[""C9 discipline: cool-down after a loss""]",C9 discipline: cool-down after a loss
+56,2014-03-18 14:16:00+00:00,WAIT,,,"[""C9 discipline: cool-down after a loss"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C9 discipline: cool-down after a loss; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+57,2014-03-18 18:01:00+00:00,BUY,rsi_reversion H4,,[],"rsi_reversion H4 (UNPROVEN) signal, regime weak_down / high vol / steady, RR 3.66, supports 3 vs 2"
+58,2014-03-19 12:01:00+00:00,SELL,dual_thrust H1,,[],"dual_thrust H1 (UNPROVEN) signal, regime weak_down / high vol / steady, RR 2.9, supports 3 vs 3"
+59,2014-03-20 18:01:00+00:00,SELL,adx_momentum H4,,[],"adx_momentum H4 (UNPROVEN) signal, regime weak_down / high vol / steady, RR 2.82, supports 5 vs 2"
+60,2014-03-31 01:01:00+00:00,BUY,rsi_reversion H4,,[],"rsi_reversion H4 (UNPROVEN) signal, regime strong_down / low vol / steady, RR 3.23, supports 7 vs 3"
+61,2014-03-31 17:01:00+00:00,WAIT,,,"[""C9 discipline: cool-down after a loss""]",C9 discipline: cool-down after a loss
+62,2014-03-31 17:16:00+00:00,WAIT,,,"[""C9 discipline: cool-down after a loss"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C9 discipline: cool-down after a loss; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+63,2014-04-01 01:01:00+00:00,WAIT,,,"[""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+64,2014-04-01 01:16:00+00:00,WAIT,,,"[""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+65,2014-04-01 09:01:00+00:00,BUY,macd_cross H4,,[],"macd_cross H4 (UNPROVEN) signal, regime strong_down / low vol / steady, RR 3.38, supports 5 vs 3"
+66,2014-04-11 09:01:00+00:00,SELL,macd_cross H4,,[],"macd_cross H4 (UNPROVEN) signal, regime strong_up / low vol / steady, RR 3.51, supports 9 vs 4"
+67,2014-04-14 12:01:00+00:00,SELL,dual_thrust H1,,[],"dual_thrust H1 (UNPROVEN) signal, regime strong_up / low vol / steady, RR 3.13, supports 3 vs 5"
+68,2014-04-15 01:01:00+00:00,WAIT,,,"[""C6 against a strong H4 trend without a market-structure shift""]",C6 against a strong H4 trend without a market-structure shift
+69,2014-04-15 01:16:00+00:00,WAIT,,,"[""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+70,2014-04-15 05:01:00+00:00,WAIT,,,"[""C6 against a strong H4 trend without a market-structure shift""]",C6 against a strong H4 trend without a market-structure shift
+71,2014-04-15 05:16:00+00:00,WAIT,,,"[""C6 against a strong H4 trend without a market-structure shift""]",C6 against a strong H4 trend without a market-structure shift
+72,2014-04-15 09:01:00+00:00,WAIT,,,"[""C1 news / abnormal market window""]",C1 news / abnormal market window
+73,2014-04-15 09:16:00+00:00,WAIT,,,"[""C1 news / abnormal market window""]",C1 news / abnormal market window
+74,2014-04-15 12:31:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C1 news / abnormal market window; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+75,2014-04-15 13:01:00+00:00,WAIT,,,"[""C1 news / abnormal market window""]",C1 news / abnormal market window
+76,2014-04-15 13:16:00+00:00,WAIT,,,"[""C1 news / abnormal market window""]",C1 news / abnormal market window
+77,2014-04-15 17:01:00+00:00,SELL,awesome_macd H4,,[],"awesome_macd H4 (UNPROVEN) signal, regime strong_down / high vol / expansion, RR 3.97, supports 3 vs 5"
+78,2014-04-28 06:01:00+00:00,SELL,dual_thrust H1,,[],"dual_thrust H1 (UNPROVEN) signal, regime weak_up / low vol / steady, RR 3.01, supports 4 vs 2"
+79,2014-04-29 09:01:00+00:00,WAIT,,,"[""C2 choppy regime""]",C2 choppy regime
+80,2014-04-29 09:16:00+00:00,WAIT,,,"[""C2 choppy regime"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C2 choppy regime; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+81,2014-04-29 13:01:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C2 choppy regime""]",C1 news / abnormal market window; C2 choppy regime
+82,2014-04-29 13:16:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C2 choppy regime""]",C1 news / abnormal market window; C2 choppy regime
+83,2014-04-29 17:01:00+00:00,WAIT,,,"[""C2 choppy regime""]",C2 choppy regime
+84,2014-04-29 17:16:00+00:00,WAIT,,,"[""C2 choppy regime"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C2 choppy regime; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+85,2014-04-30 01:01:00+00:00,WAIT,,,"[""C2 choppy regime""]",C2 choppy regime
+86,2014-04-30 01:16:00+00:00,WAIT,,,"[""C2 choppy regime"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C2 choppy regime; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+87,2014-04-30 05:01:00+00:00,WAIT,,,"[""C2 choppy regime""]",C2 choppy regime
+88,2014-04-30 05:16:00+00:00,WAIT,,,"[""C2 choppy regime""]",C2 choppy regime
+89,2014-04-30 09:01:00+00:00,WAIT,,,"[""C2 choppy regime""]",C2 choppy regime
+90,2014-04-30 09:16:00+00:00,WAIT,,,"[""C2 choppy regime"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C2 choppy regime; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+91,2014-04-30 13:01:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C2 choppy regime""]",C1 news / abnormal market window; C2 choppy regime
+92,2014-04-30 13:16:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C2 choppy regime"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C1 news / abnormal market window; C2 choppy regime; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+93,2014-04-30 14:01:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C2 choppy regime""]",C1 news / abnormal market window; C2 choppy regime
+94,2014-04-30 14:16:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C2 choppy regime"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C1 news / abnormal market window; C2 choppy regime; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+95,2014-04-30 17:01:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C2 choppy regime""]",C1 news / abnormal market window; C2 choppy regime
+96,2014-04-30 17:16:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C2 choppy regime""]",C1 news / abnormal market window; C2 choppy regime
+97,2014-05-01 05:01:00+00:00,SELL,simple_momentum H4,,[],"simple_momentum H4 (UNPROVEN) signal, regime weak_down / low vol / steady, RR 2.4, supports 10 vs 1"
+98,2014-05-02 15:16:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C7 risk/reward 0.99 < 1.5"",""C9 discipline: cool-down after a loss"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C1 news / abnormal market window; C7 risk/reward 0.99 < 1.5; C9 discipline: cool-down after a loss; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+99,2014-05-02 17:01:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C9 discipline: cool-down after a loss""]",C1 news / abnormal market window; C9 discipline: cool-down after a loss
+100,2014-05-02 17:16:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C1 news / abnormal market window; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+101,2014-05-05 01:01:00+00:00,WAIT,,,"[""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+102,2014-05-05 01:16:00+00:00,WAIT,,,"[""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+103,2014-05-05 05:01:00+00:00,BUY,awesome_macd H4,,[],"awesome_macd H4 (UNPROVEN) signal, regime weak_up / high vol / steady, RR 3.84, supports 2 vs 2"
+104,2014-05-07 17:01:00+00:00,WAIT,,,"[""C2 choppy regime"",""C9 discipline: cool-down after a loss""]",C2 choppy regime; C9 discipline: cool-down after a loss
+105,2014-05-07 17:16:00+00:00,WAIT,,,"[""C2 choppy regime"",""C9 discipline: cool-down after a loss""]",C2 choppy regime; C9 discipline: cool-down after a loss
+106,2014-05-08 01:01:00+00:00,SELL,simple_momentum H4,,[],"simple_momentum H4 (UNPROVEN) signal, regime weak_down / mid vol / steady, RR 2.3, supports 4 vs 3"
+107,2014-05-14 13:01:00+00:00,WAIT,,,"[""C9 discipline: cool-down after a loss""]",C9 discipline: cool-down after a loss
+108,2014-05-14 13:16:00+00:00,WAIT,,,"[""C9 discipline: cool-down after a loss"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C9 discipline: cool-down after a loss; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+109,2014-05-14 17:01:00+00:00,SELL,rsi_reversion H4,,[],"rsi_reversion H4 (UNPROVEN) signal, regime range / low vol / steady, RR 3.6, supports 3 vs 2"
+110,2014-05-27 09:01:00+00:00,WAIT,,,"[""C2 choppy regime""]",C2 choppy regime
+111,2014-05-27 09:16:00+00:00,WAIT,,,"[""C2 choppy regime"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C2 choppy regime; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+112,2014-05-27 13:01:00+00:00,WAIT,,,"[""C1 news / abnormal market window""]",C1 news / abnormal market window
+113,2014-05-27 13:16:00+00:00,WAIT,,,"[""C1 news / abnormal market window""]",C1 news / abnormal market window
+114,2014-05-27 17:01:00+00:00,WAIT,,,"[""C1 news / abnormal market window""]",C1 news / abnormal market window
+115,2014-05-27 17:16:00+00:00,WAIT,,,"[""C1 news / abnormal market window""]",C1 news / abnormal market window
+116,2014-05-28 17:01:00+00:00,SELL,adx_momentum H4,,[],"adx_momentum H4 (UNPROVEN) signal, regime strong_down / low vol / steady, RR 2.87, supports 7 vs 2"
+117,2014-06-12 05:01:00+00:00,WAIT,,,"[""C9 discipline: cool-down after a loss""]",C9 discipline: cool-down after a loss
+118,2014-06-12 05:16:00+00:00,WAIT,,,"[""C9 discipline: cool-down after a loss""]",C9 discipline: cool-down after a loss
+119,2014-06-12 09:01:00+00:00,BUY,force_index H4,,[],"force_index H4 (UNPROVEN) signal, regime weak_up / low vol / contraction, RR 2.33, supports 5 vs 2"
+120,2014-06-13 17:01:00+00:00,BUY,adx_momentum H4,,[],"adx_momentum H4 (UNPROVEN) signal, regime weak_up / low vol / steady, RR 2.68, supports 5 vs 2"
+121,2014-06-17 05:01:00+00:00,WAIT,,,"[""C9 discipline: cool-down after a loss""]",C9 discipline: cool-down after a loss
+122,2014-06-17 05:16:00+00:00,WAIT,,,"[""C9 discipline: cool-down after a loss"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C9 discipline: cool-down after a loss; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+123,2014-06-17 13:01:00+00:00,WAIT,,,"[""C1 news / abnormal market window""]",C1 news / abnormal market window
+124,2014-06-17 13:16:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C1 news / abnormal market window; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+125,2014-06-17 17:01:00+00:00,BUY,rsi_reversion H4,,[],"rsi_reversion H4 (UNPROVEN) signal, regime weak_up / low vol / expansion, RR 3.57, supports 7 vs 2"
+126,2014-06-19 16:01:00+00:00,WAIT,,,"[""C1 news / abnormal market window""]",C1 news / abnormal market window
+127,2014-06-19 17:01:00+00:00,WAIT,,,"[""C1 news / abnormal market window""]",C1 news / abnormal market window
+128,2014-06-19 17:16:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C1 news / abnormal market window; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+129,2014-06-20 09:01:00+00:00,WAIT,,,"[""C4 opposite strategy signals at the same time""]",C4 opposite strategy signals at the same time
+130,2014-06-20 09:16:00+00:00,WAIT,,,"[""C4 opposite strategy signals at the same time""]",C4 opposite strategy signals at the same time
+131,2014-06-20 13:01:00+00:00,SELL,power_tower H4,,[],"power_tower H4 (UNPROVEN) signal, regime strong_up / high vol / expansion, RR 2.22, supports 4 vs 6"
+132,2014-07-01 01:16:00+00:00,WAIT,,,"[""C2 choppy regime"",""C9 discipline: cool-down after a loss"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C2 choppy regime; C9 discipline: cool-down after a loss; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+133,2014-07-02 01:01:00+00:00,SELL,triangle_breakout H1,,[],"triangle_breakout H1 (UNPROVEN) signal, regime weak_up / low vol / steady, RR 3.33, supports 6 vs 4"
+134,2014-07-02 17:01:00+00:00,BUY,macd_cross H4,,[],"macd_cross H4 (UNPROVEN) signal, regime strong_up / low vol / steady, RR 3.47, supports 8 vs 2"
+135,2014-07-03 13:01:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C9 discipline: cool-down after a loss"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C1 news / abnormal market window; C9 discipline: cool-down after a loss; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+136,2014-07-03 13:16:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C9 discipline: cool-down after a loss"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C1 news / abnormal market window; C9 discipline: cool-down after a loss; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+137,2014-07-03 17:01:00+00:00,BUY,rsi_reversion H4,,[],"rsi_reversion H4 (UNPROVEN) signal, regime weak_up / mid vol / steady, RR 3.4, supports 5 vs 2"
+138,2014-07-14 13:01:00+00:00,WAIT,,,"[""C9 discipline: cool-down after a loss"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C9 discipline: cool-down after a loss; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+139,2014-07-14 13:16:00+00:00,WAIT,,,"[""C9 discipline: cool-down after a loss"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C9 discipline: cool-down after a loss; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+140,2014-07-14 17:01:00+00:00,WAIT,,,"[""C10 risk engine: consecutive_losses_pause""]",C10 risk engine: consecutive_losses_pause
+141,2014-07-14 17:16:00+00:00,WAIT,,,"[""C10 risk engine: consecutive_losses_pause""]",C10 risk engine: consecutive_losses_pause
+142,2014-07-15 09:01:00+00:00,WAIT,,,"[""C4 opposite strategy signals at the same time""]",C4 opposite strategy signals at the same time
+143,2014-07-15 09:16:00+00:00,WAIT,,,"[""C4 opposite strategy signals at the same time""]",C4 opposite strategy signals at the same time
+144,2014-07-15 17:01:00+00:00,WAIT,,,"[""C1 news / abnormal market window""]",C1 news / abnormal market window
+145,2014-07-15 17:16:00+00:00,WAIT,,,"[""C1 news / abnormal market window""]",C1 news / abnormal market window
+146,2014-07-16 01:01:00+00:00,SELL,power_tower H4,,[],"power_tower H4 (UNPROVEN) signal, regime strong_down / high vol / expansion, RR 2.47, supports 4 vs 1"
+147,2014-07-17 17:01:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C9 discipline: cool-down after a loss""]",C1 news / abnormal market window; C9 discipline: cool-down after a loss
+148,2014-07-17 17:16:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C9 discipline: cool-down after a loss""]",C1 news / abnormal market window; C9 discipline: cool-down after a loss
+149,2014-07-18 09:01:00+00:00,WAIT,,,"[""C10 risk engine: consecutive_losses_pause""]",C10 risk engine: consecutive_losses_pause
+150,2014-07-18 09:16:00+00:00,WAIT,,,"[""C10 risk engine: consecutive_losses_pause""]",C10 risk engine: consecutive_losses_pause
+151,2014-07-18 13:01:00+00:00,WAIT,,,"[""C10 risk engine: consecutive_losses_pause""]",C10 risk engine: consecutive_losses_pause
+152,2014-07-18 13:16:00+00:00,WAIT,,,"[""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+153,2014-07-18 17:01:00+00:00,SELL,asian_range_breakout H4,,[],"asian_range_breakout H4 (UNPROVEN) signal, regime weak_down / high vol / steady, RR 3.94, supports 5 vs 3"
+154,2014-07-28 02:01:00+00:00,WAIT,,,"[""C2 choppy regime""]",C2 choppy regime
+155,2014-07-28 02:16:00+00:00,WAIT,,,"[""C2 choppy regime""]",C2 choppy regime
+156,2014-07-28 17:01:00+00:00,WAIT,,,"[""C2 choppy regime""]",C2 choppy regime
+157,2014-07-28 17:16:00+00:00,WAIT,,,"[""C2 choppy regime"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C2 choppy regime; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+158,2014-07-29 03:01:00+00:00,WAIT,,,"[""C2 choppy regime""]",C2 choppy regime
+159,2014-07-29 03:16:00+00:00,WAIT,,,"[""C2 choppy regime"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C2 choppy regime; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+160,2014-07-29 08:01:00+00:00,WAIT,,,"[""C2 choppy regime"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C2 choppy regime; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+161,2014-07-29 08:16:00+00:00,WAIT,,,"[""C2 choppy regime"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C2 choppy regime; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+162,2014-07-29 09:01:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C2 choppy regime""]",C1 news / abnormal market window; C2 choppy regime
+163,2014-07-29 09:16:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C2 choppy regime"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C1 news / abnormal market window; C2 choppy regime; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+164,2014-07-29 13:01:00+00:00,BUY,bos_choch H4,,[],"bos_choch H4 (UNPROVEN) signal, regime range / low vol / steady, RR 2.56, supports 5 vs 4"
+165,2014-07-30 13:01:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C2 choppy regime"",""C9 discipline: cool-down after a loss""]",C1 news / abnormal market window; C2 choppy regime; C9 discipline: cool-down after a loss
+166,2014-07-30 13:16:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C2 choppy regime"",""C9 discipline: cool-down after a loss"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C1 news / abnormal market window; C2 choppy regime; C9 discipline: cool-down after a loss; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+167,2014-07-30 17:01:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C2 choppy regime""]",C1 news / abnormal market window; C2 choppy regime
+168,2014-07-30 17:16:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C2 choppy regime""]",C1 news / abnormal market window; C2 choppy regime
+169,2014-07-31 01:01:00+00:00,WAIT,,,"[""C2 choppy regime""]",C2 choppy regime
+170,2014-07-31 01:16:00+00:00,WAIT,,,"[""C2 choppy regime""]",C2 choppy regime
+171,2014-07-31 09:01:00+00:00,WAIT,,,"[""C2 choppy regime""]",C2 choppy regime
+172,2014-07-31 09:16:00+00:00,WAIT,,,"[""C2 choppy regime"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C2 choppy regime; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+173,2014-07-31 13:01:00+00:00,WAIT,,,"[""C1 news / abnormal market window"",""C9 discipline: price ran away from the planned entry (no chasing / FOMO)""]",C1 news / abnormal market window; C9 discipline: price ran away from the planned entry (no chasing / FOMO)
+174,2014-07-31 13:16:00+00:00,WAIT,,,"[""C1 news / abnormal market window""]",C1 news / abnormal market window
+175,2014-07-31 17:01:00+00:00,WAIT,,,"[""C10 risk engine: account_dd_stop_latched""]",C10 risk engine: account_dd_stop_latched

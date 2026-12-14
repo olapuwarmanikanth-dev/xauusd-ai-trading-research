@@ -1,0 +1,507 @@
+[
+ {
+  "case": "SL",
+  "ref_client_id": "xr-paper-5065",
+  "strategy": "ema_pullback H4",
+  "side": "SELL",
+  "orders": [
+   {
+    "client_id": "xr-paper-1",
+    "status": "closed",
+    "lots": 0.01
+   }
+  ],
+  "positions_open_at_end": 0,
+  "start_balance": 500.0,
+  "end_balance": 440.54,
+  "decisions": {
+   "n": 318,
+   "entries": 1
+  },
+  "journal": {
+   "side": -1,
+   "r": -1.002,
+   "r_net": -1.005,
+   "pnl_usd": -59.46,
+   "costs_usd": -0.18,
+   "reason": "SL",
+   "exit": 4117.03,
+   "exit_utc": "2026-07-30 14:01:00+00:00",
+   "entry_utc": "2026-07-28 01:00:05+00:00",
+   "entry": 4057.75,
+   "stop": 4116.93,
+   "target": 3887.12,
+   "planned_entry": 4056.88,
+   "holding_h": 61.02,
+   "gap": false,
+   "ambiguous_bar": false,
+   "confidence": 0.6,
+   "regime": "lab",
+   "win": 0,
+   "evidence_valid": true,
+   "client_id": "xr-paper-1"
+  },
+  "n_closed_journaled": 1,
+  "reference": {
+   "entry_utc": "2026-07-28 01:01:00+00:00",
+   "exit_utc": "2026-07-30 14:01:00+00:00",
+   "entry": 4056.83,
+   "exit": 4117.03,
+   "reason": "SL",
+   "pnl_usd": -60.38,
+   "swap_usd": -0.18
+  },
+  "checks": {
+   "one_order_only": true,
+   "closed_flat_and_journaled": true,
+   "reason_matches": true,
+   "exit_time_matches": true,
+   "exit_price_matches": true,
+   "pnl_diff_equals_entry_fill_diff": true,
+   "balance_reconciles": true,
+   "lots_0_01": true,
+   "post_mortem_produced": true
+  },
+  "info": {
+   "pnl_minus_reference": 0.92,
+   "entry_fill_lab_vs_ref": [
+    4057.75,
+    4056.83
+   ],
+   "fill_time_lab_vs_ref": [
+    "2026-07-28 01:00:05+00:00",
+    "2026-07-28 01:01:00+00:00"
+   ]
+  },
+  "post_mortem": {
+   "outcome": "LOSS",
+   "r": -1.002,
+   "decision_quality": "GOOD_DECISION_BAD_OUTCOME",
+   "factor_codes": [
+    "MISSED_EXIT_OPPORTUNITY"
+   ],
+   "not_assessed": [
+    "market regime",
+    "liquidity / order-book depth"
+   ],
+   "rca": {
+    "1_known_before_entry": {
+     "strategy": "ema_pullback H4",
+     "side": -1,
+     "regime_dir": null,
+     "vol": null,
+     "vol_change": null,
+     "cost_r": null,
+     "data_ok": null,
+     "strategy_health": null,
+     "entry": 4057.75,
+     "stop": 4116.93,
+     "target": null
+    },
+    "2_why_chosen": "ema_pullback H4 signal (SELL)",
+    "3_supporting_evidence": [
+     "validated strategy signal at a closed bar"
+    ],
+    "4_assumptions_invalidated": [
+     "MISSED_EXIT_OPPORTUNITY"
+    ],
+    "5_contributing_causes": [
+     {
+      "code": "MISSED_EXIT_OPPORTUNITY",
+      "category": "trade",
+      "confidence": "MEDIUM",
+      "hindsight": true
+     }
+    ],
+    "6_normal_variance": true,
+    "7_avoidable_with_entry_information": false,
+    "8_decision_correct_despite_loss": true,
+    "9_decision_incorrect_despite_profit": false
+   }
+  },
+  "PASS": true
+ },
+ {
+  "case": "TP",
+  "ref_client_id": "xr-paper-4511",
+  "strategy": "adx_momentum H4",
+  "side": "BUY",
+  "orders": [
+   {
+    "client_id": "xr-paper-1",
+    "status": "closed",
+    "lots": 0.01
+   }
+  ],
+  "positions_open_at_end": 0,
+  "start_balance": 500.0,
+  "end_balance": 575.0,
+  "decisions": {
+   "n": 385,
+   "entries": 1
+  },
+  "journal": {
+   "side": 1,
+   "r": 2.809,
+   "r_net": 2.781,
+   "pnl_usd": 75.0,
+   "costs_usd": -0.76,
+   "reason": "TP",
+   "exit": 3153.4,
+   "exit_utc": "2025-04-02 23:11:00+00:00",
+   "entry_utc": "2025-03-28 18:00:05+00:00",
+   "entry": 3077.64,
+   "stop": 3050.67,
+   "target": 3153.4,
+   "planned_entry": 3078.79,
+   "holding_h": 125.18,
+   "gap": false,
+   "ambiguous_bar": false,
+   "confidence": 0.6,
+   "regime": "lab",
+   "win": 1,
+   "evidence_valid": true,
+   "client_id": "xr-paper-1"
+  },
+  "n_closed_journaled": 1,
+  "reference": {
+   "entry_utc": "2025-03-28 18:01:00+00:00",
+   "exit_utc": "2025-04-02 23:11:00+00:00",
+   "entry": 3079.04,
+   "exit": 3153.4,
+   "reason": "TP",
+   "pnl_usd": 73.6,
+   "swap_usd": -0.76
+  },
+  "checks": {
+   "one_order_only": true,
+   "closed_flat_and_journaled": true,
+   "reason_matches": true,
+   "exit_time_matches": true,
+   "exit_price_matches": true,
+   "pnl_diff_equals_entry_fill_diff": true,
+   "balance_reconciles": true,
+   "lots_0_01": true,
+   "post_mortem_produced": true
+  },
+  "info": {
+   "pnl_minus_reference": 1.4,
+   "entry_fill_lab_vs_ref": [
+    3077.64,
+    3079.04
+   ],
+   "fill_time_lab_vs_ref": [
+    "2025-03-28 18:00:05+00:00",
+    "2025-03-28 18:01:00+00:00"
+   ]
+  },
+  "post_mortem": {
+   "outcome": "WIN",
+   "r": 2.809,
+   "decision_quality": "GOOD_DECISION_GOOD_OUTCOME",
+   "factor_codes": [],
+   "not_assessed": [
+    "market regime",
+    "liquidity / order-book depth"
+   ],
+   "rca": {
+    "1_known_before_entry": {
+     "strategy": "adx_momentum H4",
+     "side": 1,
+     "regime_dir": null,
+     "vol": null,
+     "vol_change": null,
+     "cost_r": null,
+     "data_ok": null,
+     "strategy_health": null,
+     "entry": 3077.64,
+     "stop": 3050.67,
+     "target": null
+    },
+    "2_why_chosen": "adx_momentum H4 signal (BUY)",
+    "3_supporting_evidence": [
+     "validated strategy signal at a closed bar"
+    ],
+    "4_assumptions_invalidated": [],
+    "5_contributing_causes": [
+     {
+      "code": "UNKNOWN"
+     }
+    ],
+    "6_normal_variance": false,
+    "7_avoidable_with_entry_information": false,
+    "8_decision_correct_despite_loss": false,
+    "9_decision_incorrect_despite_profit": false
+   }
+  },
+  "PASS": true
+ },
+ {
+  "case": "EXPIRE",
+  "ref_client_id": "xr-paper-5132",
+  "strategy": "awesome_macd H4",
+  "side": "BUY",
+  "orders": [
+   {
+    "client_id": "xr-paper-1",
+    "status": "closed",
+    "lots": 0.01
+   }
+  ],
+  "positions_open_at_end": 0,
+  "start_balance": 500.0,
+  "end_balance": 543.95,
+  "decisions": {
+   "n": 942,
+   "entries": 1
+  },
+  "journal": {
+   "side": 1,
+   "r": 0.414,
+   "r_net": 0.398,
+   "pnl_usd": 43.95,
+   "costs_usd": -1.76,
+   "reason": "EXPIRE",
+   "exit": 4436.67,
+   "exit_utc": "2026-08-30 22:01:00+00:00",
+   "entry_utc": "2026-08-17 05:00:05+00:00",
+   "entry": 4390.96,
+   "stop": 4280.47,
+   "target": 4819.01,
+   "planned_entry": 4391.22,
+   "holding_h": 329.02,
+   "gap": false,
+   "ambiguous_bar": false,
+   "confidence": 0.6,
+   "regime": "lab",
+   "win": 1,
+   "evidence_valid": true,
+   "client_id": "xr-paper-1"
+  },
+  "n_closed_journaled": 1,
+  "reference": {
+   "entry_utc": "2026-08-17 05:01:00+00:00",
+   "exit_utc": "2026-08-30 22:01:00+00:00",
+   "entry": 4391.47,
+   "exit": 4436.67,
+   "reason": "EXPIRE",
+   "pnl_usd": 43.44,
+   "swap_usd": -1.76
+  },
+  "checks": {
+   "one_order_only": true,
+   "closed_flat_and_journaled": true,
+   "reason_matches": true,
+   "exit_time_matches": true,
+   "exit_price_matches": true,
+   "pnl_diff_equals_entry_fill_diff": true,
+   "balance_reconciles": true,
+   "lots_0_01": true,
+   "post_mortem_produced": true
+  },
+  "info": {
+   "pnl_minus_reference": 0.51,
+   "entry_fill_lab_vs_ref": [
+    4390.96,
+    4391.47
+   ],
+   "fill_time_lab_vs_ref": [
+    "2026-08-17 05:00:05+00:00",
+    "2026-08-17 05:01:00+00:00"
+   ]
+  },
+  "post_mortem": {
+   "outcome": "WIN",
+   "r": 0.414,
+   "decision_quality": "GOOD_DECISION_GOOD_OUTCOME",
+   "factor_codes": [],
+   "not_assessed": [
+    "market regime",
+    "liquidity / order-book depth"
+   ],
+   "rca": {
+    "1_known_before_entry": {
+     "strategy": "awesome_macd H4",
+     "side": 1,
+     "regime_dir": null,
+     "vol": null,
+     "vol_change": null,
+     "cost_r": null,
+     "data_ok": null,
+     "strategy_health": null,
+     "entry": 4390.96,
+     "stop": 4280.47,
+     "target": null
+    },
+    "2_why_chosen": "awesome_macd H4 signal (BUY)",
+    "3_supporting_evidence": [
+     "validated strategy signal at a closed bar"
+    ],
+    "4_assumptions_invalidated": [],
+    "5_contributing_causes": [
+     {
+      "code": "UNKNOWN"
+     }
+    ],
+    "6_normal_variance": false,
+    "7_avoidable_with_entry_information": false,
+    "8_decision_correct_despite_loss": false,
+    "9_decision_incorrect_despite_profit": false
+   }
+  },
+  "PASS": true
+ },
+ {
+  "case": "EXPIRE_with_restart",
+  "ref_client_id": "xr-paper-5132",
+  "strategy": "awesome_macd H4",
+  "side": "BUY",
+  "orders": [
+   {
+    "client_id": "xr-paper-1",
+    "status": "closed",
+    "lots": 0.01
+   }
+  ],
+  "positions_open_at_end": 0,
+  "start_balance": 500.0,
+  "end_balance": 543.95,
+  "decisions": {
+   "n": 942,
+   "entries": 1
+  },
+  "journal": {
+   "side": 1,
+   "r": 0.414,
+   "r_net": 0.398,
+   "pnl_usd": 43.95,
+   "costs_usd": -1.76,
+   "reason": "EXPIRE",
+   "exit": 4436.67,
+   "exit_utc": "2026-08-30 22:01:00+00:00",
+   "entry_utc": "2026-08-17 05:00:05+00:00",
+   "entry": 4390.96,
+   "stop": 4280.47,
+   "target": 4819.01,
+   "planned_entry": 4391.22,
+   "holding_h": 329.02,
+   "gap": false,
+   "ambiguous_bar": false,
+   "confidence": 0.6,
+   "regime": "lab",
+   "win": 1,
+   "evidence_valid": true,
+   "client_id": "xr-paper-1"
+  },
+  "n_closed_journaled": 1,
+  "reference": {
+   "entry_utc": "2026-08-17 05:01:00+00:00",
+   "exit_utc": "2026-08-30 22:01:00+00:00",
+   "entry": 4391.47,
+   "exit": 4436.67,
+   "reason": "EXPIRE",
+   "pnl_usd": 43.44,
+   "swap_usd": -1.76
+  },
+  "checks": {
+   "one_order_only": true,
+   "closed_flat_and_journaled": true,
+   "reason_matches": true,
+   "exit_time_matches": true,
+   "exit_price_matches": true,
+   "pnl_diff_equals_entry_fill_diff": true,
+   "balance_reconciles": true,
+   "lots_0_01": true,
+   "post_mortem_produced": true,
+   "restart_same_position": true,
+   "no_duplicate_after_restart": true
+  },
+  "info": {
+   "pnl_minus_reference": 0.51,
+   "entry_fill_lab_vs_ref": [
+    4390.96,
+    4391.47
+   ],
+   "fill_time_lab_vs_ref": [
+    "2026-08-17 05:00:05+00:00",
+    "2026-08-17 05:01:00+00:00"
+   ]
+  },
+  "post_mortem": {
+   "outcome": "WIN",
+   "r": 0.414,
+   "decision_quality": "GOOD_DECISION_GOOD_OUTCOME",
+   "factor_codes": [
+    "RESTART_STATE_RECOVERY"
+   ],
+   "not_assessed": [
+    "market regime",
+    "liquidity / order-book depth"
+   ],
+   "rca": {
+    "1_known_before_entry": {
+     "strategy": "awesome_macd H4",
+     "side": 1,
+     "regime_dir": null,
+     "vol": null,
+     "vol_change": null,
+     "cost_r": null,
+     "data_ok": null,
+     "strategy_health": null,
+     "entry": 4390.96,
+     "stop": 4280.47,
+     "target": null
+    },
+    "2_why_chosen": "awesome_macd H4 signal (BUY)",
+    "3_supporting_evidence": [
+     "validated strategy signal at a closed bar"
+    ],
+    "4_assumptions_invalidated": [],
+    "5_contributing_causes": [
+     {
+      "code": "RESTART_STATE_RECOVERY",
+      "category": "system",
+      "confidence": "MEDIUM",
+      "hindsight": true
+     }
+    ],
+    "6_normal_variance": false,
+    "7_avoidable_with_entry_information": false,
+    "8_decision_correct_despite_loss": false,
+    "9_decision_incorrect_despite_profit": false
+   }
+  },
+  "restart": {
+   "restored": true,
+   "open_before": [
+    [
+     "xr-paper-1",
+     4390.96,
+     4280.47,
+     4819.01,
+     0.01
+    ]
+   ],
+   "open_after": [
+    [
+     "xr-paper-1",
+     4390.96,
+     4280.47,
+     4819.01,
+     0.01
+    ]
+   ],
+   "same_position": true,
+   "offers_after_restart": [
+    {
+     "m15": "2026-08-24 01:45:00+00:00",
+     "approved": false,
+     "reasons": [
+      "max_open_positions"
+     ]
+    }
+   ]
+  },
+  "PASS": true
+ }
+]

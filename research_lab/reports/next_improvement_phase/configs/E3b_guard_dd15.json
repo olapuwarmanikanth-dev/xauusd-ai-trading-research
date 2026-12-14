@@ -1,0 +1,8 @@
+{
+ "execution_fix": "symmetric exec_ref (code in research copy)",
+ "risk": {
+  "sizing": "fixed_min",
+  "account_guard": true,
+  "dd_stop_pct": 15
+ }
+}

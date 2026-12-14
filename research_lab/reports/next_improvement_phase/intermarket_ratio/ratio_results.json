@@ -1,0 +1,125 @@
+{
+ "prereg_sha256": "a491916ce658cbd0e754e13f58e742fc11e58a357ad4ee5088ce320922d86cb1",
+ "samples": 1839,
+ "first": "2011-08-24 20:00:00+00:00",
+ "last": "2026-10-29 20:00:00+00:00",
+ "test_a": {
+  "1": {
+   "P0": {
+    "n": 275,
+    "ic": 0.0082,
+    "p": 0.8925
+   },
+   "TRAIN": {
+    "n": 963,
+    "ic": -0.0313,
+    "p": 0.3313
+   },
+   "TEST": {
+    "n": 600,
+    "ic": -0.0387,
+    "p": 0.3433
+   },
+   "p_holm_train": 0.9939,
+   "PASS": false
+  },
+  "5": {
+   "P0": {
+    "n": 55,
+    "ic": -0.0334,
+    "p": 0.8077
+   },
+   "TRAIN": {
+    "n": 193,
+    "ic": -0.0304,
+    "p": 0.6743
+   },
+   "TEST": {
+    "n": 119,
+    "ic": 0.0075,
+    "p": 0.9353
+   },
+   "p_holm_train": 0.9939,
+   "PASS": false
+  },
+  "20": {
+   "P0": {
+    "n": 14,
+    "ic": 0.3143,
+    "p": 0.2515
+   },
+   "TRAIN": {
+    "n": 48,
+    "ic": 0.1222,
+    "p": 0.4036
+   },
+   "TEST": {
+    "n": 29,
+    "ic": 0.2177,
+    "p": 0.2464
+   },
+   "p_holm_train": 0.9939,
+   "PASS": false
+  }
+ },
+ "test_b": {
+  "E6_3": {
+   "skip_side_chosen_on_train": "pos",
+   "P0": {
+    "n": 576,
+    "skipped": 285,
+    "total_r": 59.0,
+    "skipped_total_r": 37.5,
+    "kept_mean_r": 0.0739,
+    "skipped_mean_r": 0.1314
+   },
+   "TRAIN": {
+    "n": 2088,
+    "skipped": 846,
+    "total_r": 458.6,
+    "skipped_total_r": 32.5,
+    "kept_mean_r": 0.343,
+    "skipped_mean_r": 0.0384
+   },
+   "TEST": {
+    "n": 1189,
+    "skipped": 579,
+    "total_r": 412.4,
+    "skipped_total_r": 244.8,
+    "kept_mean_r": 0.2747,
+    "skipped_mean_r": 0.4229
+   },
+   "welch_p_kept_gt_skipped_P0_TEST": 0.9234,
+   "PASS": false
+  },
+  "ROBUST4": {
+   "skip_side_chosen_on_train": "pos",
+   "P0": {
+    "n": 618,
+    "skipped": 316,
+    "total_r": 65.6,
+    "skipped_total_r": 63.2,
+    "kept_mean_r": 0.0077,
+    "skipped_mean_r": 0.2001
+   },
+   "TRAIN": {
+    "n": 2161,
+    "skipped": 985,
+    "total_r": 340.5,
+    "skipped_total_r": 119.7,
+    "kept_mean_r": 0.1877,
+    "skipped_mean_r": 0.1215
+   },
+   "TEST": {
+    "n": 1326,
+    "skipped": 671,
+    "total_r": 319.3,
+    "skipped_total_r": 212.8,
+    "kept_mean_r": 0.1626,
+    "skipped_mean_r": 0.3171
+   },
+   "welch_p_kept_gt_skipped_P0_TEST": 0.9937,
+   "PASS": false
+  }
+ }
+}

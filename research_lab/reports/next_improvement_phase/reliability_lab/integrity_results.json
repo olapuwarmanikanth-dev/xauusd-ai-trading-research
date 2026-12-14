@@ -1,0 +1,51 @@
+{
+ "I1_internal_corruption_footer_intact_detected": {
+  "PASS": true,
+  "note": "1 parquet files (full read), 1 damaged, 0 damaged .prev, 0 leftover .tmp, M1 3-day gaps 0"
+ },
+ "I2_page_checksums_eliminate_silent_wrong_data": {
+  "PASS": true,
+  "without_page_crc": {
+   "flips": 300,
+   "detected_raise": 41,
+   "SILENT_WRONG_DATA": 258,
+   "no_effect": 1
+  },
+  "with_page_crc": {
+   "flips": 300,
+   "detected_raise": 299,
+   "SILENT_WRONG_DATA": 0,
+   "no_effect": 1
+  }
+ },
+ "I3_truncated_detected": {
+  "PASS": true
+ },
+ "I3_zero_filled_detected": {
+  "PASS": true
+ },
+ "I4_damaged_prev_reported": {
+  "PASS": true,
+  "note": "1 parquet files (full read), 0 damaged, 1 damaged .prev, 0 leftover .tmp, M1 3-day gaps 0"
+ },
+ "I5_fallback_never_silent": {
+  "PASS": true,
+  "reads_falling_back": 3,
+  "alert_lines": 1,
+  "alert": "part.parquet in M1/year=2026: damaged (OSError) - reading part.parquet.prev"
+ },
+ "I6_repair_skips_internally_damaged_backup_and_keeps_broken_copy": {
+  "PASS": true,
+  "note": "1 parquet files (full read), 1 damaged, 0 damaged .prev, 0 leftover .tmp, M1 3-day gaps 0, 1 AUTO-REPAIRED"
+ },
+ "I7_after_repair_restart_reads_clean_no_fallback": {
+  "PASS": true
+ },
+ "I8_overhead_measured": {
+  "PASS": true,
+  "files": "138 parquet files (full read), 0 damaged, 0 damaged .prev, 0 leftover .tmp, M1 3-day gaps 0",
+  "seconds_old_footer_only": 0.18,
+  "seconds_new_full_read": 2.71,
+  "clean_data_bugs": 0
+ }
+}

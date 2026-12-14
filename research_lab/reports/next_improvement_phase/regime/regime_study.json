@@ -1,0 +1,594 @@
+{
+ "1_truncation_test": {
+  "cut_points": 40,
+  "direction_identical": 30,
+  "vol_identical": 30,
+  "differences": []
+ },
+ "2_quality": {
+  "confusion_rowpct": {
+   "bear": {
+    "down": 0.369,
+    "flat": 0.233,
+    "up": 0.398
+   },
+   "bull": {
+    "down": 0.357,
+    "flat": 0.206,
+    "up": 0.437
+   },
+   "range": {
+    "down": 0.347,
+    "flat": 0.203,
+    "up": 0.449
+   }
+  },
+  "bull_then_down_pct": 35.7,
+  "bear_then_up_pct": 39.8,
+  "range_then_big_move_pct": 59.5,
+  "unconditional_up_pct": 42.7,
+  "unconditional_down_pct": 35.8,
+  "transition_share_pct": 26.4,
+  "high_vol_next_atr_pct_vs_low": 1.43
+ },
+ "3_mix_by_year": [
+  {
+   "year": 2013,
+   "bull": 24.4,
+   "bear": 53.3,
+   "range": 22.3,
+   "high_vol": 35.5,
+   "transition": 29.3,
+   "median_atr_usd": 8.93,
+   "first_close": 1654.52,
+   "last_close": 1206.79,
+   "gold_return_pct": -27.1
+  },
+  {
+   "year": 2014,
+   "bull": 35.6,
+   "bear": 37.0,
+   "range": 27.4,
+   "high_vol": 32.8,
+   "transition": 29.1,
+   "median_atr_usd": 6.07,
+   "first_close": 1221.32,
+   "last_close": 1188.37,
+   "gold_return_pct": -2.7
+  },
+  {
+   "year": 2015,
+   "bull": 26.0,
+   "bear": 42.0,
+   "range": 32.0,
+   "high_vol": 26.4,
+   "transition": 21.7,
+   "median_atr_usd": 5.81,
+   "first_close": 1186.23,
+   "last_close": 1060.91,
+   "gold_return_pct": -10.6
+  },
+  {
+   "year": 2016,
+   "bull": 40.3,
+   "bear": 38.5,
+   "range": 21.3,
+   "high_vol": 33.6,
+   "transition": 23.9,
+   "median_atr_usd": 6.69,
+   "first_close": 1063.37,
+   "last_close": 1152.12,
+   "gold_return_pct": 8.3
+  },
+  {
+   "year": 2017,
+   "bull": 41.4,
+   "bear": 36.4,
+   "range": 22.2,
+   "high_vol": 16.4,
+   "transition": 21.9,
+   "median_atr_usd": 4.71,
+   "first_close": 1156.09,
+   "last_close": 1302.54,
+   "gold_return_pct": 12.7
+  },
+  {
+   "year": 2018,
+   "bull": 29.2,
+   "bear": 34.8,
+   "range": 36.0,
+   "high_vol": 38.3,
+   "transition": 25.8,
+   "median_atr_usd": 4.58,
+   "first_close": 1312.14,
+   "last_close": 1280.23,
+   "gold_return_pct": -2.4
+  },
+  {
+   "year": 2019,
+   "bull": 35.1,
+   "bear": 28.2,
+   "range": 36.7,
+   "high_vol": 31.0,
+   "transition": 26.6,
+   "median_atr_usd": 5.08,
+   "first_close": 1286.2,
+   "last_close": 1520.21,
+   "gold_return_pct": 18.2
+  },
+  {
+   "year": 2020,
+   "bull": 42.7,
+   "bear": 28.1,
+   "range": 29.3,
+   "high_vol": 35.2,
+   "transition": 29.4,
+   "median_atr_usd": 10.66,
+   "first_close": 1520.19,
+   "last_close": 1893.68,
+   "gold_return_pct": 24.6
+  },
+  {
+   "year": 2021,
+   "bull": 32.6,
+   "bear": 34.5,
+   "range": 32.9,
+   "high_vol": 28.1,
+   "transition": 31.5,
+   "median_atr_usd": 8.5,
+   "first_close": 1916.61,
+   "last_close": 1828.27,
+   "gold_return_pct": -4.6
+  },
+  {
+   "year": 2022,
+   "bull": 33.4,
+   "bear": 37.7,
+   "range": 28.9,
+   "high_vol": 37.2,
+   "transition": 30.5,
+   "median_atr_usd": 9.28,
+   "first_close": 1828.89,
+   "last_close": 1823.55,
+   "gold_return_pct": -0.3
+  },
+  {
+   "year": 2023,
+   "bull": 41.9,
+   "bear": 30.5,
+   "range": 27.6,
+   "high_vol": 27.3,
+   "transition": 25.0,
+   "median_atr_usd": 8.56,
+   "first_close": 1828.53,
+   "last_close": 2063.03,
+   "gold_return_pct": 12.8
+  },
+  {
+   "year": 2024,
+   "bull": 40.1,
+   "bear": 26.4,
+   "range": 33.5,
+   "high_vol": 34.4,
+   "transition": 27.7,
+   "median_atr_usd": 12.06,
+   "first_close": 2066.53,
+   "last_close": 2624.43,
+   "gold_return_pct": 27.0
+  },
+  {
+   "year": 2025,
+   "bull": 52.0,
+   "bear": 18.1,
+   "range": 30.0,
+   "high_vol": 38.8,
+   "transition": 24.1,
+   "median_atr_usd": 20.17,
+   "first_close": 2632.9,
+   "last_close": 4318.82,
+   "gold_return_pct": 64.0
+  },
+  {
+   "year": 2026,
+   "bull": 26.6,
+   "bear": 45.6,
+   "range": 27.8,
+   "high_vol": 40.0,
+   "transition": 22.7,
+   "median_atr_usd": 40.23,
+   "first_close": 4347.99,
+   "last_close": 3776.52,
+   "gold_return_pct": -13.1
+  }
+ ],
+ "4_filter_eval_lab_trades": {
+  "train": {
+   "none": {
+    "n": 15309,
+    "exp_r": 0.0988,
+    "sum_r": 1512.7,
+    "win": 0.367,
+    "pf": 1.162
+   },
+   "align": {
+    "n": 4415,
+    "exp_r": 0.1153,
+    "sum_r": 509.0,
+    "win": 0.372,
+    "pf": 1.19
+   },
+   "align_removed": {
+    "n": 10894,
+    "exp_r": 0.0921,
+    "sum_r": 1003.7,
+    "win": 0.365,
+    "pf": 1.151
+   },
+   "align_missed_winners": 3981,
+   "cells": {
+    "n": 8585,
+    "exp_r": 0.2137,
+    "sum_r": 1834.2,
+    "win": 0.396,
+    "pf": 1.365
+   },
+   "cells_removed": {
+    "n": 6724,
+    "exp_r": -0.0478,
+    "sum_r": -321.6,
+    "win": 0.331,
+    "pf": 0.926
+   },
+   "cells_missed_winners": 2229
+  },
+  "validation": {
+   "none": {
+    "n": 3801,
+    "exp_r": 0.1331,
+    "sum_r": 506.1,
+    "win": 0.379,
+    "pf": 1.222
+   },
+   "align": {
+    "n": 1142,
+    "exp_r": 0.1283,
+    "sum_r": 146.5,
+    "win": 0.39,
+    "pf": 1.221
+   },
+   "align_removed": {
+    "n": 2659,
+    "exp_r": 0.1352,
+    "sum_r": 359.6,
+    "win": 0.375,
+    "pf": 1.223
+   },
+   "align_missed_winners": 996,
+   "cells": {
+    "n": 2091,
+    "exp_r": 0.0806,
+    "sum_r": 168.5,
+    "win": 0.358,
+    "pf": 1.13
+   },
+   "cells_removed": {
+    "n": 1710,
+    "exp_r": 0.1974,
+    "sum_r": 337.6,
+    "win": 0.405,
+    "pf": 1.346
+   },
+   "cells_missed_winners": 693
+  },
+  "oos": {
+   "none": {
+    "n": 3882,
+    "exp_r": 0.1924,
+    "sum_r": 746.7,
+    "win": 0.378,
+    "pf": 1.321
+   },
+   "align": {
+    "n": 1119,
+    "exp_r": 0.3386,
+    "sum_r": 378.9,
+    "win": 0.412,
+    "pf": 1.59
+   },
+   "align_removed": {
+    "n": 2763,
+    "exp_r": 0.1331,
+    "sum_r": 367.8,
+    "win": 0.365,
+    "pf": 1.218
+   },
+   "align_missed_winners": 1008,
+   "cells": {
+    "n": 2186,
+    "exp_r": 0.3803,
+    "sum_r": 831.4,
+    "win": 0.428,
+    "pf": 1.689
+   },
+   "cells_removed": {
+    "n": 1696,
+    "exp_r": -0.0499,
+    "sum_r": -84.6,
+    "win": 0.315,
+    "pf": 0.925
+   },
+   "cells_missed_winners": 534
+  },
+  "forward": {
+   "none": {
+    "n": 1772,
+    "exp_r": 0.1272,
+    "sum_r": 225.3,
+    "win": 0.372,
+    "pf": 1.214
+   },
+   "align": {
+    "n": 588,
+    "exp_r": 0.0344,
+    "sum_r": 20.2,
+    "win": 0.34,
+    "pf": 1.056
+   },
+   "align_removed": {
+    "n": 1184,
+    "exp_r": 0.1732,
+    "sum_r": 205.1,
+    "win": 0.389,
+    "pf": 1.296
+   },
+   "align_missed_winners": 460,
+   "cells": {
+    "n": 1005,
+    "exp_r": -0.0251,
+    "sum_r": -25.2,
+    "win": 0.334,
+    "pf": 0.96
+   },
+   "cells_removed": {
+    "n": 767,
+    "exp_r": 0.3266,
+    "sum_r": 250.5,
+    "win": 0.422,
+    "pf": 1.601
+   },
+   "cells_missed_winners": 324
+  }
+ },
+ "4b_lab_by_regime_split": {
+  "forward|bear": {
+   "n": 797,
+   "exp_r": -0.1035,
+   "sum_r": -82.5,
+   "win": 0.33,
+   "pf": 0.833
+  },
+  "forward|bull": {
+   "n": 410,
+   "exp_r": 0.2135,
+   "sum_r": 87.5,
+   "win": 0.373,
+   "pf": 1.355
+  },
+  "forward|range": {
+   "n": 565,
+   "exp_r": 0.3899,
+   "sum_r": 220.3,
+   "win": 0.432,
+   "pf": 1.709
+  },
+  "oos|bear": {
+   "n": 829,
+   "exp_r": -0.0934,
+   "sum_r": -77.5,
+   "win": 0.322,
+   "pf": 0.857
+  },
+  "oos|bull": {
+   "n": 1556,
+   "exp_r": 0.3061,
+   "sum_r": 476.3,
+   "win": 0.407,
+   "pf": 1.535
+  },
+  "oos|range": {
+   "n": 1497,
+   "exp_r": 0.2324,
+   "sum_r": 347.9,
+   "win": 0.38,
+   "pf": 1.388
+  },
+  "train|bear": {
+   "n": 4952,
+   "exp_r": 0.1477,
+   "sum_r": 731.3,
+   "win": 0.386,
+   "pf": 1.252
+  },
+  "train|bull": {
+   "n": 4785,
+   "exp_r": 0.1055,
+   "sum_r": 505.0,
+   "win": 0.372,
+   "pf": 1.173
+  },
+  "train|range": {
+   "n": 5572,
+   "exp_r": 0.0496,
+   "sum_r": 276.4,
+   "win": 0.347,
+   "pf": 1.078
+  },
+  "validation|bear": {
+   "n": 1181,
+   "exp_r": 0.0422,
+   "sum_r": 49.9,
+   "win": 0.365,
+   "pf": 1.07
+  },
+  "validation|bull": {
+   "n": 1343,
+   "exp_r": 0.2443,
+   "sum_r": 328.1,
+   "win": 0.417,
+   "pf": 1.436
+  },
+  "validation|range": {
+   "n": 1277,
+   "exp_r": 0.1003,
+   "sum_r": 128.1,
+   "win": 0.352,
+   "pf": 1.158
+  }
+ },
+ "4c_lab_by_side_regime": {
+  "BUY|bear": {
+   "n": 3313,
+   "exp_r": 0.1559,
+   "sum_r": 516.4,
+   "win": 0.393,
+   "pf": 1.267
+  },
+  "BUY|bull": {
+   "n": 4936,
+   "exp_r": 0.3056,
+   "sum_r": 1508.5,
+   "win": 0.425,
+   "pf": 1.547
+  },
+  "BUY|range": {
+   "n": 4891,
+   "exp_r": 0.2618,
+   "sum_r": 1280.6,
+   "win": 0.408,
+   "pf": 1.459
+  },
+  "SELL|bear": {
+   "n": 4446,
+   "exp_r": 0.0236,
+   "sum_r": 104.8,
+   "win": 0.353,
+   "pf": 1.039
+  },
+  "SELL|bull": {
+   "n": 3158,
+   "exp_r": -0.0353,
+   "sum_r": -111.5,
+   "win": 0.325,
+   "pf": 0.945
+  },
+  "SELL|range": {
+   "n": 4020,
+   "exp_r": -0.0766,
+   "sum_r": -308.0,
+   "win": 0.299,
+   "pf": 0.888
+  }
+ },
+ "5_baseline_replay_by_regime": {
+  "by_regime": {
+   "bear": {
+    "n": 279,
+    "net_usd": 511.96,
+    "exp_r": 0.155
+   },
+   "bull": {
+    "n": 371,
+    "net_usd": 2000.33,
+    "exp_r": 0.235
+   },
+   "range": {
+    "n": 110,
+    "net_usd": -898.0,
+    "exp_r": -0.297
+   }
+  },
+  "by_regime_side": {
+   "bear|BUY": {
+    "n": 84,
+    "net_usd": 476.2,
+    "exp_r": 0.328
+   },
+   "bear|SELL": {
+    "n": 195,
+    "net_usd": 35.76,
+    "exp_r": 0.081
+   },
+   "bull|BUY": {
+    "n": 272,
+    "net_usd": 1957.45,
+    "exp_r": 0.344
+   },
+   "bull|SELL": {
+    "n": 99,
+    "net_usd": 42.88,
+    "exp_r": -0.065
+   },
+   "range|BUY": {
+    "n": 67,
+    "net_usd": -542.98,
+    "exp_r": -0.316
+   },
+   "range|SELL": {
+    "n": 43,
+    "net_usd": -355.02,
+    "exp_r": -0.267
+   }
+  },
+  "aligned": {
+   "n": 308,
+   "net_usd": 1007.8,
+   "exp_r": 0.184
+  },
+  "not_aligned": {
+   "n": 452,
+   "net_usd": 606.49,
+   "exp_r": 0.091
+  },
+  "by_year_regime_net": {
+   "2014|bear": 125.68,
+   "2014|bull": -97.48,
+   "2014|range": -44.13,
+   "2015|bear": -62.67,
+   "2015|bull": 7.67,
+   "2015|range": 1.96,
+   "2016|bear": 192.82,
+   "2016|bull": -4.15,
+   "2016|range": 60.25,
+   "2017|bear": 63.68,
+   "2017|bull": 108.39,
+   "2017|range": -61.46,
+   "2018|bear": 95.58,
+   "2018|bull": -148.95,
+   "2018|range": -97.86,
+   "2019|bear": 20.14,
+   "2019|bull": 111.3,
+   "2019|range": -52.62,
+   "2020|bear": -28.41,
+   "2020|bull": -210.59,
+   "2020|range": -102.27,
+   "2021|bear": -71.42,
+   "2021|bull": 121.04,
+   "2021|range": -66.83,
+   "2022|bear": 148.03,
+   "2022|bull": 222.76,
+   "2022|range": -127.0,
+   "2023|bear": 8.11,
+   "2023|bull": 83.57,
+   "2023|range": -19.79,
+   "2024|bear": 87.87,
+   "2024|bull": 296.64,
+   "2024|range": 16.83,
+   "2025|bear": -209.18,
+   "2025|bull": 1536.06,
+   "2025|range": -89.62,
+   "2026|bear": 141.73,
+   "2026|bull": -25.93,
+   "2026|range": -315.46
+  }
+ }
+}

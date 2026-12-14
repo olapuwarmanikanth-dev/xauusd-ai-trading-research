@@ -1,0 +1,13 @@
+# Phase 1 (installed): research core
+pandas>=2.2
+numpy>=2.0
+pyarrow>=15
+pytest>=8
+# Phase 5 (installed): video research
+youtube-transcript-api>=1.2
+yt-dlp
+opencv-python-headless
+# Phase 7 (installed): dashboard
+streamlit>=1.30
+# Phase 4 (to install with operator OK): optimisation
+# optuna>=4

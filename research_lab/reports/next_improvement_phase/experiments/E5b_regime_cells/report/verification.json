@@ -1,0 +1,115 @@
+{
+ "1_trades": {
+  "orders": 660,
+  "orders_by_status": {
+   "closed": 660
+  },
+  "journal_opened": 660,
+  "journal_closed": 660,
+  "csv_trades": 660,
+  "open_at_end": 0,
+  "row_mismatches": [],
+  "orders_lots": {
+   "0.01": 660
+  },
+  "duplicate_client_ids": 0,
+  "balance_snapshot": 2881.220000000008,
+  "balance_rebuilt_500_plus_closed_pnl": 2881.02,
+  "duplicate_strategy_signal": 0
+ },
+ "2_engine_reconciliation": {
+  "trades": 660,
+  "exit_reason_and_price_match": 660,
+  "agent_price_pnl": 2687.46,
+  "engine_exact_levels_pnl": 2687.29,
+  "anchored_benchmark_pnl": 2636.02,
+  "entry_diff_mean": -0.0027,
+  "entry_diff_abs_p95": 0.111,
+  "non_matching": []
+ },
+ "3_cycles": {
+  "cycles_total": 24902,
+  "decide_calls": 6276,
+  "skipped_position_open": 18626,
+  "skipped_account_halted": 0,
+  "calls_plus_skips": 24902,
+  "decision_rows": 6276,
+  "duplicate_decision_times": 0,
+  "errors_in_stdout": 0,
+  "restarts_in_progress_log": 1,
+  "finished": "2026-12-08 15:19:36.847886+00:00",
+  "end_bar": "2026-12-06 23:59:00+00:00",
+  "last_cycle_index_done": 4530666
+ },
+ "4_6_account": {
+  "first_equity_row": {
+   "time": "2014-01-02 10:01:00+00:00",
+   "balance": 500.0,
+   "equity": 499.5,
+   "open_positions": 1
+  },
+  "capital_baseline": 500.0,
+  "risk_mode_baseline_500": true,
+  "last_equity_row": {
+   "time": "2026-12-04 18:16:00+00:00",
+   "balance": 2881.22,
+   "equity": 2881.22,
+   "open_positions": 0
+  },
+  "open_positions_snapshot": [],
+  "unrealized_recomputed_at_last_m1_close": null,
+  "final_equity_minus_balance": 0.0,
+  "intrabar_worst_equity_from_m1": 454.02,
+  "intrabar_worst_time": "2014-02-03 13:45:00+00:00",
+  "sampled_min_equity": 455.61
+ },
+ "7_production": {
+  "research_db_counts": {
+   "backtest_runs": 9126,
+   "trades": 426886,
+   "validations": 3003,
+   "edge_proofs": 20,
+   "walkforward_runs": 35,
+   "orders": 1
+  },
+  "xr_paper_7": [
+   "xr-paper-7",
+   -1,
+   0.01,
+   3750.81,
+   3858.37,
+   3327.44,
+   "open"
+  ],
+  "files_modified_after_replay_start": [],
+  "file_mtimes": {
+   "xr/risk.py": "2026-12-07 17:55:36.307366133+00:00",
+   "xr/broker.py": "2026-12-07 18:27:37.439360142+00:00",
+   "xr/engine.py": "2026-12-07 12:46:12.976174831+00:00",
+   "agents/decision_engine.py": "2026-12-07 18:37:00.499634743+00:00",
+   "agents/trader_agent.py": "2026-12-07 18:37:39.923234701+00:00",
+   "agents/health_agent.py": "2026-12-07 13:05:18.270169497+00:00",
+   "config/settings.toml": "2026-12-07 18:14:29.692696571+00:00",
+   "execution/demo_broker.py": "2026-12-07 17:56:16.782352209+00:00",
+   "xr/data/context.py": "2026-12-07 18:37:00.497853041+00:00",
+   "main.py": "2026-12-07 17:55:36.307366133+00:00"
+  },
+  "file_sha256": {
+   "xr/risk.py": "9326aad36754a1dd",
+   "xr/broker.py": "57940838406541fe",
+   "xr/engine.py": "1c7ca840e7075ffc",
+   "agents/decision_engine.py": "8a628d4662dc4e3f",
+   "agents/trader_agent.py": "70b489ba83f490b4",
+   "agents/health_agent.py": "f45a2590ea79e01d",
+   "config/settings.toml": "ddd1e9e24e28af85",
+   "execution/demo_broker.py": "3bcb7e3f4cda0ed3",
+   "xr/data/context.py": "61d2db077c56758b",
+   "main.py": "38448e9d38918c29"
+  },
+  "parquet_files": 174,
+  "settings_live_trading_false": true
+ },
+ "problems": [
+  "balance != 500 + sum(closed pnl)"
+ ]
+}

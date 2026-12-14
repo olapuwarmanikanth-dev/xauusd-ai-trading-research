@@ -1,0 +1,108 @@
+{
+ "window": [
+  "2005-01-01 00:00:00+00:00",
+  "2012-09-07 00:00:00+00:00"
+ ],
+ "segment_latches": [
+  "2012-09-07 09:01:00+00:00"
+ ],
+ "lab_trades": 168,
+ "by_cause": [
+  {
+   "cause": "TAKEN",
+   "lab_trades": 78,
+   "sum_R": 8.05,
+   "mean_R": 0.103
+  },
+  {
+   "cause": "C2 choppy regime",
+   "lab_trades": 19,
+   "sum_R": 8.25,
+   "mean_R": 0.434
+  },
+  {
+   "cause": "C1 news / abnormal market window",
+   "lab_trades": 16,
+   "sum_R": 0.66,
+   "mean_R": 0.041
+  },
+  {
+   "cause": "C1 news / abnormal market window + C9 discipline",
+   "lab_trades": 15,
+   "sum_R": -3.42,
+   "mean_R": -0.228
+  },
+  {
+   "cause": "no agent decision with this signal (agent in another position / signal differs / data)",
+   "lab_trades": 14,
+   "sum_R": 5.55,
+   "mean_R": 0.397
+  },
+  {
+   "cause": "C2 choppy regime + C9 discipline",
+   "lab_trades": 9,
+   "sum_R": -0.17,
+   "mean_R": -0.019
+  },
+  {
+   "cause": "C1 news / abnormal market window + C2 choppy regime + C9 discipline",
+   "lab_trades": 7,
+   "sum_R": 0.22,
+   "mean_R": 0.032
+  },
+  {
+   "cause": "C9 discipline",
+   "lab_trades": 6,
+   "sum_R": 4.44,
+   "mean_R": 0.739
+  },
+  {
+   "cause": "C7 risk/reward 1.40 < 1.5 + C9 discipline",
+   "lab_trades": 1,
+   "sum_R": -1.01,
+   "mean_R": -1.007
+  },
+  {
+   "cause": "C1 news / abnormal market window + C2 choppy regime",
+   "lab_trades": 1,
+   "sum_R": 2.6,
+   "mean_R": 2.604
+  },
+  {
+   "cause": "C10 risk engine",
+   "lab_trades": 1,
+   "sum_R": 2.59,
+   "mean_R": 2.593
+  },
+  {
+   "cause": "C7 risk/reward 1.49 < 1.5 + C9 discipline",
+   "lab_trades": 1,
+   "sum_R": 2.66,
+   "mean_R": 2.664
+  }
+ ],
+ "hypotheses": {
+  "C2": {
+   "n": 19,
+   "mean": 0.434,
+   "sum": 8.25,
+   "t": 1.12,
+   "p": 0.13231524031823236,
+   "holm_p": 0.2646304806364647,
+   "confirmed": false
+  },
+  "C9": {
+   "n": 6,
+   "mean": 0.74,
+   "sum": 4.44,
+   "t": 0.94,
+   "p": 0.17488120654227923,
+   "holm_p": 0.2646304806364647,
+   "confirmed": false
+  }
+ },
+ "control_C1_C9": {
+  "n": 15,
+  "mean": -0.228
+ }
+}

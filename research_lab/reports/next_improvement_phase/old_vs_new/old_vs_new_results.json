@@ -1,0 +1,179 @@
+{
+ "new": {
+  "E6_3": {
+   "full_2015_2026": {
+    "trades": 550,
+    "net": 1553.99,
+    "final": 2053.99,
+    "pf": 1.19,
+    "win_pct": 34.5,
+    "max_dd_pct": 66.2,
+    "lowest": 257.32,
+    "years_pos": "9/12"
+   },
+   "old_never_seen_2015_2023": {
+    "trades": 428,
+    "net": 648.18,
+    "final": 1148.18,
+    "pf": 1.15,
+    "win_pct": 33.2,
+    "max_dd_pct": 66.2,
+    "lowest": 257.32,
+    "years_pos": "6/9"
+   },
+   "recent_2024_2026": {
+    "trades": 122,
+    "net": 905.81,
+    "final": 1405.81,
+    "pf": 1.22,
+    "win_pct": 39.3,
+    "max_dd_pct": 48.2,
+    "lowest": 414.03,
+    "years_pos": "3/3"
+   },
+   "stress_+0.30_full_net": 1388.99
+  },
+  "ROBUST4": {
+   "full_2015_2026": {
+    "trades": 565,
+    "net": 3401.04,
+    "final": 3901.04,
+    "pf": 1.43,
+    "win_pct": 43.5,
+    "max_dd_pct": 27.5,
+    "lowest": 477.91,
+    "years_pos": "11/12"
+   },
+   "old_never_seen_2015_2023": {
+    "trades": 444,
+    "net": 1270.42,
+    "final": 1770.42,
+    "pf": 1.28,
+    "win_pct": 43.0,
+    "max_dd_pct": 27.5,
+    "lowest": 477.91,
+    "years_pos": "8/9"
+   },
+   "recent_2024_2026": {
+    "trades": 121,
+    "net": 2130.62,
+    "final": 2630.62,
+    "pf": 1.61,
+    "win_pct": 45.5,
+    "max_dd_pct": 45.5,
+    "lowest": 316.56,
+    "years_pos": "3/3"
+   },
+   "stress_+0.30_full_net": 3231.54
+  },
+  "TRAIN_SEL": {
+   "full_2015_2026": {
+    "trades": 555,
+    "net": 2515.65,
+    "final": 3015.65,
+    "pf": 1.27,
+    "win_pct": 37.5,
+    "max_dd_pct": 36.2,
+    "lowest": 435.02,
+    "years_pos": "10/12"
+   },
+   "old_never_seen_2015_2023": {
+    "trades": 425,
+    "net": 705.61,
+    "final": 1205.61,
+    "pf": 1.16,
+    "win_pct": 36.0,
+    "max_dd_pct": 36.2,
+    "lowest": 435.02,
+    "years_pos": "7/9"
+   },
+   "recent_2024_2026": {
+    "trades": 130,
+    "net": 1810.04,
+    "final": 2310.04,
+    "pf": 1.38,
+    "win_pct": 42.3,
+    "max_dd_pct": 31.4,
+    "lowest": 459.63,
+    "years_pos": "3/3"
+   },
+   "stress_+0.30_full_net": 2349.15
+  }
+ },
+ "old": {
+  "source": "MyLwcProject/data/research/s3_history_oos/REPORT.md + scalp_mtf/REPORT.md (read-only)",
+  "S3_PRODUCTION (SMC H1)": {
+   "full_2015_2026": {
+    "trades": 559,
+    "net": 257.98,
+    "pf": 1.13,
+    "max_dd_pct": 39.8
+   },
+   "old_never_seen_2015_2023": {
+    "trades": 417,
+    "net": -90.46,
+    "pf": 0.92,
+    "max_dd_pct": 36.0
+   },
+   "stress_+0.30_2015_2023_net": -215.56
+  },
+  "S3_M5 (M15 setup, M5 entry)": {
+   "full_2015_2026": {
+    "trades": 841,
+    "net": 548.0,
+    "pf": 1.19,
+    "max_dd_pct": 57.0
+   },
+   "old_never_seen_2015_2023": {
+    "trades": 646,
+    "net": -173.93,
+    "pf": 0.9,
+    "max_dd_pct": 55.9
+   },
+   "stress_+0.30_2015_2023_net": -367.73
+  },
+  "SCALP A_PULLBACK (2024-26 only)": {
+   "trades": 908,
+   "net": -444.32,
+   "pf": 0.75
+  },
+  "SCALP B_SWEEP (2024-26 only)": {
+   "trades": 439,
+   "net": -141.48,
+   "pf": 0.82
+  },
+  "SCALP C_ORB (2024-26 only)": {
+   "trades": 236,
+   "net": -90.01,
+   "pf": 0.79
+  }
+ },
+ "old_raw_keys": [
+  "S3_PRODUCTION",
+  "S3_M5_SHADOW"
+ ],
+ "new_never_seen_2004_2013": {
+  "E6_3": {
+   "trades": 449,
+   "net": 781.11,
+   "final": 1281.11,
+   "pf": 1.19,
+   "win_pct": 33.9,
+   "max_dd_pct": 26.5,
+   "lowest": 433.0,
+   "years_pos": "6/10",
+   "stress_net": 646.41
+  },
+  "TRAIN_SEL": {
+   "trades": 467,
+   "net": 825.8,
+   "final": 1325.8,
+   "pf": 1.18,
+   "win_pct": 36.8,
+   "max_dd_pct": 33.1,
+   "lowest": 466.69,
+   "years_pos": "7/10",
+   "stress_net": 685.7
+  }
+ }
+}

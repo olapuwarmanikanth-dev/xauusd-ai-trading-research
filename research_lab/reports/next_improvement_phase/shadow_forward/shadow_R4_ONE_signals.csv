@@ -1,0 +1,2 @@
+entry_utc,strategy,status,taken,why,lots,risk_usd
+2026-12-11 02:00:00+00:00,simple_momentum H4,OPEN,False,below_min_lot,0.0,0.0

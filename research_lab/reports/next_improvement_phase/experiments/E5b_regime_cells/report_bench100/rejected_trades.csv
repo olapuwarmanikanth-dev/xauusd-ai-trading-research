@@ -1,0 +1,4 @@
+id,ts_utc,action,strategy,confidence,wait,why,type,client_id,side,planned_entry,fill,pnl_usd
+2818.0,2020-03-26 14:01:00+00:00,WAIT,,0.438,"[""C10 risk engine: spread_too_wide""]",C10 risk engine: spread_too_wide,risk_engine_pre_trade,,,,,0.0
+2820.0,2020-03-26 18:01:00+00:00,WAIT,,0.447,"[""C10 risk engine: spread_too_wide""]",C10 risk engine: spread_too_wide,risk_engine_pre_trade,,,,,0.0
+2821.0,2020-03-26 18:16:00+00:00,WAIT,,0.447,"[""C10 risk engine: spread_too_wide""]",C10 risk engine: spread_too_wide,risk_engine_pre_trade,,,,,0.0

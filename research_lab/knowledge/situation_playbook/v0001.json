@@ -1,0 +1,378 @@
+{
+ "version": 1,
+ "reason": "cycle 1 (pre-registered H1-H6 + diagnostic validity)",
+ "evidence": "self_learning/cycle1_result.json",
+ "previous": 0,
+ "situations": [
+  {
+   "sid": "cycle1_H1",
+   "conditions": {},
+   "warning_signs": [
+    "was +1R then stopped (23 %)"
+   ],
+   "suitable_strategies": [],
+   "avoid_strategies": [],
+   "buy_conditions": "",
+   "sell_conditions": "",
+   "wait_conditions": "",
+   "sizing_constraints": "RiskEngine limits only (1 % cap, min-lot skip)",
+   "exit_rules": "stop to entry after +1R",
+   "action": "INFO",
+   "confidence": {
+    "by_period": {
+     "never_seen": {
+      "n": 2067,
+      "mean_delta": 0.01,
+      "base_R": 236.31,
+      "variant_R": 256.95
+     },
+     "train": {
+      "n": 2089,
+      "mean_delta": -0.0805,
+      "base_R": 459.44,
+      "variant_R": 291.35
+     },
+     "validation": {
+      "n": 476,
+      "mean_delta": -0.0441,
+      "base_R": 127.94,
+      "variant_R": 106.97
+     },
+     "oos": {
+      "n": 507,
+      "mean_delta": -0.0581,
+      "base_R": 248.11,
+      "variant_R": 218.63
+     },
+     "forward": {
+      "n": 200,
+      "mean_delta": 0.0078,
+      "base_R": 42.36,
+      "variant_R": 43.93
+     }
+    },
+    "holm_p": 1.0
+   },
+   "evidence": "self_learning/cycle1_result.json",
+   "limitations": "1_delta_pos_train_val_oos, 2_holm_p_lt_0.05, 5_cost_stress_delta_pos",
+   "status": "REJECTED"
+  },
+  {
+   "sid": "cycle1_H2",
+   "conditions": {},
+   "warning_signs": [
+    "stop placement"
+   ],
+   "suitable_strategies": [],
+   "avoid_strategies": [],
+   "buy_conditions": "",
+   "sell_conditions": "",
+   "wait_conditions": "",
+   "sizing_constraints": "RiskEngine limits only (1 % cap, min-lot skip)",
+   "exit_rules": "stop distance x1.5, same target",
+   "action": "INFO",
+   "confidence": {
+    "by_period": {
+     "never_seen": {
+      "n": 2067,
+      "mean_delta": -0.0209,
+      "base_R": 236.31,
+      "variant_R": 193.01
+     },
+     "train": {
+      "n": 2089,
+      "mean_delta": -0.0915,
+      "base_R": 459.44,
+      "variant_R": 268.35
+     },
+     "validation": {
+      "n": 476,
+      "mean_delta": -0.1075,
+      "base_R": 127.94,
+      "variant_R": 76.78
+     },
+     "oos": {
+      "n": 507,
+      "mean_delta": -0.1799,
+      "base_R": 248.11,
+      "variant_R": 156.88
+     },
+     "forward": {
+      "n": 200,
+      "mean_delta": 0.0196,
+      "base_R": 42.36,
+      "variant_R": 46.28
+     }
+    },
+    "holm_p": 1.0
+   },
+   "evidence": "self_learning/cycle1_result.json",
+   "limitations": "1_delta_pos_train_val_oos, 2_holm_p_lt_0.05, 4_never_seen_delta_ge_0, 5_cost_stress_delta_pos",
+   "status": "REJECTED"
+  },
+  {
+   "sid": "cycle1_H3",
+   "conditions": {
+    "against_regime": [
+     true
+    ]
+   },
+   "warning_signs": [
+    "against regime (7 %)"
+   ],
+   "suitable_strategies": [],
+   "avoid_strategies": [],
+   "buy_conditions": "",
+   "sell_conditions": "",
+   "wait_conditions": "skip trades against as-of H4 direction",
+   "sizing_constraints": "RiskEngine limits only (1 % cap, min-lot skip)",
+   "exit_rules": "validated max-hold expiry; broker SL/TP",
+   "action": "WAIT",
+   "confidence": {
+    "by_period": {
+     "never_seen": {
+      "n": 2067,
+      "mean_delta": -0.0064,
+      "base_R": 236.31,
+      "variant_R": 223.1
+     },
+     "train": {
+      "n": 2089,
+      "mean_delta": -0.0266,
+      "base_R": 459.44,
+      "variant_R": 403.97
+     },
+     "validation": {
+      "n": 476,
+      "mean_delta": -0.0041,
+      "base_R": 127.94,
+      "variant_R": 126.0
+     },
+     "oos": {
+      "n": 507,
+      "mean_delta": -0.0252,
+      "base_R": 248.11,
+      "variant_R": 235.34
+     },
+     "forward": {
+      "n": 200,
+      "mean_delta": -0.041,
+      "base_R": 42.36,
+      "variant_R": 34.15
+     }
+    },
+    "holm_p": 1.0
+   },
+   "evidence": "self_learning/cycle1_result.json",
+   "limitations": "1_delta_pos_train_val_oos, 2_holm_p_lt_0.05, 3_random_benchmark_95, 4_never_seen_delta_ge_0, 5_cost_stress_delta_pos, 6_portfolio_dd_not_worse",
+   "status": "REJECTED"
+  },
+  {
+   "sid": "cycle1_H4",
+   "conditions": {},
+   "warning_signs": [
+    "entry timing / false breakout"
+   ],
+   "suitable_strategies": [],
+   "avoid_strategies": [],
+   "buy_conditions": "",
+   "sell_conditions": "",
+   "wait_conditions": "",
+   "sizing_constraints": "RiskEngine limits only (1 % cap, min-lot skip)",
+   "exit_rules": "enter one H4 bar later",
+   "action": "INFO",
+   "confidence": {
+    "by_period": {
+     "never_seen": {
+      "n": 2067,
+      "mean_delta": -0.0259,
+      "base_R": 236.31,
+      "variant_R": 182.75
+     },
+     "train": {
+      "n": 2089,
+      "mean_delta": 0.033,
+      "base_R": 459.44,
+      "variant_R": 528.46
+     },
+     "validation": {
+      "n": 476,
+      "mean_delta": 0.0054,
+      "base_R": 127.94,
+      "variant_R": 130.52
+     },
+     "oos": {
+      "n": 507,
+      "mean_delta": 0.0812,
+      "base_R": 248.11,
+      "variant_R": 289.28
+     },
+     "forward": {
+      "n": 200,
+      "mean_delta": 0.0619,
+      "base_R": 42.36,
+      "variant_R": 54.74
+     }
+    },
+    "holm_p": 0.78
+   },
+   "evidence": "self_learning/cycle1_result.json",
+   "limitations": "2_holm_p_lt_0.05, 4_never_seen_delta_ge_0, 6_portfolio_dd_not_worse",
+   "status": "REJECTED"
+  },
+  {
+   "sid": "cycle1_H5",
+   "conditions": {
+    "high_cost": [
+     true
+    ]
+   },
+   "warning_signs": [
+    "execution cost"
+   ],
+   "suitable_strategies": [],
+   "avoid_strategies": [],
+   "buy_conditions": "",
+   "sell_conditions": "",
+   "wait_conditions": "skip when model cost > 0.05R",
+   "sizing_constraints": "RiskEngine limits only (1 % cap, min-lot skip)",
+   "exit_rules": "validated max-hold expiry; broker SL/TP",
+   "action": "WAIT",
+   "confidence": {
+    "by_period": {
+     "never_seen": {
+      "n": 2067,
+      "mean_delta": -0.0078,
+      "base_R": 236.31,
+      "variant_R": 220.23
+     },
+     "train": {
+      "n": 2089,
+      "mean_delta": -0.0073,
+      "base_R": 459.44,
+      "variant_R": 444.1
+     },
+     "validation": {
+      "n": 476,
+      "mean_delta": 0.0,
+      "base_R": 127.94,
+      "variant_R": 127.94
+     },
+     "oos": {
+      "n": 507,
+      "mean_delta": 0.0,
+      "base_R": 248.11,
+      "variant_R": 248.11
+     },
+     "forward": {
+      "n": 200,
+      "mean_delta": 0.0,
+      "base_R": 42.36,
+      "variant_R": 42.36
+     }
+    },
+    "holm_p": 1.0
+   },
+   "evidence": "self_learning/cycle1_result.json",
+   "limitations": "1_delta_pos_train_val_oos, 2_holm_p_lt_0.05, 3_random_benchmark_95, 4_never_seen_delta_ge_0, 5_cost_stress_delta_pos, 6_portfolio_dd_not_worse",
+   "status": "REJECTED"
+  },
+  {
+   "sid": "cycle1_H6",
+   "conditions": {
+    "regime_dir": [
+     "choppy",
+     "range"
+    ]
+   },
+   "warning_signs": [
+    "range / choppy"
+   ],
+   "suitable_strategies": [],
+   "avoid_strategies": [],
+   "buy_conditions": "",
+   "sell_conditions": "",
+   "wait_conditions": "skip when as-of H4 regime is choppy or range",
+   "sizing_constraints": "RiskEngine limits only (1 % cap, min-lot skip)",
+   "exit_rules": "validated max-hold expiry; broker SL/TP",
+   "action": "WAIT",
+   "confidence": {
+    "by_period": {
+     "never_seen": {
+      "n": 2067,
+      "mean_delta": -0.0541,
+      "base_R": 236.31,
+      "variant_R": 124.56
+     },
+     "train": {
+      "n": 2089,
+      "mean_delta": -0.1331,
+      "base_R": 459.44,
+      "variant_R": 181.45
+     },
+     "validation": {
+      "n": 476,
+      "mean_delta": -0.1831,
+      "base_R": 127.94,
+      "variant_R": 40.79
+     },
+     "oos": {
+      "n": 507,
+      "mean_delta": -0.1708,
+      "base_R": 248.11,
+      "variant_R": 161.49
+     },
+     "forward": {
+      "n": 200,
+      "mean_delta": -0.2558,
+      "base_R": 42.36,
+      "variant_R": -8.8
+     }
+    },
+    "holm_p": 1.0
+   },
+   "evidence": "self_learning/cycle1_result.json",
+   "limitations": "1_delta_pos_train_val_oos, 2_holm_p_lt_0.05, 3_random_benchmark_95, 4_never_seen_delta_ge_0, 5_cost_stress_delta_pos",
+   "status": "REJECTED"
+  },
+  {
+   "sid": "warning_HIGH_VOL",
+   "conditions": {},
+   "warning_signs": [
+    "HIGH_VOL"
+   ],
+   "suitable_strategies": [],
+   "avoid_strategies": [],
+   "buy_conditions": "",
+   "sell_conditions": "",
+   "wait_conditions": "",
+   "sizing_constraints": "RiskEngine limits only (1 % cap, min-lot skip)",
+   "exit_rules": "validated max-hold expiry; broker SL/TP",
+   "action": "INFO",
+   "confidence": {
+    "train": {
+     "n_flag": 593,
+     "mean_flag": 0.0751,
+     "mean_other": 0.2774,
+     "lower": true
+    },
+    "val_oos": {
+     "n_flag": 322,
+     "mean_flag": 0.3636,
+     "mean_other": 0.3918,
+     "lower": true
+    },
+    "never_seen": {
+     "n_flag": 632,
+     "mean_flag": -0.0509,
+     "mean_other": 0.1871,
+     "lower": true
+    },
+    "valid": true
+   },
+   "evidence": "self_learning/cycle1_result.json",
+   "limitations": "valid warning sign; no tested action yet",
+   "status": "CANDIDATE_FORWARD"
+  }
+ ]
+}

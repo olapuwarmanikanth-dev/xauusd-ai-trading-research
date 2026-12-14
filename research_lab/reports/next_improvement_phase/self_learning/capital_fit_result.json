@@ -1,0 +1,587 @@
+{
+ "policy": "1 % risk, RiskEngine.lots_for, min lot skip, production halts, 15 % DD hard latch",
+ "scenarios": {
+  "A_2500": {
+   "never_seen_2004_13": {
+    "with_latch": {
+     "start": 2500.0,
+     "end": 3196.67,
+     "net": 696.67,
+     "trades": 414,
+     "signals": 451,
+     "skipped": {
+      "below_min_lot": 22,
+      "streak_pause": 15
+     },
+     "skipped_r_sum": -3.56,
+     "win_pct": 33.6,
+     "max_dd_pct": 12.8,
+     "median_lots": 0.02,
+     "latch_utc": null
+    },
+    "no_latch_diagnostic": {
+     "start": 2500.0,
+     "end": 3196.67,
+     "net": 696.67,
+     "trades": 414,
+     "signals": 451,
+     "skipped": {
+      "below_min_lot": 22,
+      "streak_pause": 15
+     },
+     "skipped_r_sum": -3.56,
+     "win_pct": 33.6,
+     "max_dd_pct": 12.8,
+     "median_lots": 0.02
+    }
+   },
+   "train_2014_21": {
+    "with_latch": {
+     "start": 2500.0,
+     "end": 2797.61,
+     "net": 297.61,
+     "trades": 241,
+     "signals": 378,
+     "skipped": {
+      "dd_latch": 127,
+      "streak_pause": 9,
+      "below_min_lot": 1
+     },
+     "skipped_r_sum": 8.24,
+     "win_pct": 32.0,
+     "max_dd_pct": 15.5,
+     "median_lots": 0.02,
+     "latch_utc": "2019-05-17 14:47:00+00:00"
+    },
+    "no_latch_diagnostic": {
+     "start": 2500.0,
+     "end": 2858.12,
+     "net": 358.12,
+     "trades": 349,
+     "signals": 378,
+     "skipped": {
+      "streak_pause": 15,
+      "below_min_lot": 14
+     },
+     "skipped_r_sum": 5.15,
+     "win_pct": 31.8,
+     "max_dd_pct": 22.9,
+     "median_lots": 0.02
+    }
+   },
+   "validation_2022_23": {
+    "with_latch": {
+     "start": 2500.0,
+     "end": 3301.54,
+     "net": 801.54,
+     "trades": 84,
+     "signals": 91,
+     "skipped": {
+      "streak_pause": 4,
+      "below_min_lot": 3
+     },
+     "skipped_r_sum": -4.78,
+     "win_pct": 40.5,
+     "max_dd_pct": 7.9,
+     "median_lots": 0.01,
+     "latch_utc": null
+    },
+    "no_latch_diagnostic": {
+     "start": 2500.0,
+     "end": 3301.54,
+     "net": 801.54,
+     "trades": 84,
+     "signals": 91,
+     "skipped": {
+      "streak_pause": 4,
+      "below_min_lot": 3
+     },
+     "skipped_r_sum": -4.78,
+     "win_pct": 40.5,
+     "max_dd_pct": 7.9,
+     "median_lots": 0.01
+    }
+   },
+   "oos_2024_25": {
+    "with_latch": {
+     "start": 2500.0,
+     "end": 3128.77,
+     "net": 628.77,
+     "trades": 38,
+     "signals": 87,
+     "skipped": {
+      "below_min_lot": 49
+     },
+     "skipped_r_sum": 4.27,
+     "win_pct": 44.7,
+     "max_dd_pct": 3.5,
+     "median_lots": 0.01,
+     "latch_utc": null
+    },
+    "no_latch_diagnostic": {
+     "start": 2500.0,
+     "end": 3128.77,
+     "net": 628.77,
+     "trades": 38,
+     "signals": 87,
+     "skipped": {
+      "below_min_lot": 49
+     },
+     "skipped_r_sum": 4.27,
+     "win_pct": 44.7,
+     "max_dd_pct": 3.5,
+     "median_lots": 0.01
+    }
+   },
+   "forward_2026": {
+    "with_latch": {
+     "start": 2500.0,
+     "end": 2500.0,
+     "net": 0.0,
+     "trades": 0,
+     "signals": 39,
+     "skipped": {
+      "below_min_lot": 39
+     },
+     "skipped_r_sum": 16.25,
+     "win_pct": null,
+     "max_dd_pct": 0.0,
+     "median_lots": 0,
+     "latch_utc": null
+    },
+    "no_latch_diagnostic": {
+     "start": 2500.0,
+     "end": 2500.0,
+     "net": 0.0,
+     "trades": 0,
+     "signals": 39,
+     "skipped": {
+      "below_min_lot": 39
+     },
+     "skipped_r_sum": 16.25,
+     "win_pct": null,
+     "max_dd_pct": 0.0,
+     "median_lots": 0
+    }
+   },
+   "continuous_2014_26": {
+    "with_latch": {
+     "start": 2500.0,
+     "end": 2797.61,
+     "net": 297.61,
+     "trades": 241,
+     "signals": 595,
+     "skipped": {
+      "dd_latch": 344,
+      "streak_pause": 9,
+      "below_min_lot": 1
+     },
+     "skipped_r_sum": 84.92,
+     "win_pct": 32.0,
+     "max_dd_pct": 15.5,
+     "median_lots": 0.02,
+     "latch_utc": "2019-05-17 14:47:00+00:00"
+    },
+    "no_latch_diagnostic": {
+     "start": 2500.0,
+     "end": 4576.56,
+     "net": 2076.56,
+     "trades": 496,
+     "signals": 595,
+     "skipped": {
+      "below_min_lot": 79,
+      "streak_pause": 20
+     },
+     "skipped_r_sum": 9.1,
+     "win_pct": 34.9,
+     "max_dd_pct": 22.9,
+     "median_lots": 0.01
+    }
+   }
+  },
+  "B_10000": {
+   "never_seen_2004_13": {
+    "with_latch": {
+     "start": 10000.0,
+     "end": 12314.61,
+     "net": 2314.61,
+     "trades": 391,
+     "signals": 451,
+     "skipped": {
+      "dd_latch": 45,
+      "streak_pause": 15
+     },
+     "skipped_r_sum": 7.52,
+     "win_pct": 32.7,
+     "max_dd_pct": 15.3,
+     "median_lots": 0.08,
+     "latch_utc": "2013-02-05 11:37:00+00:00"
+    },
+    "no_latch_diagnostic": {
+     "start": 10000.0,
+     "end": 13408.35,
+     "net": 3408.35,
+     "trades": 435,
+     "signals": 451,
+     "skipped": {
+      "streak_pause": 16
+     },
+     "skipped_r_sum": -1.67,
+     "win_pct": 33.3,
+     "max_dd_pct": 17.6,
+     "median_lots": 0.08
+    }
+   },
+   "train_2014_21": {
+    "with_latch": {
+     "start": 10000.0,
+     "end": 11039.6,
+     "net": 1039.6,
+     "trades": 235,
+     "signals": 378,
+     "skipped": {
+      "dd_latch": 134,
+      "streak_pause": 9
+     },
+     "skipped_r_sum": 5.19,
+     "win_pct": 32.3,
+     "max_dd_pct": 15.1,
+     "median_lots": 0.1,
+     "latch_utc": "2019-04-08 12:50:00+00:00"
+    },
+    "no_latch_diagnostic": {
+     "start": 10000.0,
+     "end": 10958.51,
+     "net": 958.51,
+     "trades": 363,
+     "signals": 378,
+     "skipped": {
+      "streak_pause": 15
+     },
+     "skipped_r_sum": 4.12,
+     "win_pct": 32.0,
+     "max_dd_pct": 25.4,
+     "median_lots": 0.08
+    }
+   },
+   "validation_2022_23": {
+    "with_latch": {
+     "start": 10000.0,
+     "end": 13221.07,
+     "net": 3221.07,
+     "trades": 87,
+     "signals": 91,
+     "skipped": {
+      "streak_pause": 4
+     },
+     "skipped_r_sum": -1.77,
+     "win_pct": 39.1,
+     "max_dd_pct": 11.8,
+     "median_lots": 0.06,
+     "latch_utc": null
+    },
+    "no_latch_diagnostic": {
+     "start": 10000.0,
+     "end": 13221.07,
+     "net": 3221.07,
+     "trades": 87,
+     "signals": 91,
+     "skipped": {
+      "streak_pause": 4
+     },
+     "skipped_r_sum": -1.77,
+     "win_pct": 39.1,
+     "max_dd_pct": 11.8,
+     "median_lots": 0.06
+    }
+   },
+   "oos_2024_25": {
+    "with_latch": {
+     "start": 10000.0,
+     "end": 13076.14,
+     "net": 3076.14,
+     "trades": 85,
+     "signals": 87,
+     "skipped": {
+      "streak_pause": 2
+     },
+     "skipped_r_sum": -0.94,
+     "win_pct": 37.6,
+     "max_dd_pct": 5.6,
+     "median_lots": 0.03,
+     "latch_utc": null
+    },
+    "no_latch_diagnostic": {
+     "start": 10000.0,
+     "end": 13076.14,
+     "net": 3076.14,
+     "trades": 85,
+     "signals": 87,
+     "skipped": {
+      "streak_pause": 2
+     },
+     "skipped_r_sum": -0.94,
+     "win_pct": 37.6,
+     "max_dd_pct": 5.6,
+     "median_lots": 0.03
+    }
+   },
+   "forward_2026": {
+    "with_latch": {
+     "start": 10000.0,
+     "end": 11455.87,
+     "net": 1455.87,
+     "trades": 31,
+     "signals": 39,
+     "skipped": {
+      "below_min_lot": 8
+     },
+     "skipped_r_sum": 1.33,
+     "win_pct": 48.4,
+     "max_dd_pct": 2.7,
+     "median_lots": 0.01,
+     "latch_utc": null
+    },
+    "no_latch_diagnostic": {
+     "start": 10000.0,
+     "end": 11455.87,
+     "net": 1455.87,
+     "trades": 31,
+     "signals": 39,
+     "skipped": {
+      "below_min_lot": 8
+     },
+     "skipped_r_sum": 1.33,
+     "win_pct": 48.4,
+     "max_dd_pct": 2.7,
+     "median_lots": 0.01
+    }
+   },
+   "continuous_2014_26": {
+    "with_latch": {
+     "start": 10000.0,
+     "end": 11039.6,
+     "net": 1039.6,
+     "trades": 235,
+     "signals": 595,
+     "skipped": {
+      "dd_latch": 351,
+      "streak_pause": 9
+     },
+     "skipped_r_sum": 81.87,
+     "win_pct": 32.3,
+     "max_dd_pct": 15.1,
+     "median_lots": 0.1,
+     "latch_utc": "2019-04-08 12:50:00+00:00"
+    },
+    "no_latch_diagnostic": {
+     "start": 10000.0,
+     "end": 21571.45,
+     "net": 11571.45,
+     "trades": 571,
+     "signals": 595,
+     "skipped": {
+      "streak_pause": 21,
+      "below_min_lot": 3
+     },
+     "skipped_r_sum": 3.75,
+     "win_pct": 34.7,
+     "max_dd_pct": 25.4,
+     "median_lots": 0.07
+    }
+   }
+  }
+ },
+ "smaller_position_0_5pct_diagnostic": {
+  "A_2500": {
+   "never_seen_2004_13": {
+    "start": 2500.0,
+    "end": 2478.45,
+    "net": -21.55,
+    "trades": 198,
+    "signals": 451,
+    "skipped": {
+     "below_min_lot": 245,
+     "streak_pause": 8
+    },
+    "skipped_r_sum": 34.97,
+    "win_pct": 30.8,
+    "max_dd_pct": 5.8,
+    "median_lots": 0.01,
+    "latch_utc": null
+   },
+   "train_2014_21": {
+    "start": 2500.0,
+    "end": 2869.74,
+    "net": 369.74,
+    "trades": 206,
+    "signals": 378,
+    "skipped": {
+     "below_min_lot": 166,
+     "streak_pause": 6
+    },
+    "skipped_r_sum": -7.92,
+    "win_pct": 33.5,
+    "max_dd_pct": 6.8,
+    "median_lots": 0.01,
+    "latch_utc": null
+   },
+   "validation_2022_23": {
+    "start": 2500.0,
+    "end": 2476.69,
+    "net": -23.31,
+    "trades": 6,
+    "signals": 91,
+    "skipped": {
+     "below_min_lot": 85
+    },
+    "skipped_r_sum": 33.66,
+    "win_pct": 16.7,
+    "max_dd_pct": 2.1,
+    "median_lots": 0.01,
+    "latch_utc": null
+   },
+   "oos_2024_25": {
+    "start": 2500.0,
+    "end": 2533.16,
+    "net": 33.16,
+    "trades": 1,
+    "signals": 87,
+    "skipped": {
+     "below_min_lot": 86
+    },
+    "skipped_r_sum": 26.44,
+    "win_pct": 100.0,
+    "max_dd_pct": 0.0,
+    "median_lots": 0.01,
+    "latch_utc": null
+   },
+   "forward_2026": {
+    "start": 2500.0,
+    "end": 2500.0,
+    "net": 0.0,
+    "trades": 0,
+    "signals": 39,
+    "skipped": {
+     "below_min_lot": 39
+    },
+    "skipped_r_sum": 16.25,
+    "win_pct": null,
+    "max_dd_pct": 0.0,
+    "median_lots": 0,
+    "latch_utc": null
+   },
+   "continuous_2014_26": {
+    "start": 2500.0,
+    "end": 3031.97,
+    "net": 531.97,
+    "trades": 225,
+    "signals": 595,
+    "skipped": {
+     "below_min_lot": 363,
+     "streak_pause": 7
+    },
+    "skipped_r_sum": 57.07,
+    "win_pct": 34.2,
+    "max_dd_pct": 6.8,
+    "median_lots": 0.01,
+    "latch_utc": null
+   }
+  },
+  "B_10000": {
+   "never_seen_2004_13": {
+    "start": 10000.0,
+    "end": 11655.68,
+    "net": 1655.68,
+    "trades": 434,
+    "signals": 451,
+    "skipped": {
+     "streak_pause": 16,
+     "below_min_lot": 1
+    },
+    "skipped_r_sum": -0.96,
+    "win_pct": 33.2,
+    "max_dd_pct": 8.3,
+    "median_lots": 0.04,
+    "latch_utc": null
+   },
+   "train_2014_21": {
+    "start": 10000.0,
+    "end": 10801.86,
+    "net": 801.86,
+    "trades": 363,
+    "signals": 378,
+    "skipped": {
+     "streak_pause": 15
+    },
+    "skipped_r_sum": 4.12,
+    "win_pct": 32.0,
+    "max_dd_pct": 11.9,
+    "median_lots": 0.04,
+    "latch_utc": null
+   },
+   "validation_2022_23": {
+    "start": 10000.0,
+    "end": 11397.39,
+    "net": 1397.39,
+    "trades": 87,
+    "signals": 91,
+    "skipped": {
+     "streak_pause": 4
+    },
+    "skipped_r_sum": -1.77,
+    "win_pct": 39.1,
+    "max_dd_pct": 5.3,
+    "median_lots": 0.02,
+    "latch_utc": null
+   },
+   "oos_2024_25": {
+    "start": 10000.0,
+    "end": 11886.47,
+    "net": 1886.47,
+    "trades": 72,
+    "signals": 87,
+    "skipped": {
+     "below_min_lot": 14,
+     "streak_pause": 1
+    },
+    "skipped_r_sum": -15.02,
+    "win_pct": 45.8,
+    "max_dd_pct": 2.2,
+    "median_lots": 0.01,
+    "latch_utc": null
+   },
+   "forward_2026": {
+    "start": 10000.0,
+    "end": 10137.99,
+    "net": 137.99,
+    "trades": 1,
+    "signals": 39,
+    "skipped": {
+     "below_min_lot": 38
+    },
+    "skipped_r_sum": 13.36,
+    "win_pct": 100.0,
+    "max_dd_pct": 0.0,
+    "median_lots": 0.01,
+    "latch_utc": null
+   },
+   "continuous_2014_26": {
+    "start": 10000.0,
+    "end": 14656.02,
+    "net": 4656.02,
+    "trades": 539,
+    "signals": 595,
+    "skipped": {
+     "below_min_lot": 35,
+     "streak_pause": 21
+    },
+    "skipped_r_sum": 7.71,
+    "win_pct": 34.7,
+    "max_dd_pct": 11.9,
+    "median_lots": 0.03,
+    "latch_utc": null
+   }
+  }
+ }
+}

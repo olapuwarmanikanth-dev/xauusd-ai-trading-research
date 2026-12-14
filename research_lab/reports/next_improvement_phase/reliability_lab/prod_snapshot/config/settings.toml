@@ -1,0 +1,138 @@
+# XAUUSD AI RESEARCH - main configuration (research only; there is no order code in this project).
+
+[safety]
+LIVE_TRADING = false              # must stay false; the project refuses to start otherwise
+allow_broker_orders = false       # must stay false
+
+[project]
+symbol = "XAUUSD"
+timezone_storage = "UTC"          # every stored timestamp is UTC (bar OPEN time)
+
+[paths]
+historical = "data/historical"    # partitioned parquet: <TF>/year=YYYY/part.parquet
+raw = "data/raw"
+database = "database/research.sqlite3"
+backups = "database/backups"
+logs = "logs"
+reports = "reports"
+
+[data]
+timeframes = ["M1", "M5", "M15", "H1", "H4", "D1"]
+# MT5 MetaQuotes-Demo server clock = EET/EEST (UTC+2 winter, UTC+3 during EU summer time)
+broker_clock = "EET_EU_DST"
+# M1 is complete from 2009 (2004-2008 has ~50-70 % of the minutes); research starts here by default
+research_start = "2009-01-01"
+
+[splits]                          # chronological, non-overlapping; edit here only
+train = ["2014-01-01", "2022-01-01"]
+validation = ["2022-01-01", "2024-01-01"]
+oos = ["2024-01-01", "2026-01-01"]
+forward = ["2026-01-01", "2100-01-01"]
+
+[guard]                           # Step 1: splits that fitting / optimisation may NEVER touch
+locked = ["oos", "forward"]
+
+[costs]
+spread_floor = 0.20               # $ per oz; bar spread is the MT5 per-bar MINIMUM -> never below this floor
+slippage_entry = 0.05
+slippage_stop = 0.10
+commission_per_lot = 0.0          # MetaQuotes-Demo: no commission
+contract_size = 100               # 1 lot = 100 oz -> 0.01 lot = $1 per $1 move
+min_lot = 0.01
+
+[costs_realistic]                 # Step 3: verified broker spec (data/context/broker_spec.json, read 2026-12-07)
+swap_long_usd_per_lot = -12.6     # swap_mode 1 = points: 12.6 pt x 0.01 x 100 oz = $12.6 per lot per night
+swap_short_usd_per_lot = -4.6
+triple_swap_weekday = 2           # broker swap_rollover3days = 3 (Wednesday) -> python weekday 2
+delay_bars = 1                    # one whole M1 bar of latency after the decision minute
+ambiguity = "conservative"
+
+[account]
+start_balance = 500.0
+risk_per_trade_pct = 1.0
+
+[risk]                            # Step 6: deterministic limits; xr/risk.py refuses values above its hard caps
+risk_per_trade_pct = 1.0          # $5 on the $500 demo balance
+daily_loss_pct = 3.0
+weekly_loss_pct = 6.0
+max_drawdown_pct = 15.0
+max_open_positions = 1            # one position: no stacking, no averaging down, no extra legs
+max_total_risk_pct = 1.0
+max_consecutive_losses = 4
+max_spread_usd = 0.80
+max_slippage_usd = 0.50
+news_block_minutes = 60           # no new trade within 60 min of FOMC / NFP
+min_free_margin_pct = 50.0
+pause_hours_after_streak = 24
+evidence_mode = true              # operator 2026-12-07: PAPER-ONLY accuracy mode (a demo RiskEngine ignores it) - 0.01 lot always, no money-based
+                                  # halts (daily / weekly / DD / streak / % sizing); stops, 1 position, news, spread kept
+
+[resources]
+max_parallel_jobs = 1             # 8 GB RAM: heavy jobs run one at a time
+chunk = "year"                    # data is read one year at a time
+min_free_ram_mb = 700             # jobs wait / refuse to start below this
+
+[validation]                      # predefined pass rules (a strategy must pass ALL)
+min_trades_train = 60
+min_pf_train = 1.10
+min_pf_validation = 1.05
+min_pf_oos = 1.05
+min_expectancy_r = 0.0            # > this in train, validation and oos
+min_walkforward_positive_share = 0.6
+mc_runs = 1000
+max_mc_p95_dd_pct = 40.0
+min_pf_cost_stress = 1.0          # with spread x2 and slippage x2 on validation+oos
+max_dd_pct = 35.0
+min_positive_months_pct = 45.0
+min_param_stability_share = 0.6   # share of neighbouring parameter sets with expectancy > 0 on train
+
+[proof]                           # Step 2 edge-proof gates (see docs/STATISTICAL_STANDARDS.md); never lowered by code
+dsr_min = 0.95                    # deflated Sharpe probability vs ALL optimisation trials
+random_p_max = 0.05               # random-entry / random-direction benchmark p-value
+pbo_max = 0.5                     # probability of backtest overfitting of the candidate set
+ci_level = 0.95                   # bootstrap CI of expectancy; lower bound must be > 0
+min_eval_trades = 100             # validation + OOS trades
+min_forward_trades = 30           # clean 2026 forward trades
+random_runs = 100
+min_checks_for_candidates = 8
+
+[optimization]
+trials_per_study = 20
+seed = 7
+min_trades = 60
+
+[scheduler]
+poll_seconds = 30
+max_attempts = 2
+
+[ai]
+enabled = true                    # optional local LLM (Ollama); the system works without it
+model = "qwen2.5:1.5b"
+min_free_ram_mb = 2500            # never load the model when less RAM is free (trading tools first)
+
+[execution]                       # Step 11 DEMO adapter (execution/demo_broker.py) - OFF until the operator approves
+demo_orders_enabled = true        # operator 2026-12-10 EXPLICIT: DEMO trading on demo_login (was false)
+demo_strategies = ["ema_stack_pullback H4"]   # operator 2026-12-10: DEMO-only allowlist (UNPROVEN, not a proof)
+demo_login = 0               # set YOUR MT5 DEMO login (never a live account)                    # the approved MT5 DEMO login; trade_mode DEMO is verified from the terminal anyway
+terminal_path = '<MT5_TERMINAL_DIR>/terminal64.exe'   # the AI agent's OWN terminal (operator 2026-12-07); the
+                                  # Program Files terminal belongs to the main project (account <DEMO_LOGIN_2>)
+deviation_points = 30
+
+[exits]                           # R2 2026-12-07 (operator approved): per-strategy switches for live exit rules.
+                                  # The -0.5 R H1-close "invalidation" exit lowered train+validation expectancy
+                                  # (CI < 0) - see docs/TRADING_PHILOSOPHY_VALIDATION.md. Study + code kept.
+disabled_rules = { "bos_choch H4" = ["invalidation"], "ichimoku H4" = ["invalidation"] }
+
+[trader]
+min_review_trades = 50            # no rule-change proposal before this many closed trades
+risk_capital_usd = 10000          # operator 2026-12-10 EXPLICIT production approval ($10k PAPER); effective after the flat-only PAPER_REBASE (was 500)
+
+[health]                          # agents/health_agent.py thresholds (defaults in code)
+window = 30
+min_trades = 20
+
+[discipline]
+# 2026-12-10 operator recovery decision 3: no unproven strategy may open a NEW paper entry. edge_proof.json
+# "proven" is empty -> every new entry is WAIT. Open positions are still managed (manage() runs before decide()).
+allow_unproven_in_paper = false
+d1_trend_gate = true             # operator 2026-12-11: C11 no entry against the D1 trend (research esp_indicators, prereg cc8fefd8)

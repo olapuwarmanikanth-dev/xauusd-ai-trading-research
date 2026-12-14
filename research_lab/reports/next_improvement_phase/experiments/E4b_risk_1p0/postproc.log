@@ -1,0 +1,157 @@
+{"final_balance": 576.5, "final_equity": 576.5, "return_pct_balance": 15.3, "max_dd_usd": 71.39, "max_dd_pct": 11.31}
+{"trades": 116, "wins": 40, "losses": 76, "win_rate": 0.3448, "net_usd": 76.44, "gross_profit": 430.83, "gross_loss": -354.39, "profit_factor": 1.216, "avg_win": 10.77, "avg_loss": -4.66, "exp_usd": 0.659, "exp_r": 0.1896, "max_dd_usd_closed": 64.08}
+{"agent_price_pnl_resimulated_usd": 105.19, "agent_journal_price_pnl_usd": 87.32, "random_runs": 0, "random_mean_usd": null, "random_p5_usd": null, "random_p95_usd": null, "p_value_random_ge_agent": null, "random_trades_per_run": 116, "random_overlapping_trades_mean": null, "exact_level_reconciliation": {"trades": 116, "exit_match": 115, "engine_price_pnl_usd": 87.84}, "note": "same entry times, same stop / target distances and expiry as the agent, random direction; price P/L only (no swap) with backtest base costs", "seconds": 15}
+{
+ "policy": "risk_pct",
+ "risk_pct": 1.0,
+ "trades": 116,
+ "expected_basis": "1.0% of balance",
+ "actual_risk_usd": {
+  "mean": 5.2,
+  "median": 5.31,
+  "p90": 5.86,
+  "max": 6.49,
+  "min": 3.6
+ },
+ "actual_risk_pct_of_balance": {
+  "mean": 0.94,
+  "median": 0.98,
+  "max": 1.11
+ },
+ "stop_distance_price": {
+  "mean": 4.67,
+  "median": 4.71,
+  "max": 6.1
+ },
+ "trades_above_expected": 45,
+ "trades_above_2x_expected": 0,
+ "trades_above_5pct_of_balance": 0,
+ "sl_exits": 71,
+ "avg_sl_loss_usd": -4.9,
+ "largest_single_loss_usd": -6.29
+}
+ year  Trades  Start Balance  Expected Risk avg $  1% Ref avg $  SL Distance avg $/oz  Actual Risk avg $  Actual Risk max $  Actual Risk avg %  Actual Risk max %  Trades > Expected  Avg SL Loss $    P/L
+ 2014    34.0         500.00                 5.10          5.10                  4.46               5.08               5.60               0.99               1.11               20.0          -4.56  26.39
+ 2015    32.0         526.39                 5.42          5.42                  4.63               5.21               6.09               0.96               1.11               13.0          -4.84  18.56
+ 2016     8.0         544.95                 5.53          5.53                  4.85               5.33               5.73               0.97               1.06                3.0          -4.93  38.01
+ 2017    23.0         582.96                 5.97          5.97                  4.75               5.19               6.49               0.87               1.04                4.0          -5.26  26.49
+ 2018    15.0         609.45                 5.97          5.97                  5.00               5.38               6.16               0.90               1.02                4.0          -5.17 -42.55
+ 2019     3.0         566.90                 5.68          5.68                  4.67               5.05               5.83               0.89               1.03                1.0          -5.71  12.93
+ 2020     1.0         579.83                 5.80          5.80                  5.26               5.61               5.61               0.97               0.97                0.0            NaN  -3.39
+{
+ "1_trades": {
+  "orders": 116,
+  "orders_by_status": {
+   "closed": 116
+  },
+  "journal_opened": 116,
+  "journal_closed": 116,
+  "csv_trades": 116,
+  "open_at_end": 0,
+  "row_mismatches": [],
+  "orders_lots": {
+   "0.01": 116
+  },
+  "duplicate_client_ids": 0,
+  "balance_snapshot": 576.5000000000006,
+  "balance_rebuilt_500_plus_closed_pnl": 576.44,
+  "duplicate_strategy_signal": 0
+ },
+ "2_engine_reconciliation": {
+  "trades": 116,
+  "exit_reason_and_price_match": 115,
+  "agent_price_pnl": 87.34,
+  "engine_exact_levels_pnl": 87.84,
+  "anchored_benchmark_pnl": 105.19,
+  "entry_diff_mean": -0.0001,
+  "entry_diff_abs_p95": 0.08,
+  "non_matching": [
+   "xr-paper-6767"
+  ]
+ },
+ "3_cycles": {
+  "cycles_total": 24902,
+  "decide_calls": 24006,
+  "skipped_position_open": 896,
+  "skipped_account_halted": 0,
+  "calls_plus_skips": 24902,
+  "decision_rows": 24006,
+  "duplicate_decision_times": 0,
+  "errors_in_stdout": 0,
+  "restarts_in_progress_log": 2,
+  "finished": "2026-12-08 13:33:58.094289+00:00",
+  "end_bar": "2026-12-06 23:59:00+00:00",
+  "last_cycle_index_done": 4530666
+ },
+ "4_6_account": {
+  "first_equity_row": {
+   "time": "2014-01-02 10:01:00+00:00",
+   "balance": 500.0,
+   "equity": 500.0,
+   "open_positions": 0
+  },
+  "capital_baseline": 500.0,
+  "risk_mode_baseline_500": true,
+  "last_equity_row": {
+   "time": "2026-12-04 18:16:00+00:00",
+   "balance": 576.5,
+   "equity": 576.5,
+   "open_positions": 0
+  },
+  "open_positions_snapshot": [],
+  "unrealized_recomputed_at_last_m1_close": null,
+  "final_equity_minus_balance": 0.0,
+  "intrabar_worst_equity_from_m1": 497.58,
+  "intrabar_worst_time": "2014-09-02 03:26:00+00:00",
+  "sampled_min_equity": 498.24
+ },
+ "7_production": {
+  "research_db_counts": {
+   "backtest_runs": 9126,
+   "trades": 426886,
+   "validations": 3003,
+   "edge_proofs": 20,
+   "walkforward_runs": 35,
+   "orders": 1
+  },
+  "xr_paper_7": [
+   "xr-paper-7",
+   -1,
+   0.01,
+   3750.81,
+   3858.37,
+   3327.44,
+   "open"
+  ],
+  "files_modified_after_replay_start": [],
+  "file_mtimes": {
+   "xr/risk.py": "2026-12-07 17:55:36.307366133+00:00",
+   "xr/broker.py": "2026-12-07 18:27:37.439360142+00:00",
+   "xr/engine.py": "2026-12-07 12:46:12.976174831+00:00",
+   "agents/decision_engine.py": "2026-12-07 18:37:00.499634743+00:00",
+   "agents/trader_agent.py": "2026-12-07 18:37:39.923234701+00:00",
+   "agents/health_agent.py": "2026-12-07 13:05:18.270169497+00:00",
+   "config/settings.toml": "2026-12-07 18:14:29.692696571+00:00",
+   "execution/demo_broker.py": "2026-12-07 17:56:16.782352209+00:00",
+   "xr/data/context.py": "2026-12-07 18:37:00.497853041+00:00",
+   "main.py": "2026-12-07 17:55:36.307366133+00:00"
+  },
+  "file_sha256": {
+   "xr/risk.py": "9326aad36754a1dd",
+   "xr/broker.py": "57940838406541fe",
+   "xr/engine.py": "1c7ca840e7075ffc",
+   "agents/decision_engine.py": "8a628d4662dc4e3f",
+   "agents/trader_agent.py": "70b489ba83f490b4",
+   "agents/health_agent.py": "f45a2590ea79e01d",
+   "config/settings.toml": "ddd1e9e24e28af85",
+   "execution/demo_broker.py": "3bcb7e3f4cda0ed3",
+   "xr/data/context.py": "61d2db077c56758b",
+   "main.py": "38448e9d38918c29"
+  },
+  "parquet_files": 174,
+  "settings_live_trading_false": true
+ },
+ "problems": [
+  "balance != 500 + sum(closed pnl)"
+ ]
+}

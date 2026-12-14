@@ -1,0 +1,240 @@
+[
+ {
+  "family": "dual_thrust",
+  "tf": "M15",
+  "params": {
+   "k": 0.6368868631265351,
+   "max_hold": 66,
+   "n": 9,
+   "rr": 2.5118098504314843,
+   "sl_atr": 2.680148371270809
+  },
+  "n": 10
+ },
+ {
+  "family": "ema_stack_pullback",
+  "tf": "H4",
+  "params": {
+   "e1": 11,
+   "e2": 26,
+   "e3": 46,
+   "e4": 243,
+   "max_hold": 53,
+   "rr": 2.6700388279547087,
+   "sl_atr": 1.8540679457709333
+  },
+  "n": 10
+ },
+ {
+  "family": "triangle_breakout",
+  "tf": "H1",
+  "params": {
+   "k": 6,
+   "life": 72,
+   "max_hold": 49,
+   "rr": 3.617756636751297,
+   "sl_atr": 2.073909048491007
+  },
+  "n": 10
+ },
+ {
+  "family": "rsi_reversion",
+  "tf": "H4",
+  "params": {
+   "hi": 71,
+   "lo": 40,
+   "max_hold": 76,
+   "n": 9,
+   "rr": 3.6154895329222834,
+   "sl_atr": 1.520705742639519
+  },
+  "n": 9
+ },
+ {
+  "family": "bos_choch",
+  "tf": "H4",
+  "params": {
+   "k": 3,
+   "max_hold": 65,
+   "rr": 2.4289735059108826,
+   "sl_atr": 2.729170650935169
+  },
+  "n": 9
+ },
+ {
+  "family": "ichimoku",
+  "tf": "H4",
+  "params": {
+   "kijun": 24,
+   "max_hold": 49,
+   "rr": 3.781867833541744,
+   "senkou": 44,
+   "sl_atr": 2.6514474227740346,
+   "tenkan": 7
+  },
+  "n": 9
+ },
+ {
+  "family": "adx_momentum",
+  "tf": "H4",
+  "params": {
+   "adx_min": 26,
+   "max_hold": 87,
+   "n": 20,
+   "rr": 2.8443767946593512,
+   "sl_atr": 1.8328098569143776
+  },
+  "n": 9
+ },
+ {
+  "family": "force_index",
+  "tf": "H4",
+  "params": {
+   "max_hold": 82,
+   "n": 9,
+   "rr": 2.325607264588402,
+   "sl_atr": 1.9972947441035203,
+   "trend": 63
+  },
+  "n": 9
+ },
+ {
+  "family": "dual_thrust",
+  "tf": "H1",
+  "params": {
+   "k": 0.8239350337920917,
+   "max_hold": 94,
+   "n": 1,
+   "rr": 3.1703955334928238,
+   "sl_atr": 1.7645003091699658
+  },
+  "n": 8
+ },
+ {
+  "family": "ema_pullback",
+  "tf": "H4",
+  "params": {
+   "fast": 30,
+   "max_hold": 65,
+   "rr": 2.8865167889086507,
+   "sl_atr": 1.8885217088097255,
+   "slow": 97
+  },
+  "n": 8
+ },
+ {
+  "family": "macd_cross",
+  "tf": "H4",
+  "params": {
+   "fast": 8,
+   "max_hold": 60,
+   "rr": 3.468893113332593,
+   "signal": 6,
+   "sl_atr": 2.6343351435723914,
+   "slow": 27
+  },
+  "n": 8
+ },
+ {
+  "family": "atr_breakout",
+  "tf": "H4",
+  "params": {
+   "k": 2.2677299065591963,
+   "max_hold": 86,
+   "rr": 3.3656840132663133,
+   "sl_atr": 2.057855975219062
+  },
+  "n": 8
+ },
+ {
+  "family": "asian_range_breakout",
+  "tf": "H4",
+  "params": {
+   "max_hold": 55,
+   "rr": 3.9339685359898082,
+   "sl_atr": 2.391623391228071
+  },
+  "n": 8
+ },
+ {
+  "family": "adx_smas",
+  "tf": "H4",
+  "params": {
+   "adx_min": 26,
+   "fast": 9,
+   "max_hold": 86,
+   "rr": 1.3022368654111722,
+   "sl_atr": 2.11082045859589,
+   "slow": 33
+  },
+  "n": 8
+ },
+ {
+  "family": "awesome_macd",
+  "tf": "H4",
+  "params": {
+   "max_hold": 74,
+   "rr": 3.8852607346318115,
+   "sl_atr": 2.587798862903431
+  },
+  "n": 8
+ },
+ {
+  "family": "simple_momentum",
+  "tf": "H4",
+  "params": {
+   "max_hold": 71,
+   "rr": 2.3152276943226804,
+   "rsi_hi": 56,
+   "sl_atr": 2.5158213429282523
+  },
+  "n": 8
+ },
+ {
+  "family": "trend_rider",
+  "tf": "H4",
+  "params": {
+   "adx_min": 19,
+   "fast": 16,
+   "max_hold": 84,
+   "rr": 3.970581661791885,
+   "sl_atr": 2.287735726101869,
+   "slow": 55
+  },
+  "n": 8
+ },
+ {
+  "family": "power_tower",
+  "tf": "H4",
+  "params": {
+   "k": 0.04899714996210373,
+   "max_hold": 71,
+   "rr": 2.3152276943226804,
+   "sl_atr": 2.5158213429282523
+  },
+  "n": 8
+ },
+ {
+  "family": "obv_trend",
+  "tf": "H4",
+  "params": {
+   "max_hold": 91,
+   "n": 30,
+   "rr": 2.0220404724518386,
+   "sl_atr": 1.7759638124623283
+  },
+  "n": 8
+ },
+ {
+  "family": "trendline_break",
+  "tf": "H4",
+  "params": {
+   "k": 3,
+   "life": 55,
+   "max_hold": 74,
+   "rr": 2.3460304903748845,
+   "sl_atr": 1.8599042623777633
+  },
+  "n": 8
+ }
+]

@@ -1,0 +1,21 @@
+{
+ "final": true,
+ "tfs_done": [
+  "D1",
+  "H4",
+  "H1",
+  "M30",
+  "M15",
+  "M5",
+  "M1"
+ ],
+ "n_screened": 616,
+ "errors": 0,
+ "stage_A": 2,
+ "stage_B": 0,
+ "stage_C": 0,
+ "expected_lucky_A": 30.8,
+ "survivors": [],
+ "candidates": []
+}
+ESP_alone D: 53 dd 13.41 n 191 latch None | V: 35 dd 10.4 n 88 latch None | O: 527 dd 9.03 n 106 latch None | FULL: -460 dd 15.25 n 285 latch 2020-04-17 05:57:00+00:00

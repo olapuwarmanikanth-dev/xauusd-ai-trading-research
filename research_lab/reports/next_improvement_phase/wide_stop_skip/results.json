@@ -1,0 +1,80 @@
+{
+ "E6_3": {
+  "2004_2013": {
+   "n": 2063,
+   "skipped": 873,
+   "skipped_total_r": 57.8,
+   "skipped_mean_r": 0.066,
+   "kept_mean_r": 0.152,
+   "total_r_all": 238.7,
+   "total_r_kept": 180.9
+  },
+  "2014_2021_in_sample": {
+   "n": 2088,
+   "skipped": 252,
+   "skipped_total_r": -45.1,
+   "skipped_mean_r": -0.179,
+   "kept_mean_r": 0.274,
+   "total_r_all": 458.6,
+   "total_r_kept": 503.7
+  },
+  "2022_2026": {
+   "n": 1189,
+   "skipped": 386,
+   "skipped_total_r": 78.4,
+   "skipped_mean_r": 0.203,
+   "kept_mean_r": 0.416,
+   "total_r_all": 412.4,
+   "total_r_kept": 334.0
+  },
+  "2026": {
+   "n": 206,
+   "skipped": 195,
+   "skipped_total_r": 16.3,
+   "skipped_mean_r": 0.083,
+   "kept_mean_r": 1.825,
+   "total_r_all": 36.4,
+   "total_r_kept": 20.1
+  },
+  "PASS": false
+ },
+ "ROBUST4": {
+  "2004_2013": {
+   "n": 2349,
+   "skipped": 1644,
+   "skipped_total_r": 185.3,
+   "skipped_mean_r": 0.113,
+   "kept_mean_r": 0.309,
+   "total_r_all": 403.2,
+   "total_r_kept": 217.9
+  },
+  "2014_2021_in_sample": {
+   "n": 2161,
+   "skipped": 892,
+   "skipped_total_r": 5.4,
+   "skipped_mean_r": 0.006,
+   "kept_mean_r": 0.264,
+   "total_r_all": 340.5,
+   "total_r_kept": 335.1
+  },
+  "2022_2026": {
+   "n": 1326,
+   "skipped": 841,
+   "skipped_total_r": 92.9,
+   "skipped_mean_r": 0.11,
+   "kept_mean_r": 0.467,
+   "total_r_all": 319.3,
+   "total_r_kept": 226.4
+  },
+  "2026": {
+   "n": 231,
+   "skipped": 230,
+   "skipped_total_r": 42.9,
+   "skipped_mean_r": 0.187,
+   "kept_mean_r": 2.665,
+   "total_r_all": 45.6,
+   "total_r_kept": 2.7
+  },
+  "PASS": false
+ }
+}

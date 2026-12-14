@@ -1,0 +1,1246 @@
+2026-12-08 06:56:17.319136+00:00 start cycles=24902 todo=24902 resume_from=-1
+2014-01-02 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1222.02, "lots": 0.01, "ticket": "SIM0000001"}
+2026-12-08 06:56:19.820080+00:00 cycle 1/24902 at 2014-01-02 10:01:00+00:00 decide=1 skip_open=0 bal=500.0 3s
+2014-01-13 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1251.46, "lots": 0.01, "ticket": "SIM0000002"}
+2026-12-08 06:56:39.948630+00:00 cycle 51/24902 at 2014-01-14 06:01:00+00:00 decide=1 skip_open=0 bal=519.51 23s
+2014-01-14 10:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1248.6, "lots": 0.01, "ticket": "SIM0000003"}
+2026-12-08 06:56:49.515774+00:00 cycle 101/24902 at 2014-01-23 06:16:00+00:00 decide=0 skip_open=1 bal=519.51 32s
+2014-01-23 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1262.39, "lots": 0.01, "ticket": "SIM0000004"}
+2014-01-30 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1243.79, "lots": 0.01, "ticket": "SIM0000005"}
+2026-12-08 06:57:03.371592+00:00 cycle 151/24902 at 2014-01-30 18:01:00+00:00 decide=1 skip_open=0 bal=484.8 46s
+2014-02-04 06:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1259.11, "lots": 0.01, "ticket": "SIM0000006"}
+2026-12-08 06:57:15.215442+00:00 cycle 201/24902 at 2014-02-10 06:01:00+00:00 decide=0 skip_open=1 bal=463.26 58s
+2014-02-17 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1328.3, "lots": 0.01, "ticket": "SIM0000007"}
+2014-02-18 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1321.44, "lots": 0.01, "ticket": "SIM0000008"}
+2026-12-08 06:57:30.653274+00:00 cycle 251/24902 at 2014-02-20 06:01:00+00:00 decide=0 skip_open=1 bal=516.08 73s
+2014-02-24 14:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1330.47, "lots": 0.01, "ticket": "SIM0000009"}
+2014-02-25 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1342.07, "lots": 0.01, "ticket": "SIM0000010"}
+2014-02-27 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1330.52, "lots": 0.01, "ticket": "SIM0000011"}
+2026-12-08 06:57:51.620022+00:00 cycle 301/24902 at 2014-03-03 08:01:00+00:00 decide=0 skip_open=1 bal=484.91 94s
+2014-03-10 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1338.37, "lots": 0.01, "ticket": "SIM0000012"}
+2026-12-08 06:58:05.596469+00:00 cycle 351/24902 at 2014-03-10 18:01:00+00:00 decide=0 skip_open=1 bal=492.0 108s
+2014-03-13 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1373.51, "lots": 0.01, "ticket": "SIM0000013"}
+2014-03-18 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1360.44, "lots": 0.01, "ticket": "SIM0000014"}
+2026-12-08 06:58:18.020558+00:00 cycle 401/24902 at 2014-03-19 02:16:00+00:00 decide=0 skip_open=1 bal=505.5 121s
+2014-03-19 12:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1345.5, "lots": 0.01, "ticket": "SIM0000015"}
+2014-03-20 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1330.36, "lots": 0.01, "ticket": "SIM0000016"}
+2026-12-08 06:58:25.926192+00:00 cycle 451/24902 at 2014-03-28 10:16:00+00:00 decide=0 skip_open=1 bal=509.38 129s
+2014-03-31 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1298.1, "lots": 0.01, "ticket": "SIM0000017"}
+2014-04-01 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1287.89, "lots": 0.01, "ticket": "SIM0000018"}
+2026-12-08 06:58:39.215931+00:00 cycle 501/24902 at 2014-04-07 07:16:00+00:00 decide=0 skip_open=1 bal=539.55 142s
+2014-04-11 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1315.08, "lots": 0.01, "ticket": "SIM0000019"}
+2014-04-14 12:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1321.97, "lots": 0.01, "ticket": "SIM0000020"}
+2026-12-08 06:58:56.512058+00:00 cycle 551/24902 at 2014-04-15 05:16:00+00:00 decide=1 skip_open=0 bal=545.32 159s
+2014-04-15 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1303.99, "lots": 0.01, "ticket": "SIM0000021"}
+2026-12-08 06:59:14.445047+00:00 cycle 601/24902 at 2014-04-25 13:01:00+00:00 decide=0 skip_open=1 bal=545.32 177s
+2014-04-28 06:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1301.54, "lots": 0.01, "ticket": "SIM0000022"}
+2014-05-01 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1288.95, "lots": 0.01, "ticket": "SIM0000023"}
+2014-05-05 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1306.27, "lots": 0.01, "ticket": "SIM0000024"}
+2026-12-08 07:00:29.974305+00:00 cycle 651/24902 at 2014-05-05 13:01:00+00:00 decide=0 skip_open=1 bal=543.07 253s
+2014-05-08 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1291.26, "lots": 0.01, "ticket": "SIM0000025"}
+2026-12-08 07:00:39.842561+00:00 cycle 701/24902 at 2014-05-14 09:01:00+00:00 decide=0 skip_open=1 bal=523.2 263s
+2014-05-14 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1305.35, "lots": 0.01, "ticket": "SIM0000026"}
+2026-12-08 07:00:49.441687+00:00 cycle 751/24902 at 2014-05-22 13:01:00+00:00 decide=0 skip_open=1 bal=506.68 272s
+2014-05-28 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1258.56, "lots": 0.01, "ticket": "SIM0000027"}
+2026-12-08 07:01:46.542392+00:00 cycle 801/24902 at 2014-06-03 09:16:00+00:00 decide=0 skip_open=1 bal=528.24 329s
+2014-06-12 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1262.03, "lots": 0.01, "ticket": "SIM0000028"}
+2026-12-08 07:02:01.460325+00:00 cycle 851/24902 at 2014-06-12 11:01:00+00:00 decide=0 skip_open=1 bal=525.13 344s
+2014-06-13 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1275.16, "lots": 0.01, "ticket": "SIM0000029"}
+2014-06-17 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1271.17, "lots": 0.01, "ticket": "SIM0000030"}
+2014-06-20 13:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1312.51, "lots": 0.01, "ticket": "SIM0000031"}
+2026-12-08 07:02:29.478547+00:00 cycle 901/24902 at 2014-06-23 17:16:00+00:00 decide=0 skip_open=1 bal=557.53 372s
+2014-07-02 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1324.75, "lots": 0.01, "ticket": "SIM0000032"}
+2014-07-02 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1329.79, "lots": 0.01, "ticket": "SIM0000033"}
+2026-12-08 07:02:40.791752+00:00 cycle 951/24902 at 2014-07-02 17:16:00+00:00 decide=0 skip_open=1 bal=532.67 383s
+2014-07-03 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1320.51, "lots": 0.01, "ticket": "SIM0000034"}
+2026-12-08 07:02:52.277704+00:00 cycle 1001/24902 at 2014-07-11 17:16:00+00:00 decide=0 skip_open=1 bal=518.23 395s
+2014-07-14 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1306.01, "lots": 0.01, "ticket": "SIM0000035"}
+2014-07-18 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1309.02, "lots": 0.01, "ticket": "SIM0000036"}
+2026-12-08 07:03:11.473744+00:00 cycle 1051/24902 at 2014-07-22 08:01:00+00:00 decide=0 skip_open=1 bal=491.36 414s
+2014-07-29 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1309.8, "lots": 0.01, "ticket": "SIM0000037"}
+2014-07-31 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1282.39, "lots": 0.01, "ticket": "SIM0000038"}
+2026-12-08 07:03:46.322262+00:00 cycle 1101/24902 at 2014-08-01 13:01:00+00:00 decide=0 skip_open=1 bal=480.6 449s
+2014-08-04 02:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1292.52, "lots": 0.01, "ticket": "SIM0000039"}
+2014-08-06 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1308.1, "lots": 0.01, "ticket": "SIM0000040"}
+2026-12-08 07:04:14.033843+00:00 cycle 1151/24902 at 2014-08-12 08:16:00+00:00 decide=0 skip_open=1 bal=465.84 477s
+2014-08-18 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1299.57, "lots": 0.01, "ticket": "SIM0000041"}
+2026-12-08 07:04:29.369249+00:00 cycle 1201/24902 at 2014-08-20 17:16:00+00:00 decide=0 skip_open=1 bal=449.25 492s
+2014-09-01 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1285.92, "lots": 0.01, "ticket": "SIM0000042"}
+2026-12-08 07:04:39.101323+00:00 cycle 1251/24902 at 2014-09-01 07:16:00+00:00 decide=0 skip_open=1 bal=460.22 502s
+2014-09-04 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1271.78, "lots": 0.01, "ticket": "SIM0000043"}
+2026-12-08 07:04:52.599821+00:00 cycle 1301/24902 at 2014-09-10 05:01:00+00:00 decide=0 skip_open=1 bal=480.01 515s
+2014-09-12 15:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1228.57, "lots": 0.01, "ticket": "SIM0000044"}
+2014-09-15 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1228.25, "lots": 0.01, "ticket": "SIM0000045"}
+2014-09-18 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1221.69, "lots": 0.01, "ticket": "SIM0000046"}
+2026-12-08 07:05:41.621561+00:00 cycle 1351/24902 at 2014-09-19 09:01:00+00:00 decide=0 skip_open=1 bal=498.2 564s
+2026-12-08 07:05:47.623792+00:00 cycle 1401/24902 at 2014-09-29 07:16:00+00:00 decide=0 skip_open=1 bal=498.2 570s
+2014-10-01 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1206.13, "lots": 0.01, "ticket": "SIM0000047"}
+2014-10-06 03:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1190.52, "lots": 0.01, "ticket": "SIM0000048"}
+2026-12-08 07:07:06.577995+00:00 cycle 1451/24902 at 2014-10-07 13:01:00+00:00 decide=1 skip_open=0 bal=507.14 649s
+2014-10-09 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1222.01, "lots": 0.01, "ticket": "SIM0000049"}
+2026-12-08 07:07:43.377773+00:00 cycle 1501/24902 at 2014-10-16 09:01:00+00:00 decide=1 skip_open=0 bal=532.64 686s
+2014-10-16 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1243.28, "lots": 0.01, "ticket": "SIM0000050"}
+2014-10-27 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1231.74, "lots": 0.01, "ticket": "SIM0000051"}
+2026-12-08 07:08:01.917413+00:00 cycle 1551/24902 at 2014-10-27 18:01:00+00:00 decide=0 skip_open=1 bal=516.56 705s
+2014-10-28 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1233.72, "lots": 0.01, "ticket": "SIM0000052"}
+2014-10-29 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1230.13, "lots": 0.01, "ticket": "SIM0000053"}
+2014-10-30 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1199.63, "lots": 0.01, "ticket": "SIM0000054"}
+2014-11-05 10:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1145.77, "lots": 0.01, "ticket": "SIM0000055"}
+2026-12-08 07:08:37.975984+00:00 cycle 1601/24902 at 2014-11-06 10:01:00+00:00 decide=0 skip_open=1 bal=547.63 741s
+2014-11-10 02:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1172.41, "lots": 0.01, "ticket": "SIM0000056"}
+2026-12-08 07:08:46.197507+00:00 cycle 1651/24902 at 2014-11-14 10:01:00+00:00 decide=0 skip_open=1 bal=527.94 749s
+2014-11-17 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1188.77, "lots": 0.01, "ticket": "SIM0000057"}
+2014-11-20 02:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1180.76, "lots": 0.01, "ticket": "SIM0000058"}
+2014-11-21 16:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1205.88, "lots": 0.01, "ticket": "SIM0000059"}
+2014-11-24 08:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1196.81, "lots": 0.01, "ticket": "SIM0000060"}
+2026-12-08 07:09:19.365570+00:00 cycle 1701/24902 at 2014-11-24 08:01:00+00:00 decide=1 skip_open=0 bal=464.54 782s
+2014-11-28 06:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1184.59, "lots": 0.01, "ticket": "SIM0000061"}
+2014-12-01 06:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1152.02, "lots": 0.01, "ticket": "SIM0000062"}
+2014-12-01 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1215.22, "lots": 0.01, "ticket": "SIM0000063"}
+2026-12-08 07:09:47.042895+00:00 cycle 1751/24902 at 2014-12-01 18:01:00+00:00 decide=1 skip_open=0 bal=498.18 810s
+2026-12-08 07:09:55.045403+00:00 cycle 1801/24902 at 2014-12-11 18:01:00+00:00 decide=0 skip_open=1 bal=498.18 818s
+2014-12-12 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1223.86, "lots": 0.01, "ticket": "SIM0000064"}
+2014-12-15 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1207.62, "lots": 0.01, "ticket": "SIM0000065"}
+2026-12-08 07:10:47.970803+00:00 cycle 1851/24902 at 2014-12-24 14:01:00+00:00 decide=0 skip_open=1 bal=487.29 871s
+2014-12-26 08:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1186.76, "lots": 0.01, "ticket": "SIM0000066"}
+2014-12-29 03:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1196.21, "lots": 0.01, "ticket": "SIM0000067"}
+2015-01-05 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1190.99, "lots": 0.01, "ticket": "SIM0000068"}
+2026-12-08 07:11:42.581596+00:00 cycle 1901/24902 at 2015-01-06 02:01:00+00:00 decide=0 skip_open=1 bal=509.78 925s
+2015-01-13 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1236.77, "lots": 0.01, "ticket": "SIM0000069"}
+2026-12-08 07:12:13.018105+00:00 cycle 1951/24902 at 2015-01-15 14:01:00+00:00 decide=0 skip_open=1 bal=525.32 956s
+2015-01-16 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1276.91, "lots": 0.01, "ticket": "SIM0000070"}
+2026-12-08 07:12:20.585320+00:00 cycle 2001/24902 at 2015-01-27 14:16:00+00:00 decide=0 skip_open=1 bal=568.8 963s
+2015-01-30 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1265.35, "lots": 0.01, "ticket": "SIM0000071"}
+2026-12-08 07:12:30.529241+00:00 cycle 2051/24902 at 2015-02-05 14:01:00+00:00 decide=0 skip_open=1 bal=547.74 973s
+2015-02-09 07:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1239.95, "lots": 0.01, "ticket": "SIM0000072"}
+2015-02-10 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1233.5, "lots": 0.01, "ticket": "SIM0000073"}
+2026-12-08 07:12:40.889547+00:00 cycle 2101/24902 at 2015-02-13 15:16:00+00:00 decide=0 skip_open=1 bal=518.27 984s
+2015-02-23 02:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1202.43, "lots": 0.01, "ticket": "SIM0000074"}
+2026-12-08 07:12:46.971213+00:00 cycle 2151/24902 at 2015-02-23 05:16:00+00:00 decide=0 skip_open=1 bal=547.91 990s
+2015-02-26 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1209.34, "lots": 0.01, "ticket": "SIM0000075"}
+2015-03-04 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1206.97, "lots": 0.01, "ticket": "SIM0000076"}
+2026-12-08 07:13:12.936324+00:00 cycle 2201/24902 at 2015-03-04 10:16:00+00:00 decide=0 skip_open=1 bal=517.16 1016s
+2015-03-06 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1164.71, "lots": 0.01, "ticket": "SIM0000077"}
+2026-12-08 07:13:26.238542+00:00 cycle 2251/24902 at 2015-03-13 02:01:00+00:00 decide=0 skip_open=1 bal=505.66 1029s
+2015-03-23 02:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1182.7, "lots": 0.01, "ticket": "SIM0000078"}
+2026-12-08 07:13:37.306596+00:00 cycle 2301/24902 at 2015-03-23 02:01:00+00:00 decide=1 skip_open=0 bal=489.2 1040s
+2015-03-23 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1188.69, "lots": 0.01, "ticket": "SIM0000079"}
+2026-12-08 07:13:42.166092+00:00 cycle 2351/24902 at 2015-03-31 13:01:00+00:00 decide=0 skip_open=1 bal=482.66 1045s
+2015-04-02 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1203.05, "lots": 0.01, "ticket": "SIM0000080"}
+2026-12-08 07:13:46.858683+00:00 cycle 2401/24902 at 2015-04-08 15:16:00+00:00 decide=0 skip_open=1 bal=496.14 1050s
+2026-12-08 07:14:46.974156+00:00 cycle 2451/24902 at 2015-04-20 07:16:00+00:00 decide=1 skip_open=0 bal=482.38 1110s
+2015-04-23 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1192.28, "lots": 0.01, "ticket": "SIM0000081"}
+2015-04-24 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1176.18, "lots": 0.01, "ticket": "SIM0000082"}
+2026-12-08 07:15:43.092648+00:00 cycle 2501/24902 at 2015-04-27 17:16:00+00:00 decide=1 skip_open=0 bal=463.21 1166s
+2015-04-28 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1203.59, "lots": 0.01, "ticket": "SIM0000083"}
+2015-05-04 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1183.5, "lots": 0.01, "ticket": "SIM0000084"}
+2026-12-08 07:16:03.229636+00:00 cycle 2551/24902 at 2015-05-06 13:01:00+00:00 decide=0 skip_open=1 bal=448.53 1186s
+2015-05-12 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1194.61, "lots": 0.01, "ticket": "SIM0000085"}
+2026-12-08 07:16:40.231570+00:00 cycle 2601/24902 at 2015-05-15 09:16:00+00:00 decide=0 skip_open=1 bal=448.27 1223s
+2015-05-21 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1212.66, "lots": 0.01, "ticket": "SIM0000086"}
+2015-05-22 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1208.22, "lots": 0.01, "ticket": "SIM0000087"}
+2026-12-08 07:16:55.524794+00:00 cycle 2651/24902 at 2015-05-25 17:26:00+00:00 decide=0 skip_open=1 bal=453.04 1238s
+2015-05-27 10:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1185.53, "lots": 0.01, "ticket": "SIM0000088"}
+2015-05-28 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1190.74, "lots": 0.01, "ticket": "SIM0000089"}
+2015-05-29 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1188.11, "lots": 0.01, "ticket": "SIM0000090"}
+2015-06-01 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1192.18, "lots": 0.01, "ticket": "SIM0000091"}
+2026-12-08 07:17:33.270117+00:00 cycle 2701/24902 at 2015-06-03 00:01:00+00:00 decide=0 skip_open=1 bal=419.93 1276s
+2015-06-04 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1184.79, "lots": 0.01, "ticket": "SIM0000092"}
+2015-06-04 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1175.85, "lots": 0.01, "ticket": "SIM0000093"}
+2015-06-10 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1187.51, "lots": 0.01, "ticket": "SIM0000094"}
+2026-12-08 07:17:54.465719+00:00 cycle 2751/24902 at 2015-06-12 09:01:00+00:00 decide=0 skip_open=1 bal=384.28 1297s
+2015-06-18 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1200.78, "lots": 0.01, "ticket": "SIM0000095"}
+2026-12-08 07:18:02.190139+00:00 cycle 2801/24902 at 2015-06-22 09:01:00+00:00 decide=0 skip_open=1 bal=376.02 1305s
+2015-06-23 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1183.56, "lots": 0.01, "ticket": "SIM0000096"}
+2026-12-08 07:18:08.985380+00:00 cycle 2851/24902 at 2015-07-01 09:01:00+00:00 decide=0 skip_open=1 bal=362.22 1312s
+2015-07-06 02:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1168.68, "lots": 0.01, "ticket": "SIM0000097"}
+2015-07-07 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1168.49, "lots": 0.01, "ticket": "SIM0000098"}
+2026-12-08 07:18:19.452267+00:00 cycle 2901/24902 at 2015-07-13 09:01:00+00:00 decide=0 skip_open=1 bal=366.48 1322s
+2015-07-20 02:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1105.84, "lots": 0.01, "ticket": "SIM0000099"}
+2015-07-21 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1103.76, "lots": 0.01, "ticket": "SIM0000100"}
+2026-12-08 07:18:29.001681+00:00 cycle 2951/24902 at 2015-07-23 01:16:00+00:00 decide=0 skip_open=1 bal=396.59 1332s
+2026-12-08 07:18:32.729663+00:00 cycle 3001/24902 at 2015-07-30 13:16:00+00:00 decide=0 skip_open=1 bal=396.59 1335s
+2026-12-08 07:19:33.758531+00:00 cycle 3051/24902 at 2015-08-07 17:16:00+00:00 decide=1 skip_open=0 bal=402.89 1396s
+2015-08-10 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1096.75, "lots": 0.01, "ticket": "SIM0000101"}
+2026-12-08 07:19:43.715539+00:00 cycle 3101/24902 at 2015-08-19 17:01:00+00:00 decide=0 skip_open=1 bal=402.89 1406s
+2015-08-20 15:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1149.94, "lots": 0.01, "ticket": "SIM0000102"}
+2015-08-24 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1165.92, "lots": 0.01, "ticket": "SIM0000103"}
+2015-08-25 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1152.47, "lots": 0.01, "ticket": "SIM0000104"}
+2015-08-26 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1133.82, "lots": 0.01, "ticket": "SIM0000105"}
+2015-08-31 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1130.07, "lots": 0.01, "ticket": "SIM0000106"}
+2026-12-08 07:20:21.869661+00:00 cycle 3151/24902 at 2015-08-31 05:01:00+00:00 decide=0 skip_open=1 bal=425.23 1445s
+2015-09-01 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1142.67, "lots": 0.01, "ticket": "SIM0000107"}
+2015-09-04 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1120.71, "lots": 0.01, "ticket": "SIM0000108"}
+2026-12-08 07:20:39.390383+00:00 cycle 3201/24902 at 2015-09-09 09:01:00+00:00 decide=0 skip_open=1 bal=400.87 1462s
+2015-09-11 14:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1100.78, "lots": 0.01, "ticket": "SIM0000109"}
+2015-09-14 13:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1105.28, "lots": 0.01, "ticket": "SIM0000110"}
+2015-09-16 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1123.83, "lots": 0.01, "ticket": "SIM0000111"}
+2026-12-08 07:21:00.910897+00:00 cycle 3251/24902 at 2015-09-18 05:01:00+00:00 decide=0 skip_open=1 bal=404.93 1484s
+2015-09-24 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1153.56, "lots": 0.01, "ticket": "SIM0000112"}
+2015-09-25 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1141.99, "lots": 0.01, "ticket": "SIM0000113"}
+2026-12-08 07:21:11.069914+00:00 cycle 3301/24902 at 2015-09-28 09:01:00+00:00 decide=0 skip_open=1 bal=422.29 1494s
+2015-10-02 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1107.52, "lots": 0.01, "ticket": "SIM0000114"}
+2015-10-05 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1137.45, "lots": 0.01, "ticket": "SIM0000115"}
+2026-12-08 07:21:21.639717+00:00 cycle 3351/24902 at 2015-10-09 05:01:00+00:00 decide=0 skip_open=1 bal=442.61 1504s
+2015-10-19 02:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1173.23, "lots": 0.01, "ticket": "SIM0000116"}
+2026-12-08 07:21:28.267044+00:00 cycle 3401/24902 at 2015-10-20 13:01:00+00:00 decide=0 skip_open=1 bal=479.55 1511s
+2026-12-08 07:22:41.088315+00:00 cycle 3451/24902 at 2015-10-29 02:16:00+00:00 decide=1 skip_open=0 bal=473.19 1584s
+2015-10-29 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1146.14, "lots": 0.01, "ticket": "SIM0000117"}
+2015-11-05 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1106.56, "lots": 0.01, "ticket": "SIM0000118"}
+2026-12-08 07:22:59.872030+00:00 cycle 3501/24902 at 2015-11-10 14:16:00+00:00 decide=0 skip_open=1 bal=512.66 1603s
+2015-11-16 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1092.51, "lots": 0.01, "ticket": "SIM0000119"}
+2015-11-16 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1085.1, "lots": 0.01, "ticket": "SIM0000120"}
+2026-12-08 07:23:10.642680+00:00 cycle 3551/24902 at 2015-11-19 10:16:00+00:00 decide=0 skip_open=1 bal=523.83 1613s
+2026-12-08 07:23:15.447032+00:00 cycle 3601/24902 at 2015-11-27 10:16:00+00:00 decide=0 skip_open=1 bal=523.83 1618s
+2015-11-30 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1064.54, "lots": 0.01, "ticket": "SIM0000121"}
+2015-12-03 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1061.94, "lots": 0.01, "ticket": "SIM0000122"}
+2026-12-08 07:23:27.547539+00:00 cycle 3651/24902 at 2015-12-08 02:16:00+00:00 decide=0 skip_open=1 bal=529.46 1630s
+2026-12-08 07:24:02.329475+00:00 cycle 3701/24902 at 2015-12-16 14:16:00+00:00 decide=1 skip_open=0 bal=540.14 1665s
+2015-12-18 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1065.93, "lots": 0.01, "ticket": "SIM0000123"}
+2015-12-31 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1063.08, "lots": 0.01, "ticket": "SIM0000124"}
+2026-12-08 07:24:47.710720+00:00 cycle 3751/24902 at 2015-12-31 10:01:00+00:00 decide=1 skip_open=0 bal=542.86 1710s
+2016-01-04 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1076.28, "lots": 0.01, "ticket": "SIM0000125"}
+2026-12-08 07:24:52.913728+00:00 cycle 3801/24902 at 2016-01-12 15:01:00+00:00 decide=0 skip_open=1 bal=562.75 1716s
+2016-01-20 06:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1091.55, "lots": 0.01, "ticket": "SIM0000126"}
+2026-12-08 07:25:28.140634+00:00 cycle 3851/24902 at 2016-01-20 14:01:00+00:00 decide=0 skip_open=1 bal=574.47 1751s
+2016-01-28 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1120.6, "lots": 0.01, "ticket": "SIM0000127"}
+2016-01-29 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1113.54, "lots": 0.01, "ticket": "SIM0000128"}
+2026-12-08 07:25:42.962079+00:00 cycle 3901/24902 at 2016-02-01 06:01:00+00:00 decide=0 skip_open=1 bal=596.49 1766s
+2016-02-04 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1141.39, "lots": 0.01, "ticket": "SIM0000129"}
+2016-02-05 21:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1173.5, "lots": 0.01, "ticket": "SIM0000130"}
+2016-02-08 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1173.67, "lots": 0.01, "ticket": "SIM0000131"}
+2016-02-08 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1195.95, "lots": 0.01, "ticket": "SIM0000132"}
+2026-12-08 07:25:56.381352+00:00 cycle 3951/24902 at 2016-02-11 10:01:00+00:00 decide=0 skip_open=1 bal=670.6 1779s
+2016-02-15 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1211.52, "lots": 0.01, "ticket": "SIM0000133"}
+2026-12-08 07:26:17.623587+00:00 cycle 4001/24902 at 2016-02-19 06:16:00+00:00 decide=0 skip_open=1 bal=718.17 1800s
+2026-12-08 07:26:33.363814+00:00 cycle 4051/24902 at 2016-02-29 02:16:00+00:00 decide=1 skip_open=0 bal=737.98 1816s
+2016-03-07 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1266.46, "lots": 0.01, "ticket": "SIM0000134"}
+2026-12-08 07:27:45.022685+00:00 cycle 4101/24902 at 2016-03-07 14:16:00+00:00 decide=0 skip_open=1 bal=737.98 1888s
+2016-03-10 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1272.55, "lots": 0.01, "ticket": "SIM0000135"}
+2016-03-16 00:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1233.4, "lots": 0.01, "ticket": "SIM0000136"}
+2026-12-08 07:28:10.425389+00:00 cycle 4151/24902 at 2016-03-16 19:16:00+00:00 decide=0 skip_open=1 bal=693.42 1913s
+2016-03-17 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1266.79, "lots": 0.01, "ticket": "SIM0000137"}
+2016-03-22 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1246.64, "lots": 0.01, "ticket": "SIM0000138"}
+2016-03-28 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1210.43, "lots": 0.01, "ticket": "SIM0000139"}
+2016-03-28 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1218.57, "lots": 0.01, "ticket": "SIM0000140"}
+2026-12-08 07:28:39.156095+00:00 cycle 4201/24902 at 2016-03-28 13:01:00+00:00 decide=1 skip_open=0 bal=725.71 1942s
+2026-12-08 07:28:42.231515+00:00 cycle 4251/24902 at 2016-04-05 05:01:00+00:00 decide=0 skip_open=1 bal=725.71 1945s
+2016-04-07 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1238.75, "lots": 0.01, "ticket": "SIM0000141"}
+2026-12-08 07:28:58.706543+00:00 cycle 4301/24902 at 2016-04-14 09:16:00+00:00 decide=0 skip_open=1 bal=728.43 1961s
+2016-04-18 03:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1234.23, "lots": 0.01, "ticket": "SIM0000142"}
+2016-04-19 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1229.48, "lots": 0.01, "ticket": "SIM0000143"}
+2016-04-20 23:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1244.14, "lots": 0.01, "ticket": "SIM0000144"}
+2016-04-21 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1258.54, "lots": 0.01, "ticket": "SIM0000145"}
+2026-12-08 07:29:22.761509+00:00 cycle 4351/24902 at 2016-04-22 13:16:00+00:00 decide=0 skip_open=1 bal=692.05 1985s
+2016-04-28 03:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1238.6, "lots": 0.01, "ticket": "SIM0000146"}
+2016-04-28 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1256.87, "lots": 0.01, "ticket": "SIM0000147"}
+2016-05-02 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1300.18, "lots": 0.01, "ticket": "SIM0000148"}
+2016-05-03 15:16:00+00:00 SELL {"ok": true, "status": "filled", "price": 1284.8, "lots": 0.01, "ticket": "SIM0000149"}
+2026-12-08 07:30:23.482768+00:00 cycle 4401/24902 at 2016-05-03 15:16:00+00:00 decide=1 skip_open=0 bal=700.18 2046s
+2016-05-05 16:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1275.46, "lots": 0.01, "ticket": "SIM0000150"}
+2016-05-06 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1295.09, "lots": 0.01, "ticket": "SIM0000151"}
+2016-05-10 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1260.04, "lots": 0.01, "ticket": "SIM0000152"}
+2016-05-12 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1270.88, "lots": 0.01, "ticket": "SIM0000153"}
+2026-12-08 07:30:44.482155+00:00 cycle 4451/24902 at 2016-05-12 05:16:00+00:00 decide=0 skip_open=1 bal=658.79 2067s
+2016-05-19 13:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1245.63, "lots": 0.01, "ticket": "SIM0000154"}
+2026-12-08 07:31:19.999416+00:00 cycle 4501/24902 at 2016-05-20 01:01:00+00:00 decide=0 skip_open=1 bal=644.58 2103s
+2016-05-30 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1204.84, "lots": 0.01, "ticket": "SIM0000155"}
+2026-12-08 07:31:25.236086+00:00 cycle 4551/24902 at 2016-05-30 01:16:00+00:00 decide=0 skip_open=1 bal=676.52 2108s
+2016-06-06 02:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1242.05, "lots": 0.01, "ticket": "SIM0000156"}
+2016-06-07 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1241.0, "lots": 0.01, "ticket": "SIM0000157"}
+2026-12-08 07:31:41.828234+00:00 cycle 4601/24902 at 2016-06-07 12:16:00+00:00 decide=0 skip_open=1 bal=652.73 2125s
+2016-06-09 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1269.17, "lots": 0.01, "ticket": "SIM0000158"}
+2026-12-08 07:31:49.079716+00:00 cycle 4651/24902 at 2016-06-16 05:16:00+00:00 decide=0 skip_open=1 bal=638.05 2132s
+2016-06-20 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1286.23, "lots": 0.01, "ticket": "SIM0000159"}
+2016-06-21 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1269.45, "lots": 0.01, "ticket": "SIM0000160"}
+2016-06-24 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1311.34, "lots": 0.01, "ticket": "SIM0000161"}
+2026-12-08 07:32:05.335139+00:00 cycle 4701/24902 at 2016-06-24 17:01:00+00:00 decide=0 skip_open=1 bal=619.12 2148s
+2026-12-08 07:32:09.974809+00:00 cycle 4751/24902 at 2016-07-05 11:01:00+00:00 decide=0 skip_open=1 bal=619.12 2153s
+2016-07-07 13:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1361.45, "lots": 0.01, "ticket": "SIM0000162"}
+2026-12-08 07:32:20.965978+00:00 cycle 4801/24902 at 2016-07-14 13:01:00+00:00 decide=0 skip_open=1 bal=674.17 2164s
+2016-07-18 02:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1326.31, "lots": 0.01, "ticket": "SIM0000163"}
+2016-07-20 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1326.33, "lots": 0.01, "ticket": "SIM0000164"}
+2026-12-08 07:32:30.123287+00:00 cycle 4851/24902 at 2016-07-25 17:01:00+00:00 decide=0 skip_open=1 bal=692.3 2173s
+2016-07-28 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1334.7, "lots": 0.01, "ticket": "SIM0000165"}
+2016-08-01 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1346.65, "lots": 0.01, "ticket": "SIM0000166"}
+2016-08-02 08:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1358.42, "lots": 0.01, "ticket": "SIM0000167"}
+2026-12-08 07:32:47.284780+00:00 cycle 4901/24902 at 2016-08-04 05:16:00+00:00 decide=1 skip_open=0 bal=648.95 2190s
+2016-08-04 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1351.59, "lots": 0.01, "ticket": "SIM0000168"}
+2016-08-09 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1340.26, "lots": 0.01, "ticket": "SIM0000169"}
+2016-08-11 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1345.89, "lots": 0.01, "ticket": "SIM0000170"}
+2016-08-16 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1350.04, "lots": 0.01, "ticket": "SIM0000171"}
+2026-12-08 07:33:14.723986+00:00 cycle 4951/24902 at 2016-08-16 13:16:00+00:00 decide=0 skip_open=1 bal=636.14 2217s
+2016-08-18 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1352.7, "lots": 0.01, "ticket": "SIM0000172"}
+2016-08-22 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1333.98, "lots": 0.01, "ticket": "SIM0000173"}
+2026-12-08 07:33:22.471609+00:00 cycle 5001/24902 at 2016-08-24 09:16:00+00:00 decide=0 skip_open=1 bal=603.38 2225s
+2016-08-31 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1315.71, "lots": 0.01, "ticket": "SIM0000174"}
+2016-09-01 06:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1308.66, "lots": 0.01, "ticket": "SIM0000175"}
+2016-09-01 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1313.9, "lots": 0.01, "ticket": "SIM0000176"}
+2026-12-08 07:33:35.937563+00:00 cycle 5051/24902 at 2016-09-05 03:01:00+00:00 decide=0 skip_open=1 bal=611.74 2239s
+2016-09-12 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1328.38, "lots": 0.01, "ticket": "SIM0000177"}
+2026-12-08 07:33:41.533417+00:00 cycle 5101/24902 at 2016-09-14 17:16:00+00:00 decide=0 skip_open=1 bal=625.0 2244s
+2016-09-23 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1338.92, "lots": 0.01, "ticket": "SIM0000178"}
+2026-12-08 07:33:51.274126+00:00 cycle 5151/24902 at 2016-09-26 02:01:00+00:00 decide=0 skip_open=1 bal=612.17 2254s
+2016-09-28 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1325.41, "lots": 0.01, "ticket": "SIM0000179"}
+2016-10-05 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1262.46, "lots": 0.01, "ticket": "SIM0000180"}
+2026-12-08 07:34:04.170471+00:00 cycle 5201/24902 at 2016-10-07 01:01:00+00:00 decide=0 skip_open=1 bal=624.75 2267s
+2016-10-17 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1254.65, "lots": 0.01, "ticket": "SIM0000181"}
+2026-12-08 07:34:13.654508+00:00 cycle 5251/24902 at 2016-10-17 09:01:00+00:00 decide=0 skip_open=1 bal=634.87 2276s
+2026-12-08 07:34:16.290393+00:00 cycle 5301/24902 at 2016-10-24 13:01:00+00:00 decide=0 skip_open=1 bal=634.87 2279s
+2016-10-31 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1274.52, "lots": 0.01, "ticket": "SIM0000182"}
+2026-12-08 07:34:53.187408+00:00 cycle 5351/24902 at 2016-11-01 14:16:00+00:00 decide=0 skip_open=1 bal=645.89 2316s
+2016-11-09 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1302.18, "lots": 0.01, "ticket": "SIM0000183"}
+2026-12-08 07:35:10.343758+00:00 cycle 5401/24902 at 2016-11-10 15:16:00+00:00 decide=1 skip_open=0 bal=655.29 2333s
+2016-11-10 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1267.51, "lots": 0.01, "ticket": "SIM0000184"}
+2026-12-08 07:35:16.693411+00:00 cycle 5451/24902 at 2016-11-22 02:16:00+00:00 decide=0 skip_open=1 bal=655.29 2339s
+2016-11-22 14:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1214.55, "lots": 0.01, "ticket": "SIM0000185"}
+2016-11-23 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1189.8, "lots": 0.01, "ticket": "SIM0000186"}
+2026-12-08 07:35:23.805353+00:00 cycle 5501/24902 at 2016-11-30 10:01:00+00:00 decide=0 skip_open=1 bal=739.4 2346s
+2016-12-05 14:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1165.82, "lots": 0.01, "ticket": "SIM0000187"}
+2026-12-08 07:35:30.545721+00:00 cycle 5551/24902 at 2016-12-09 14:01:00+00:00 decide=0 skip_open=1 bal=762.42 2353s
+2016-12-16 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1135.51, "lots": 0.01, "ticket": "SIM0000188"}
+2026-12-08 07:35:42.746483+00:00 cycle 5601/24902 at 2016-12-21 02:01:00+00:00 decide=0 skip_open=1 bal=796.9 2365s
+2016-12-28 06:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1143.1, "lots": 0.01, "ticket": "SIM0000189"}
+2026-12-08 07:35:48.090177+00:00 cycle 5651/24902 at 2016-12-29 06:16:00+00:00 decide=0 skip_open=1 bal=802.76 2371s
+2016-12-30 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1160.26, "lots": 0.01, "ticket": "SIM0000190"}
+2017-01-03 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1156.56, "lots": 0.01, "ticket": "SIM0000191"}
+2017-01-05 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1182.45, "lots": 0.01, "ticket": "SIM0000192"}
+2026-12-08 07:35:59.420135+00:00 cycle 5701/24902 at 2017-01-09 14:01:00+00:00 decide=0 skip_open=1 bal=829.13 2382s
+2017-01-16 06:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1204.35, "lots": 0.01, "ticket": "SIM0000193"}
+2026-12-08 07:36:07.790817+00:00 cycle 5751/24902 at 2017-01-18 02:01:00+00:00 decide=0 skip_open=1 bal=843.85 2390s
+2017-01-26 14:16:00+00:00 SELL {"ok": true, "status": "filled", "price": 1189.1, "lots": 0.01, "ticket": "SIM0000194"}
+2026-12-08 07:36:23.666732+00:00 cycle 5801/24902 at 2017-01-26 14:16:00+00:00 decide=1 skip_open=0 bal=827.25 2406s
+2017-02-01 14:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1205.92, "lots": 0.01, "ticket": "SIM0000195"}
+2017-02-02 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1223.63, "lots": 0.01, "ticket": "SIM0000196"}
+2017-02-03 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1219.17, "lots": 0.01, "ticket": "SIM0000197"}
+2026-12-08 07:36:47.574598+00:00 cycle 5851/24902 at 2017-02-06 02:16:00+00:00 decide=0 skip_open=1 bal=783.26 2430s
+2017-02-13 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1231.19, "lots": 0.01, "ticket": "SIM0000198"}
+2017-02-14 06:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1229.88, "lots": 0.01, "ticket": "SIM0000199"}
+2026-12-08 07:36:57.305627+00:00 cycle 5901/24902 at 2017-02-14 18:16:00+00:00 decide=0 skip_open=1 bal=782.67 2440s
+2017-02-20 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1238.87, "lots": 0.01, "ticket": "SIM0000200"}
+2026-12-08 07:37:51.246853+00:00 cycle 5951/24902 at 2017-02-24 02:16:00+00:00 decide=1 skip_open=0 bal=758.85 2494s
+2017-02-24 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1259.71, "lots": 0.01, "ticket": "SIM0000201"}
+2017-03-01 06:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1244.18, "lots": 0.01, "ticket": "SIM0000202"}
+2017-03-06 06:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1233.45, "lots": 0.01, "ticket": "SIM0000203"}
+2026-12-08 07:38:08.467115+00:00 cycle 6001/24902 at 2017-03-08 14:16:00+00:00 decide=0 skip_open=1 bal=765.87 2511s
+2017-03-10 02:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1199.03, "lots": 0.01, "ticket": "SIM0000204"}
+2017-03-13 14:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1204.38, "lots": 0.01, "ticket": "SIM0000205"}
+2017-03-16 06:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1226.44, "lots": 0.01, "ticket": "SIM0000206"}
+2026-12-08 07:38:26.222454+00:00 cycle 6051/24902 at 2017-03-21 02:16:00+00:00 decide=0 skip_open=1 bal=778.31 2529s
+2017-03-27 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1256.71, "lots": 0.01, "ticket": "SIM0000207"}
+2026-12-08 07:38:34.801517+00:00 cycle 6101/24902 at 2017-03-30 13:16:00+00:00 decide=1 skip_open=0 bal=795.64 2537s
+2017-04-03 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1249.0, "lots": 0.01, "ticket": "SIM0000208"}
+2026-12-08 07:38:57.692480+00:00 cycle 6151/24902 at 2017-04-10 13:16:00+00:00 decide=1 skip_open=0 bal=816.52 2560s
+2017-04-12 20:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1282.05, "lots": 0.01, "ticket": "SIM0000209"}
+2017-04-17 13:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1286.18, "lots": 0.01, "ticket": "SIM0000210"}
+2026-12-08 07:39:30.927110+00:00 cycle 6201/24902 at 2017-04-21 13:01:00+00:00 decide=0 skip_open=1 bal=824.56 2594s
+2017-04-27 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1267.36, "lots": 0.01, "ticket": "SIM0000211"}
+2026-12-08 07:39:37.034076+00:00 cycle 6251/24902 at 2017-05-03 13:01:00+00:00 decide=0 skip_open=1 bal=847.21 2600s
+2017-05-09 13:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1221.24, "lots": 0.01, "ticket": "SIM0000212"}
+2026-12-08 07:39:44.256453+00:00 cycle 6301/24902 at 2017-05-12 13:16:00+00:00 decide=0 skip_open=1 bal=893.67 2607s
+2017-05-15 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1230.44, "lots": 0.01, "ticket": "SIM0000213"}
+2017-05-18 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1253.8, "lots": 0.01, "ticket": "SIM0000214"}
+2026-12-08 07:39:55.706144+00:00 cycle 6351/24902 at 2017-05-22 17:01:00+00:00 decide=0 skip_open=1 bal=903.77 2618s
+2026-12-08 07:40:21.103633+00:00 cycle 6401/24902 at 2017-05-30 17:01:00+00:00 decide=1 skip_open=0 bal=888.5 2644s
+2017-05-31 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1266.22, "lots": 0.01, "ticket": "SIM0000215"}
+2026-12-08 07:40:36.055833+00:00 cycle 6451/24902 at 2017-06-08 14:01:00+00:00 decide=0 skip_open=1 bal=888.5 2659s
+2017-06-12 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1269.9, "lots": 0.01, "ticket": "SIM0000216"}
+2017-06-15 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1264.01, "lots": 0.01, "ticket": "SIM0000217"}
+2026-12-08 07:40:46.906712+00:00 cycle 6501/24902 at 2017-06-20 05:01:00+00:00 decide=0 skip_open=1 bal=879.17 2670s
+2017-06-26 05:16:00+00:00 SELL {"ok": true, "status": "filled", "price": 1254.19, "lots": 0.01, "ticket": "SIM0000218"}
+2017-06-26 13:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1243.71, "lots": 0.01, "ticket": "SIM0000219"}
+2026-12-08 07:41:00.795340+00:00 cycle 6551/24902 at 2017-06-28 01:01:00+00:00 decide=0 skip_open=1 bal=900.92 2683s
+2026-12-08 07:41:06.134779+00:00 cycle 6601/24902 at 2017-07-07 13:01:00+00:00 decide=0 skip_open=1 bal=900.92 2689s
+2017-07-12 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1218.27, "lots": 0.01, "ticket": "SIM0000220"}
+2017-07-14 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1228.56, "lots": 0.01, "ticket": "SIM0000221"}
+2026-12-08 07:41:37.509901+00:00 cycle 6651/24902 at 2017-07-20 04:01:00+00:00 decide=0 skip_open=1 bal=919.68 2720s
+2017-07-24 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1257.88, "lots": 0.01, "ticket": "SIM0000222"}
+2017-07-27 01:16:00+00:00 BUY {"ok": true, "status": "filled", "price": 1262.02, "lots": 0.01, "ticket": "SIM0000223"}
+2026-12-08 07:41:56.086570+00:00 cycle 6701/24902 at 2017-07-28 13:01:00+00:00 decide=0 skip_open=1 bal=937.83 2739s
+2017-08-08 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1260.42, "lots": 0.01, "ticket": "SIM0000224"}
+2026-12-08 07:42:07.602849+00:00 cycle 6751/24902 at 2017-08-08 05:01:00+00:00 decide=1 skip_open=0 bal=931.65 2750s
+2017-08-10 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1284.33, "lots": 0.01, "ticket": "SIM0000225"}
+2017-08-16 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1270.34, "lots": 0.01, "ticket": "SIM0000226"}
+2026-12-08 07:42:46.626631+00:00 cycle 6801/24902 at 2017-08-16 20:16:00+00:00 decide=1 skip_open=0 bal=899.28 2789s
+2017-08-17 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1286.31, "lots": 0.01, "ticket": "SIM0000227"}
+2026-12-08 07:42:50.451838+00:00 cycle 6851/24902 at 2017-08-23 12:16:00+00:00 decide=0 skip_open=1 bal=899.28 2793s
+2017-08-30 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1308.44, "lots": 0.01, "ticket": "SIM0000228"}
+2026-12-08 07:43:03.706184+00:00 cycle 6901/24902 at 2017-09-01 13:01:00+00:00 decide=0 skip_open=1 bal=925.98 2806s
+2026-12-08 07:43:12.025374+00:00 cycle 6951/24902 at 2017-09-13 17:01:00+00:00 decide=1 skip_open=0 bal=937.07 2815s
+2017-09-14 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1320.04, "lots": 0.01, "ticket": "SIM0000229"}
+2017-09-15 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1329.94, "lots": 0.01, "ticket": "SIM0000230"}
+2017-09-18 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1317.72, "lots": 0.01, "ticket": "SIM0000231"}
+2017-09-26 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1313.0, "lots": 0.01, "ticket": "SIM0000232"}
+2026-12-08 07:43:27.445412+00:00 cycle 7001/24902 at 2017-09-26 09:01:00+00:00 decide=0 skip_open=1 bal=916.14 2830s
+2017-09-26 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1297.32, "lots": 0.01, "ticket": "SIM0000233"}
+2026-12-08 07:43:36.403677+00:00 cycle 7051/24902 at 2017-10-06 05:01:00+00:00 decide=0 skip_open=1 bal=905.93 2839s
+2017-10-10 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1287.4, "lots": 0.01, "ticket": "SIM0000234"}
+2026-12-08 07:44:00.447311+00:00 cycle 7101/24902 at 2017-10-17 17:01:00+00:00 decide=0 skip_open=1 bal=938.39 2863s
+2017-10-23 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1275.36, "lots": 0.01, "ticket": "SIM0000235"}
+2026-12-08 07:44:05.800495+00:00 cycle 7151/24902 at 2017-10-25 13:01:00+00:00 decide=0 skip_open=1 bal=926.62 2868s
+2026-12-08 07:44:12.913081+00:00 cycle 7201/24902 at 2017-11-06 01:01:00+00:00 decide=1 skip_open=0 bal=931.72 2876s
+2017-11-09 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1285.95, "lots": 0.01, "ticket": "SIM0000236"}
+2017-11-14 02:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1276.83, "lots": 0.01, "ticket": "SIM0000237"}
+2026-12-08 07:45:14.591765+00:00 cycle 7251/24902 at 2017-11-14 10:16:00+00:00 decide=0 skip_open=1 bal=920.48 2937s
+2017-11-17 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1294.01, "lots": 0.01, "ticket": "SIM0000238"}
+2026-12-08 07:46:13.427974+00:00 cycle 7301/24902 at 2017-11-22 10:16:00+00:00 decide=1 skip_open=0 bal=899.82 2996s
+2017-11-24 07:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1290.64, "lots": 0.01, "ticket": "SIM0000239"}
+2017-11-27 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1289.47, "lots": 0.01, "ticket": "SIM0000240"}
+2026-12-08 07:46:35.376955+00:00 cycle 7351/24902 at 2017-11-29 06:16:00+00:00 decide=0 skip_open=1 bal=901.87 3018s
+2017-11-30 14:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1277.55, "lots": 0.01, "ticket": "SIM0000241"}
+2017-12-04 02:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1275.26, "lots": 0.01, "ticket": "SIM0000242"}
+2017-12-12 14:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1241.76, "lots": 0.01, "ticket": "SIM0000243"}
+2026-12-08 07:46:53.486674+00:00 cycle 7401/24902 at 2017-12-12 14:16:00+00:00 decide=0 skip_open=1 bal=915.73 3036s
+2017-12-14 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1258.22, "lots": 0.01, "ticket": "SIM0000244"}
+2026-12-08 07:47:04.745803+00:00 cycle 7451/24902 at 2017-12-21 14:16:00+00:00 decide=0 skip_open=1 bal=906.55 3047s
+2017-12-26 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1281.65, "lots": 0.01, "ticket": "SIM0000245"}
+2018-01-02 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1312.52, "lots": 0.01, "ticket": "SIM0000246"}
+2026-12-08 07:47:12.327888+00:00 cycle 7501/24902 at 2018-01-08 06:16:00+00:00 decide=0 skip_open=1 bal=954.53 3055s
+2018-01-15 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1339.85, "lots": 0.01, "ticket": "SIM0000247"}
+2026-12-08 07:47:21.271803+00:00 cycle 7551/24902 at 2018-01-17 06:01:00+00:00 decide=0 skip_open=1 bal=978.79 3064s
+2018-01-18 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1330.1, "lots": 0.01, "ticket": "SIM0000248"}
+2026-12-08 07:47:30.346093+00:00 cycle 7601/24902 at 2018-01-23 21:01:00+00:00 decide=0 skip_open=1 bal=963.6 3073s
+2018-01-26 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1352.94, "lots": 0.01, "ticket": "SIM0000249"}
+2018-01-30 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1344.39, "lots": 0.01, "ticket": "SIM0000250"}
+2018-02-02 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1335.19, "lots": 0.01, "ticket": "SIM0000251"}
+2026-12-08 07:47:42.621415+00:00 cycle 7651/24902 at 2018-02-02 18:01:00+00:00 decide=1 skip_open=0 bal=968.05 3085s
+2026-12-08 07:47:48.440326+00:00 cycle 7701/24902 at 2018-02-14 06:16:00+00:00 decide=0 skip_open=1 bal=968.05 3091s
+2018-02-15 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1352.46, "lots": 0.01, "ticket": "SIM0000252"}
+2018-02-22 06:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1323.54, "lots": 0.01, "ticket": "SIM0000253"}
+2026-12-08 07:48:06.992992+00:00 cycle 7751/24902 at 2018-02-23 18:01:00+00:00 decide=0 skip_open=1 bal=957.05 3110s
+2018-02-26 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1340.38, "lots": 0.01, "ticket": "SIM0000254"}
+2018-02-28 14:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1317.72, "lots": 0.01, "ticket": "SIM0000255"}
+2018-03-05 06:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1326.45, "lots": 0.01, "ticket": "SIM0000256"}
+2026-12-08 07:48:22.771934+00:00 cycle 7801/24902 at 2018-03-06 10:01:00+00:00 decide=0 skip_open=1 bal=920.35 3125s
+2018-03-12 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1323.84, "lots": 0.01, "ticket": "SIM0000257"}
+2026-12-08 07:48:37.362207+00:00 cycle 7851/24902 at 2018-03-14 06:01:00+00:00 decide=0 skip_open=1 bal=909.22 3140s
+2018-03-19 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1313.71, "lots": 0.01, "ticket": "SIM0000258"}
+2026-12-08 07:48:43.849389+00:00 cycle 7901/24902 at 2018-03-22 06:16:00+00:00 decide=0 skip_open=1 bal=895.32 3147s
+2018-03-26 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1355.61, "lots": 0.01, "ticket": "SIM0000259"}
+2018-03-28 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1345.93, "lots": 0.01, "ticket": "SIM0000260"}
+2018-03-28 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1328.15, "lots": 0.01, "ticket": "SIM0000261"}
+2018-04-03 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1337.91, "lots": 0.01, "ticket": "SIM0000262"}
+2026-12-08 07:49:02.526246+00:00 cycle 7951/24902 at 2018-04-03 17:01:00+00:00 decide=0 skip_open=1 bal=899.03 3165s
+2018-04-06 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1324.11, "lots": 0.01, "ticket": "SIM0000263"}
+2018-04-10 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1339.68, "lots": 0.01, "ticket": "SIM0000264"}
+2026-12-08 07:49:19.090891+00:00 cycle 8001/24902 at 2018-04-11 15:01:00+00:00 decide=0 skip_open=1 bal=870.2 3182s
+2026-12-08 07:49:22.975164+00:00 cycle 8051/24902 at 2018-04-19 13:16:00+00:00 decide=0 skip_open=1 bal=870.2 3186s
+2018-04-23 13:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1325.39, "lots": 0.01, "ticket": "SIM0000265"}
+2026-12-08 07:49:44.335055+00:00 cycle 8101/24902 at 2018-04-30 17:16:00+00:00 decide=0 skip_open=1 bal=874.65 3207s
+2018-05-03 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1308.53, "lots": 0.01, "ticket": "SIM0000266"}
+2026-12-08 07:49:57.414502+00:00 cycle 8151/24902 at 2018-05-08 13:16:00+00:00 decide=0 skip_open=1 bal=894.05 3220s
+2018-05-16 13:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1287.98, "lots": 0.01, "ticket": "SIM0000267"}
+2026-12-08 07:50:33.445019+00:00 cycle 8201/24902 at 2018-05-18 13:01:00+00:00 decide=0 skip_open=1 bal=893.91 3256s
+2018-05-25 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1307.48, "lots": 0.01, "ticket": "SIM0000268"}
+2026-12-08 07:50:47.626655+00:00 cycle 8251/24902 at 2018-05-25 17:01:00+00:00 decide=0 skip_open=1 bal=882.31 3270s
+2026-12-08 07:52:09.378103+00:00 cycle 8301/24902 at 2018-06-04 17:01:00+00:00 decide=1 skip_open=0 bal=872.24 3352s
+2018-06-05 11:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1290.78, "lots": 0.01, "ticket": "SIM0000269"}
+2018-06-07 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1301.86, "lots": 0.01, "ticket": "SIM0000270"}
+2026-12-08 07:52:36.818877+00:00 cycle 8351/24902 at 2018-06-13 09:01:00+00:00 decide=0 skip_open=1 bal=868.71 3380s
+2018-06-19 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1275.57, "lots": 0.01, "ticket": "SIM0000271"}
+2026-12-08 07:52:58.041279+00:00 cycle 8401/24902 at 2018-06-25 01:16:00+00:00 decide=0 skip_open=1 bal=857.54 3401s
+2018-06-29 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1251.35, "lots": 0.01, "ticket": "SIM0000272"}
+2018-07-04 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1257.4, "lots": 0.01, "ticket": "SIM0000273"}
+2026-12-08 07:53:20.464657+00:00 cycle 8451/24902 at 2018-07-04 05:16:00+00:00 decide=0 skip_open=1 bal=873.56 3423s
+2026-12-08 07:53:49.035513+00:00 cycle 8501/24902 at 2018-07-11 15:16:00+00:00 decide=1 skip_open=0 bal=864.85 3452s
+2018-07-11 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1244.93, "lots": 0.01, "ticket": "SIM0000274"}
+2026-12-08 07:53:54.809531+00:00 cycle 8551/24902 at 2018-07-20 09:16:00+00:00 decide=0 skip_open=1 bal=864.85 3457s
+2018-07-23 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1231.54, "lots": 0.01, "ticket": "SIM0000275"}
+2026-12-08 07:53:58.989367+00:00 cycle 8601/24902 at 2018-07-27 13:16:00+00:00 decide=0 skip_open=1 bal=878.52 3462s
+2018-08-02 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1213.25, "lots": 0.01, "ticket": "SIM0000276"}
+2026-12-08 07:54:07.931499+00:00 cycle 8651/24902 at 2018-08-06 02:16:00+00:00 decide=0 skip_open=1 bal=895.59 3471s
+2026-12-08 07:54:18.763104+00:00 cycle 8701/24902 at 2018-08-13 05:16:00+00:00 decide=1 skip_open=0 bal=895.4 3481s
+2018-08-13 13:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1201.47, "lots": 0.01, "ticket": "SIM0000277"}
+2018-08-23 01:16:00+00:00 SELL {"ok": true, "status": "filled", "price": 1192.95, "lots": 0.01, "ticket": "SIM0000278"}
+2026-12-08 07:54:33.194317+00:00 cycle 8751/24902 at 2018-08-23 13:16:00+00:00 decide=0 skip_open=1 bal=900.82 3496s
+2018-08-27 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1206.88, "lots": 0.01, "ticket": "SIM0000279"}
+2026-12-08 07:54:44.579545+00:00 cycle 8801/24902 at 2018-08-31 08:01:00+00:00 decide=0 skip_open=1 bal=888.33 3507s
+2018-09-05 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1195.41, "lots": 0.01, "ticket": "SIM0000280"}
+2026-12-08 07:55:47.869591+00:00 cycle 8851/24902 at 2018-09-10 05:01:00+00:00 decide=1 skip_open=0 bal=868.27 3571s
+2026-12-08 07:57:03.822745+00:00 cycle 8901/24902 at 2018-09-17 05:16:00+00:00 decide=1 skip_open=0 bal=868.27 3647s
+2018-09-20 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1205.81, "lots": 0.01, "ticket": "SIM0000281"}
+2018-09-21 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1197.46, "lots": 0.01, "ticket": "SIM0000282"}
+2026-12-08 07:57:54.984662+00:00 cycle 8951/24902 at 2018-09-25 13:16:00+00:00 decide=0 skip_open=1 bal=858.43 3698s
+2026-12-08 07:58:01.728865+00:00 cycle 9001/24902 at 2018-10-03 17:01:00+00:00 decide=1 skip_open=0 bal=852.77 3704s
+2018-10-04 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1198.62, "lots": 0.01, "ticket": "SIM0000283"}
+2018-10-08 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1185.79, "lots": 0.01, "ticket": "SIM0000284"}
+2026-12-08 07:58:13.570540+00:00 cycle 9051/24902 at 2018-10-10 19:16:00+00:00 decide=0 skip_open=1 bal=842.12 3716s
+2018-10-12 13:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1218.37, "lots": 0.01, "ticket": "SIM0000285"}
+2018-10-17 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1222.0, "lots": 0.01, "ticket": "SIM0000286"}
+2026-12-08 07:58:41.707289+00:00 cycle 9101/24902 at 2018-10-22 04:01:00+00:00 decide=0 skip_open=1 bal=813.37 3744s
+2018-10-23 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1237.61, "lots": 0.01, "ticket": "SIM0000287"}
+2018-10-24 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1232.14, "lots": 0.01, "ticket": "SIM0000288"}
+2026-12-08 07:58:54.246115+00:00 cycle 9151/24902 at 2018-10-29 06:01:00+00:00 decide=0 skip_open=1 bal=793.51 3757s
+2018-10-30 14:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1224.42, "lots": 0.01, "ticket": "SIM0000289"}
+2018-11-02 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1231.92, "lots": 0.01, "ticket": "SIM0000290"}
+2026-12-08 07:59:04.853956+00:00 cycle 9201/24902 at 2018-11-06 06:16:00+00:00 decide=0 skip_open=1 bal=770.88 3768s
+2018-11-09 10:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1220.0, "lots": 0.01, "ticket": "SIM0000291"}
+2026-12-08 07:59:15.043343+00:00 cycle 9251/24902 at 2018-11-19 03:01:00+00:00 decide=0 skip_open=1 bal=757.58 3778s
+2018-11-21 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1224.99, "lots": 0.01, "ticket": "SIM0000292"}
+2026-12-08 07:59:22.573090+00:00 cycle 9301/24902 at 2018-11-27 16:01:00+00:00 decide=1 skip_open=0 bal=746.66 3785s
+2018-11-29 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1222.28, "lots": 0.01, "ticket": "SIM0000293"}
+2018-12-04 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1240.51, "lots": 0.01, "ticket": "SIM0000294"}
+2026-12-08 07:59:36.955062+00:00 cycle 9351/24902 at 2018-12-10 14:16:00+00:00 decide=0 skip_open=1 bal=763.38 3800s
+2018-12-17 08:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1239.08, "lots": 0.01, "ticket": "SIM0000295"}
+2026-12-08 07:59:51.154199+00:00 cycle 9401/24902 at 2018-12-19 15:16:00+00:00 decide=1 skip_open=0 bal=769.93 3814s
+2018-12-20 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1257.24, "lots": 0.01, "ticket": "SIM0000296"}
+2019-01-02 06:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1286.48, "lots": 0.01, "ticket": "SIM0000297"}
+2026-12-08 08:00:04.521670+00:00 cycle 9451/24902 at 2019-01-03 02:16:00+00:00 decide=0 skip_open=1 bal=794.6 3827s
+2026-12-08 08:00:29.388516+00:00 cycle 9501/24902 at 2019-01-11 02:16:00+00:00 decide=0 skip_open=1 bal=794.6 3852s
+2026-12-08 08:03:00.818993+00:00 cycle 9551/24902 at 2019-01-18 02:16:00+00:00 decide=1 skip_open=0 bal=794.5 4004s
+2019-01-22 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1284.41, "lots": 0.01, "ticket": "SIM0000298"}
+2026-12-08 08:03:57.378060+00:00 cycle 9601/24902 at 2019-01-29 16:16:00+00:00 decide=0 skip_open=1 bal=794.5 4060s
+2019-01-31 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1325.45, "lots": 0.01, "ticket": "SIM0000299"}
+2019-02-04 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1314.55, "lots": 0.01, "ticket": "SIM0000300"}
+2019-02-07 02:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1304.22, "lots": 0.01, "ticket": "SIM0000301"}
+2026-12-08 08:04:28.350004+00:00 cycle 9651/24902 at 2019-02-07 14:16:00+00:00 decide=0 skip_open=1 bal=807.23 4091s
+2019-02-11 14:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1304.92, "lots": 0.01, "ticket": "SIM0000302"}
+2026-12-08 08:08:07.888839+00:00 cycle 9701/24902 at 2019-02-15 06:16:00+00:00 decide=1 skip_open=0 bal=788.93 4311s
+2019-02-18 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1327.38, "lots": 0.01, "ticket": "SIM0000303"}
+2026-12-08 08:09:28.668867+00:00 cycle 9751/24902 at 2019-02-26 18:01:00+00:00 decide=0 skip_open=1 bal=788.93 4391s
+2019-02-28 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1325.1, "lots": 0.01, "ticket": "SIM0000304"}
+2019-02-28 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1314.76, "lots": 0.01, "ticket": "SIM0000305"}
+2026-12-08 08:10:26.100179+00:00 cycle 9801/24902 at 2019-03-07 08:16:00+00:00 decide=0 skip_open=1 bal=770.29 4449s
+2019-03-11 02:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1296.02, "lots": 0.01, "ticket": "SIM0000306"}
+2019-03-13 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1308.85, "lots": 0.01, "ticket": "SIM0000307"}
+2019-03-14 14:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1295.3, "lots": 0.01, "ticket": "SIM0000308"}
+2026-12-08 08:11:12.507616+00:00 cycle 9851/24902 at 2019-03-15 06:16:00+00:00 decide=0 skip_open=1 bal=769.53 4495s
+2019-03-15 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1302.79, "lots": 0.01, "ticket": "SIM0000309"}
+2026-12-08 08:11:28.195988+00:00 cycle 9901/24902 at 2019-03-25 02:16:00+00:00 decide=0 skip_open=1 bal=762.57 4511s
+2019-03-27 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1317.74, "lots": 0.01, "ticket": "SIM0000310"}
+2019-03-29 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1293.21, "lots": 0.01, "ticket": "SIM0000311"}
+2026-12-08 08:14:05.413347+00:00 cycle 9951/24902 at 2019-04-01 13:01:00+00:00 decide=0 skip_open=1 bal=771.57 4668s
+2026-12-08 08:14:17.294986+00:00 cycle 10001/24902 at 2019-04-09 13:01:00+00:00 decide=1 skip_open=0 bal=760.33 4680s
+2019-04-10 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1304.57, "lots": 0.01, "ticket": "SIM0000312"}
+2019-04-12 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1293.13, "lots": 0.01, "ticket": "SIM0000313"}
+2026-12-08 08:14:58.203312+00:00 cycle 10051/24902 at 2019-04-22 02:16:00+00:00 decide=0 skip_open=1 bal=753.05 4721s
+2019-04-24 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1269.86, "lots": 0.01, "ticket": "SIM0000314"}
+2019-04-25 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1275.44, "lots": 0.01, "ticket": "SIM0000315"}
+2019-04-26 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1278.64, "lots": 0.01, "ticket": "SIM0000316"}
+2026-12-08 08:15:59.472063+00:00 cycle 10101/24902 at 2019-04-29 17:16:00+00:00 decide=0 skip_open=1 bal=763.78 4782s
+2019-05-02 13:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1268.91, "lots": 0.01, "ticket": "SIM0000317"}
+2019-05-06 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1282.37, "lots": 0.01, "ticket": "SIM0000318"}
+2026-12-08 08:16:16.634061+00:00 cycle 10151/24902 at 2019-05-08 01:16:00+00:00 decide=0 skip_open=1 bal=745.26 4799s
+2019-05-20 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1276.37, "lots": 0.01, "ticket": "SIM0000319"}
+2026-12-08 08:16:33.204684+00:00 cycle 10201/24902 at 2019-05-20 17:01:00+00:00 decide=1 skip_open=0 bal=739.58 4816s
+2026-12-08 08:16:40.622937+00:00 cycle 10251/24902 at 2019-05-29 17:01:00+00:00 decide=0 skip_open=1 bal=739.58 4823s
+2019-05-31 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1297.76, "lots": 0.01, "ticket": "SIM0000320"}
+2019-06-06 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1336.81, "lots": 0.01, "ticket": "SIM0000321"}
+2026-12-08 08:17:08.784922+00:00 cycle 10301/24902 at 2019-06-10 02:01:00+00:00 decide=0 skip_open=1 bal=789.45 4851s
+2019-06-11 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1328.71, "lots": 0.01, "ticket": "SIM0000322"}
+2019-06-17 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1341.65, "lots": 0.01, "ticket": "SIM0000323"}
+2026-12-08 08:17:37.407767+00:00 cycle 10351/24902 at 2019-06-18 13:01:00+00:00 decide=0 skip_open=1 bal=800.61 4880s
+2019-06-24 01:16:00+00:00 BUY {"ok": true, "status": "filled", "price": 1406.57, "lots": 0.01, "ticket": "SIM0000324"}
+2026-12-08 08:17:58.568751+00:00 cycle 10401/24902 at 2019-06-28 01:16:00+00:00 decide=0 skip_open=1 bal=820.9 4901s
+2019-07-08 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1399.78, "lots": 0.01, "ticket": "SIM0000325"}
+2026-12-08 08:18:09.091474+00:00 cycle 10451/24902 at 2019-07-08 05:01:00+00:00 decide=1 skip_open=0 bal=811.43 4912s
+2019-07-11 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1425.66, "lots": 0.01, "ticket": "SIM0000326"}
+2019-07-12 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1411.47, "lots": 0.01, "ticket": "SIM0000327"}
+2026-12-08 08:18:22.136392+00:00 cycle 10501/24902 at 2019-07-17 15:01:00+00:00 decide=0 skip_open=1 bal=766.96 4925s
+2019-07-19 13:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1434.52, "lots": 0.01, "ticket": "SIM0000328"}
+2026-12-08 08:18:33.381648+00:00 cycle 10551/24902 at 2019-07-25 05:01:00+00:00 decide=0 skip_open=1 bal=804.08 4936s
+2019-07-31 14:16:00+00:00 SELL {"ok": true, "status": "filled", "price": 1428.31, "lots": 0.01, "ticket": "SIM0000329"}
+2019-08-01 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1407.14, "lots": 0.01, "ticket": "SIM0000330"}
+2026-12-08 08:19:25.815679+00:00 cycle 10601/24902 at 2019-08-01 01:16:00+00:00 decide=0 skip_open=1 bal=835.27 4988s
+2019-08-02 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1432.55, "lots": 0.01, "ticket": "SIM0000331"}
+2026-12-08 08:19:39.710914+00:00 cycle 10651/24902 at 2019-08-12 09:16:00+00:00 decide=0 skip_open=1 bal=818.07 5002s
+2019-08-13 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1524.38, "lots": 0.01, "ticket": "SIM0000332"}
+2019-08-14 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1498.22, "lots": 0.01, "ticket": "SIM0000333"}
+2026-12-08 08:19:52.628006+00:00 cycle 10701/24902 at 2019-08-19 13:16:00+00:00 decide=0 skip_open=1 bal=886.13 5015s
+2019-08-26 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1544.64, "lots": 0.01, "ticket": "SIM0000334"}
+2019-08-27 15:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1537.97, "lots": 0.01, "ticket": "SIM0000335"}
+2026-12-08 08:20:16.664458+00:00 cycle 10751/24902 at 2019-08-27 17:01:00+00:00 decide=0 skip_open=1 bal=913.4 5039s
+2019-08-30 01:16:00+00:00 SELL {"ok": true, "status": "filled", "price": 1524.43, "lots": 0.01, "ticket": "SIM0000336"}
+2026-12-08 08:20:48.308176+00:00 cycle 10801/24902 at 2019-09-05 09:01:00+00:00 decide=1 skip_open=0 bal=888.52 5071s
+2019-09-06 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1517.7, "lots": 0.01, "ticket": "SIM0000337"}
+2026-12-08 08:21:04.987065+00:00 cycle 10851/24902 at 2019-09-16 01:01:00+00:00 decide=0 skip_open=1 bal=888.52 5088s
+2019-09-18 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1504.59, "lots": 0.01, "ticket": "SIM0000338"}
+2019-09-23 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1522.58, "lots": 0.01, "ticket": "SIM0000339"}
+2026-12-08 08:21:36.060681+00:00 cycle 10901/24902 at 2019-09-25 13:01:00+00:00 decide=0 skip_open=1 bal=890.12 5119s
+2019-09-26 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1508.56, "lots": 0.01, "ticket": "SIM0000340"}
+2019-09-30 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1487.6, "lots": 0.01, "ticket": "SIM0000341"}
+2019-10-04 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1508.46, "lots": 0.01, "ticket": "SIM0000342"}
+2026-12-08 08:22:02.365817+00:00 cycle 10951/24902 at 2019-10-07 01:16:00+00:00 decide=0 skip_open=1 bal=831.73 5145s
+2019-10-08 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1491.12, "lots": 0.01, "ticket": "SIM0000343"}
+2026-12-08 08:22:54.045570+00:00 cycle 11001/24902 at 2019-10-14 13:16:00+00:00 decide=1 skip_open=0 bal=793.0 5197s
+2019-10-15 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1494.91, "lots": 0.01, "ticket": "SIM0000344"}
+2026-12-08 08:23:04.744535+00:00 cycle 11051/24902 at 2019-10-23 00:16:00+00:00 decide=0 skip_open=1 bal=793.0 5207s
+2019-10-29 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1494.11, "lots": 0.01, "ticket": "SIM0000345"}
+2019-10-30 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1489.08, "lots": 0.01, "ticket": "SIM0000346"}
+2019-11-01 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1511.19, "lots": 0.01, "ticket": "SIM0000347"}
+2026-12-08 08:23:31.780709+00:00 cycle 11101/24902 at 2019-11-01 20:01:00+00:00 decide=0 skip_open=1 bal=791.87 5234s
+2019-11-05 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1483.2, "lots": 0.01, "ticket": "SIM0000348"}
+2026-12-08 08:23:40.368958+00:00 cycle 11151/24902 at 2019-11-11 02:01:00+00:00 decide=0 skip_open=1 bal=776.9 5243s
+2019-11-18 02:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1465.4, "lots": 0.01, "ticket": "SIM0000349"}
+2026-12-08 08:23:55.035993+00:00 cycle 11201/24902 at 2019-11-19 10:01:00+00:00 decide=1 skip_open=0 bal=781.2 5258s
+2019-11-25 02:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1461.09, "lots": 0.01, "ticket": "SIM0000350"}
+2026-12-08 08:24:40.327353+00:00 cycle 11251/24902 at 2019-11-28 09:01:00+00:00 decide=0 skip_open=1 bal=781.2 5303s
+2019-12-05 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1475.95, "lots": 0.01, "ticket": "SIM0000351"}
+2019-12-06 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1461.4, "lots": 0.01, "ticket": "SIM0000352"}
+2026-12-08 08:24:59.357556+00:00 cycle 11301/24902 at 2019-12-09 08:01:00+00:00 decide=0 skip_open=1 bal=754.61 5322s
+2019-12-12 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1474.69, "lots": 0.01, "ticket": "SIM0000353"}
+2019-12-13 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1471.75, "lots": 0.01, "ticket": "SIM0000354"}
+2026-12-08 08:25:22.266642+00:00 cycle 11351/24902 at 2019-12-18 14:01:00+00:00 decide=0 skip_open=1 bal=732.27 5345s
+2019-12-24 16:16:00+00:00 BUY {"ok": true, "status": "filled", "price": 1499.45, "lots": 0.01, "ticket": "SIM0000355"}
+2019-12-26 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1508.25, "lots": 0.01, "ticket": "SIM0000356"}
+2026-12-08 08:25:39.738454+00:00 cycle 11401/24902 at 2019-12-31 06:16:00+00:00 decide=0 skip_open=1 bal=752.93 5362s
+2020-01-06 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1563.99, "lots": 0.01, "ticket": "SIM0000357"}
+2020-01-09 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1560.5, "lots": 0.01, "ticket": "SIM0000358"}
+2026-12-08 08:26:10.920611+00:00 cycle 11451/24902 at 2020-01-10 18:16:00+00:00 decide=0 skip_open=1 bal=767.45 5394s
+2020-01-17 11:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1557.27, "lots": 0.01, "ticket": "SIM0000359"}
+2020-01-20 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1557.77, "lots": 0.01, "ticket": "SIM0000360"}
+2026-12-08 08:27:03.720233+00:00 cycle 11501/24902 at 2020-01-20 04:16:00+00:00 decide=0 skip_open=1 bal=745.22 5446s
+2020-01-28 10:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1578.89, "lots": 0.01, "ticket": "SIM0000361"}
+2026-12-08 08:27:57.706152+00:00 cycle 11551/24902 at 2020-01-28 16:16:00+00:00 decide=0 skip_open=1 bal=734.7 5500s
+2026-12-08 08:28:02.077421+00:00 cycle 11601/24902 at 2020-02-06 14:01:00+00:00 decide=0 skip_open=1 bal=734.7 5505s
+2020-02-07 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1568.34, "lots": 0.01, "ticket": "SIM0000362"}
+2026-12-08 08:28:09.511517+00:00 cycle 11651/24902 at 2020-02-17 02:01:00+00:00 decide=0 skip_open=1 bal=744.69 5512s
+2020-02-19 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1609.13, "lots": 0.01, "ticket": "SIM0000363"}
+2020-02-24 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1683.0, "lots": 0.01, "ticket": "SIM0000364"}
+2020-02-25 02:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1654.53, "lots": 0.01, "ticket": "SIM0000365"}
+2026-12-08 08:28:40.137062+00:00 cycle 11701/24902 at 2020-02-27 02:16:00+00:00 decide=0 skip_open=1 bal=765.26 5543s
+2026-12-08 08:28:48.918317+00:00 cycle 11751/24902 at 2020-03-06 18:01:00+00:00 decide=1 skip_open=0 bal=748.63 5552s
+2020-03-09 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1700.04, "lots": 0.01, "ticket": "SIM0000366"}
+2020-03-10 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1659.68, "lots": 0.01, "ticket": "SIM0000367"}
+2020-03-13 14:16:00+00:00 SELL {"ok": true, "status": "filled", "price": 1573.71, "lots": 0.01, "ticket": "SIM0000368"}
+2026-12-08 08:29:21.352205+00:00 cycle 11801/24902 at 2020-03-17 14:16:00+00:00 decide=1 skip_open=0 bal=788.13 5584s
+2020-03-17 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1528.22, "lots": 0.01, "ticket": "SIM0000369"}
+2020-03-18 14:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1508.32, "lots": 0.01, "ticket": "SIM0000370"}
+2020-03-26 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1603.11, "lots": 0.01, "ticket": "SIM0000371"}
+2026-12-08 08:29:43.166017+00:00 cycle 11851/24902 at 2020-03-26 01:16:00+00:00 decide=0 skip_open=1 bal=676.74 5606s
+2020-03-30 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1621.87, "lots": 0.01, "ticket": "SIM0000372"}
+2020-04-01 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1580.47, "lots": 0.01, "ticket": "SIM0000373"}
+2020-04-03 05:16:00+00:00 BUY {"ok": true, "status": "filled", "price": 1613.47, "lots": 0.01, "ticket": "SIM0000374"}
+2026-12-08 08:30:10.796207+00:00 cycle 11901/24902 at 2020-04-06 08:16:00+00:00 decide=0 skip_open=1 bal=568.53 5633s
+2020-04-09 08:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1659.5, "lots": 0.01, "ticket": "SIM0000375"}
+2020-04-13 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1715.35, "lots": 0.01, "ticket": "SIM0000376"}
+2026-12-08 08:30:46.464798+00:00 cycle 11951/24902 at 2020-04-20 11:01:00+00:00 decide=1 skip_open=0 bal=598.73 5669s
+2020-04-20 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1686.23, "lots": 0.01, "ticket": "SIM0000377"}
+2026-12-08 08:30:52.962856+00:00 cycle 12001/24902 at 2020-04-28 17:01:00+00:00 decide=0 skip_open=1 bal=598.73 5676s
+2020-04-30 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1687.92, "lots": 0.01, "ticket": "SIM0000378"}
+2026-12-08 08:31:14.165327+00:00 cycle 12051/24902 at 2020-05-07 13:01:00+00:00 decide=0 skip_open=1 bal=611.72 5697s
+2020-05-15 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1735.98, "lots": 0.01, "ticket": "SIM0000379"}
+2026-12-08 08:32:14.819236+00:00 cycle 12101/24902 at 2020-05-18 05:16:00+00:00 decide=0 skip_open=1 bal=578.69 5758s
+2020-05-22 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1728.85, "lots": 0.01, "ticket": "SIM0000380"}
+2026-12-08 08:32:22.502154+00:00 cycle 12151/24902 at 2020-05-25 13:16:00+00:00 decide=0 skip_open=1 bal=561.08 5765s
+2026-12-08 08:32:37.432303+00:00 cycle 12201/24902 at 2020-06-04 09:01:00+00:00 decide=1 skip_open=0 bal=561.68 5780s
+2020-06-04 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1716.46, "lots": 0.01, "ticket": "SIM0000381"}
+2020-06-05 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1682.6, "lots": 0.01, "ticket": "SIM0000382"}
+2020-06-09 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1715.57, "lots": 0.01, "ticket": "SIM0000383"}
+2026-12-08 08:32:57.136023+00:00 cycle 12251/24902 at 2020-06-12 17:16:00+00:00 decide=0 skip_open=1 bal=515.87 5800s
+2026-12-08 08:33:10.498479+00:00 cycle 12301/24902 at 2020-06-19 09:16:00+00:00 decide=1 skip_open=0 bal=521.63 5813s
+2020-06-23 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1759.61, "lots": 0.01, "ticket": "SIM0000384"}
+2026-12-08 08:33:33.990900+00:00 cycle 12351/24902 at 2020-06-30 17:16:00+00:00 decide=0 skip_open=1 bal=521.63 5837s
+2020-07-09 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1798.78, "lots": 0.01, "ticket": "SIM0000385"}
+2026-12-08 08:33:58.247328+00:00 cycle 12401/24902 at 2020-07-09 17:16:00+00:00 decide=0 skip_open=1 bal=552.44 5861s
+2026-12-08 08:34:02.887144+00:00 cycle 12451/24902 at 2020-07-17 18:16:00+00:00 decide=0 skip_open=1 bal=552.44 5866s
+2020-07-22 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1865.19, "lots": 0.01, "ticket": "SIM0000386"}
+2020-07-28 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1965.21, "lots": 0.01, "ticket": "SIM0000387"}
+2020-07-28 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1947.52, "lots": 0.01, "ticket": "SIM0000388"}
+2026-12-08 08:34:48.034480+00:00 cycle 12501/24902 at 2020-07-30 09:01:00+00:00 decide=0 skip_open=1 bal=558.53 5911s
+2020-08-06 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2042.92, "lots": 0.01, "ticket": "SIM0000389"}
+2020-08-11 13:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1960.62, "lots": 0.01, "ticket": "SIM0000390"}
+2026-12-08 08:35:03.949262+00:00 cycle 12551/24902 at 2020-08-12 17:01:00+00:00 decide=0 skip_open=1 bal=605.78 5927s
+2020-08-18 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2014.4, "lots": 0.01, "ticket": "SIM0000391"}
+2020-08-20 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1947.53, "lots": 0.01, "ticket": "SIM0000392"}
+2026-12-08 08:35:28.651579+00:00 cycle 12601/24902 at 2020-08-21 12:01:00+00:00 decide=0 skip_open=1 bal=511.71 5951s
+2026-12-08 08:35:34.135026+00:00 cycle 12651/24902 at 2020-09-01 01:01:00+00:00 decide=0 skip_open=1 bal=511.71 5957s
+2020-09-02 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1968.06, "lots": 0.01, "ticket": "SIM0000393"}
+2026-12-08 08:35:46.813830+00:00 cycle 12701/24902 at 2020-09-09 13:01:00+00:00 decide=0 skip_open=1 bal=468.78 5969s
+2020-09-14 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1956.59, "lots": 0.01, "ticket": "SIM0000394"}
+2020-09-17 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1944.66, "lots": 0.01, "ticket": "SIM0000395"}
+2026-12-08 08:36:20.770153+00:00 cycle 12751/24902 at 2020-09-18 05:01:00+00:00 decide=0 skip_open=1 bal=473.57 6003s
+2020-09-23 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1866.54, "lots": 0.01, "ticket": "SIM0000396"}
+2026-12-08 08:36:33.181495+00:00 cycle 12801/24902 at 2020-09-30 09:01:00+00:00 decide=0 skip_open=1 bal=541.47 6016s
+2020-10-01 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1885.54, "lots": 0.01, "ticket": "SIM0000397"}
+2020-10-02 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1899.95, "lots": 0.01, "ticket": "SIM0000398"}
+2026-12-08 08:36:49.976682+00:00 cycle 12851/24902 at 2020-10-08 09:01:00+00:00 decide=0 skip_open=1 bal=483.51 6033s
+2020-10-13 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1921.79, "lots": 0.01, "ticket": "SIM0000399"}
+2020-10-14 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1892.34, "lots": 0.01, "ticket": "SIM0000400"}
+2026-12-08 08:37:22.941316+00:00 cycle 12901/24902 at 2020-10-16 17:16:00+00:00 decide=0 skip_open=1 bal=438.89 6066s
+2020-10-21 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1924.11, "lots": 0.01, "ticket": "SIM0000401"}
+2020-10-26 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1902.44, "lots": 0.01, "ticket": "SIM0000402"}
+2026-12-08 08:38:00.442109+00:00 cycle 12951/24902 at 2020-10-26 18:16:00+00:00 decide=0 skip_open=1 bal=390.81 6103s
+2020-10-29 14:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1871.78, "lots": 0.01, "ticket": "SIM0000403"}
+2020-11-02 18:16:00+00:00 BUY {"ok": true, "status": "filled", "price": 1894.25, "lots": 0.01, "ticket": "SIM0000404"}
+2026-12-08 08:38:08.216568+00:00 cycle 13001/24902 at 2020-11-03 02:01:00+00:00 decide=0 skip_open=1 bal=407.71 6111s
+2020-11-09 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1861.41, "lots": 0.01, "ticket": "SIM0000405"}
+2026-12-08 08:38:16.675811+00:00 cycle 13051/24902 at 2020-11-11 13:01:00+00:00 decide=0 skip_open=1 bal=384.02 6119s
+2020-11-17 06:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1886.79, "lots": 0.01, "ticket": "SIM0000406"}
+2026-12-08 08:38:34.909522+00:00 cycle 13101/24902 at 2020-11-20 10:01:00+00:00 decide=0 skip_open=1 bal=348.99 6138s
+2020-11-24 14:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1804.96, "lots": 0.01, "ticket": "SIM0000407"}
+2026-12-08 08:38:48.099385+00:00 cycle 13151/24902 at 2020-12-02 18:16:00+00:00 decide=1 skip_open=0 bal=378.92 6151s
+2020-12-03 06:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1835.78, "lots": 0.01, "ticket": "SIM0000408"}
+2026-12-08 08:38:53.841456+00:00 cycle 13201/24902 at 2020-12-11 18:16:00+00:00 decide=0 skip_open=1 bal=378.92 6157s
+2020-12-17 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1888.23, "lots": 0.01, "ticket": "SIM0000409"}
+2020-12-22 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1878.6, "lots": 0.01, "ticket": "SIM0000410"}
+2026-12-08 08:39:10.087942+00:00 cycle 13251/24902 at 2020-12-22 14:16:00+00:00 decide=0 skip_open=1 bal=404.07 6173s
+2026-12-08 08:39:14.055453+00:00 cycle 13301/24902 at 2020-12-31 14:16:00+00:00 decide=0 skip_open=1 bal=404.07 6177s
+2021-01-04 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1917.09, "lots": 0.01, "ticket": "SIM0000411"}
+2021-01-11 02:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1828.74, "lots": 0.01, "ticket": "SIM0000412"}
+2021-01-13 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1862.34, "lots": 0.01, "ticket": "SIM0000413"}
+2026-12-08 08:39:35.599699+00:00 cycle 13351/24902 at 2021-01-13 06:01:00+00:00 decide=0 skip_open=1 bal=376.08 6198s
+2021-01-15 02:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1852.41, "lots": 0.01, "ticket": "SIM0000414"}
+2026-12-08 08:39:49.515146+00:00 cycle 13401/24902 at 2021-01-21 10:01:00+00:00 decide=0 skip_open=1 bal=345.93 6212s
+2021-01-25 02:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1854.81, "lots": 0.01, "ticket": "SIM0000415"}
+2026-12-08 08:39:54.100542+00:00 cycle 13451/24902 at 2021-01-28 18:01:00+00:00 decide=0 skip_open=1 bal=339.84 6217s
+2021-02-01 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1852.8, "lots": 0.01, "ticket": "SIM0000416"}
+2021-02-02 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1836.15, "lots": 0.01, "ticket": "SIM0000417"}
+2026-12-08 08:40:25.271766+00:00 cycle 13501/24902 at 2021-02-05 20:01:00+00:00 decide=1 skip_open=0 bal=342.68 6248s
+2021-02-08 06:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1813.19, "lots": 0.01, "ticket": "SIM0000418"}
+2021-02-09 06:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1839.33, "lots": 0.01, "ticket": "SIM0000419"}
+2021-02-16 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1825.12, "lots": 0.01, "ticket": "SIM0000420"}
+2026-12-08 08:40:53.504532+00:00 cycle 13551/24902 at 2021-02-16 06:01:00+00:00 decide=0 skip_open=1 bal=291.23 6276s
+2021-02-18 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1787.29, "lots": 0.01, "ticket": "SIM0000421"}
+2026-12-08 08:41:08.718057+00:00 cycle 13601/24902 at 2021-02-26 15:31:00+00:00 decide=1 skip_open=0 bal=238.71 6291s
+2021-02-26 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1726.0, "lots": 0.01, "ticket": "SIM0000422"}
+2021-03-01 14:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1736.25, "lots": 0.01, "ticket": "SIM0000423"}
+2026-12-08 08:41:22.614491+00:00 cycle 13651/24902 at 2021-03-10 10:16:00+00:00 decide=0 skip_open=1 bal=211.42 6305s
+2021-03-10 18:16:00+00:00 BUY {"ok": true, "status": "filled", "price": 1718.87, "lots": 0.01, "ticket": "SIM0000424"}
+2026-12-08 08:41:29.873097+00:00 cycle 13701/24902 at 2021-03-18 14:16:00+00:00 decide=0 skip_open=1 bal=228.24 6313s
+2021-03-24 06:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1731.59, "lots": 0.01, "ticket": "SIM0000425"}
+2026-12-08 08:42:01.400411+00:00 cycle 13751/24902 at 2021-03-25 18:16:00+00:00 decide=0 skip_open=1 bal=241.88 6344s
+2021-03-30 13:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1683.95, "lots": 0.01, "ticket": "SIM0000426"}
+2021-04-01 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1717.08, "lots": 0.01, "ticket": "SIM0000427"}
+2026-12-08 08:42:16.181064+00:00 cycle 13801/24902 at 2021-04-06 09:16:00+00:00 decide=0 skip_open=1 bal=264.57 6359s
+2021-04-08 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1748.68, "lots": 0.01, "ticket": "SIM0000428"}
+2021-04-13 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1729.78, "lots": 0.01, "ticket": "SIM0000429"}
+2021-04-13 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1743.2, "lots": 0.01, "ticket": "SIM0000430"}
+2026-12-08 08:42:30.931115+00:00 cycle 13851/24902 at 2021-04-14 09:16:00+00:00 decide=0 skip_open=1 bal=255.48 6374s
+2021-04-19 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1787.17, "lots": 0.01, "ticket": "SIM0000431"}
+2021-04-20 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1772.6, "lots": 0.01, "ticket": "SIM0000432"}
+2026-12-08 08:42:40.528596+00:00 cycle 13901/24902 at 2021-04-23 13:01:00+00:00 decide=0 skip_open=1 bal=283.69 6383s
+2026-12-08 08:42:52.279447+00:00 cycle 13951/24902 at 2021-05-04 09:16:00+00:00 decide=1 skip_open=0 bal=297.95 6395s
+2021-05-05 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1780.91, "lots": 0.01, "ticket": "SIM0000433"}
+2021-05-06 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1812.93, "lots": 0.01, "ticket": "SIM0000434"}
+2021-05-10 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1841.87, "lots": 0.01, "ticket": "SIM0000435"}
+2021-05-12 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1833.93, "lots": 0.01, "ticket": "SIM0000436"}
+2021-05-13 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1815.14, "lots": 0.01, "ticket": "SIM0000437"}
+2026-12-08 08:43:27.749476+00:00 cycle 14001/24902 at 2021-05-13 09:16:00+00:00 decide=0 skip_open=1 bal=290.24 6430s
+2021-05-18 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1868.32, "lots": 0.01, "ticket": "SIM0000438"}
+2026-12-08 08:43:43.936444+00:00 cycle 14051/24902 at 2021-05-24 15:16:00+00:00 decide=0 skip_open=1 bal=263.31 6447s
+2026-12-08 08:43:57.162985+00:00 cycle 14101/24902 at 2021-06-01 13:16:00+00:00 decide=1 skip_open=0 bal=306.59 6460s
+2021-06-02 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1906.73, "lots": 0.01, "ticket": "SIM0000439"}
+2021-06-04 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1889.63, "lots": 0.01, "ticket": "SIM0000440"}
+2026-12-08 08:44:30.553915+00:00 cycle 14151/24902 at 2021-06-09 16:16:00+00:00 decide=0 skip_open=1 bal=291.58 6493s
+2021-06-14 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1865.47, "lots": 0.01, "ticket": "SIM0000441"}
+2021-06-17 13:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1785.33, "lots": 0.01, "ticket": "SIM0000442"}
+2026-12-08 08:44:40.797409+00:00 cycle 14201/24902 at 2021-06-21 01:01:00+00:00 decide=0 skip_open=1 bal=347.97 6503s
+2026-12-08 08:44:47.876097+00:00 cycle 14251/24902 at 2021-06-28 01:16:00+00:00 decide=1 skip_open=0 bal=351.17 6511s
+2021-06-30 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1756.33, "lots": 0.01, "ticket": "SIM0000443"}
+2021-07-01 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1765.96, "lots": 0.01, "ticket": "SIM0000444"}
+2021-07-06 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1795.53, "lots": 0.01, "ticket": "SIM0000445"}
+2026-12-08 08:45:39.537735+00:00 cycle 14301/24902 at 2021-07-06 17:16:00+00:00 decide=0 skip_open=1 bal=316.1 6562s
+2021-07-08 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1797.22, "lots": 0.01, "ticket": "SIM0000446"}
+2021-07-08 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1797.72, "lots": 0.01, "ticket": "SIM0000447"}
+2026-12-08 08:45:58.931410+00:00 cycle 14351/24902 at 2021-07-15 13:01:00+00:00 decide=1 skip_open=0 bal=275.76 6582s
+2021-07-15 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1827.21, "lots": 0.01, "ticket": "SIM0000448"}
+2021-07-19 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1808.61, "lots": 0.01, "ticket": "SIM0000449"}
+2026-12-08 08:46:17.029759+00:00 cycle 14401/24902 at 2021-07-26 13:01:00+00:00 decide=0 skip_open=1 bal=258.7 6600s
+2021-07-30 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1828.42, "lots": 0.01, "ticket": "SIM0000450"}
+2021-08-02 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1818.15, "lots": 0.01, "ticket": "SIM0000451"}
+2026-12-08 08:46:27.443170+00:00 cycle 14451/24902 at 2021-08-04 05:16:00+00:00 decide=0 skip_open=1 bal=215.43 6610s
+2021-08-09 13:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1740.67, "lots": 0.01, "ticket": "SIM0000452"}
+2021-08-16 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1787.18, "lots": 0.01, "ticket": "SIM0000453"}
+2026-12-08 08:47:01.374032+00:00 cycle 14501/24902 at 2021-08-17 17:16:00+00:00 decide=0 skip_open=1 bal=174.76 6644s
+2026-12-08 08:47:09.870249+00:00 cycle 14551/24902 at 2021-08-26 13:16:00+00:00 decide=1 skip_open=0 bal=177.05 6653s
+2021-08-30 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1810.64, "lots": 0.01, "ticket": "SIM0000454"}
+2026-12-08 08:47:52.990898+00:00 cycle 14601/24902 at 2021-09-06 13:01:00+00:00 decide=1 skip_open=0 bal=157.82 6696s
+2021-09-08 14:16:00+00:00 SELL {"ok": true, "status": "filled", "price": 1788.71, "lots": 0.01, "ticket": "SIM0000455"}
+2021-09-09 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1794.48, "lots": 0.01, "ticket": "SIM0000456"}
+2026-12-08 08:48:13.267183+00:00 cycle 14651/24902 at 2021-09-14 17:16:00+00:00 decide=0 skip_open=1 bal=148.91 6716s
+2021-09-17 13:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1752.79, "lots": 0.01, "ticket": "SIM0000457"}
+2021-09-22 13:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1773.06, "lots": 0.01, "ticket": "SIM0000458"}
+2026-12-08 08:48:50.003160+00:00 cycle 14701/24902 at 2021-09-24 01:01:00+00:00 decide=1 skip_open=0 bal=92.16 6753s
+2021-09-28 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1748.91, "lots": 0.01, "ticket": "SIM0000459"}
+2026-12-08 08:49:15.182529+00:00 cycle 14751/24902 at 2021-10-04 05:01:00+00:00 decide=0 skip_open=1 bal=92.16 6778s
+2021-10-05 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1756.05, "lots": 0.01, "ticket": "SIM0000460"}
+2026-12-08 08:50:02.002017+00:00 cycle 14801/24902 at 2021-10-12 10:01:00+00:00 decide=1 skip_open=0 bal=47.6 6825s
+2021-10-13 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1767.07, "lots": 0.01, "ticket": "SIM0000461"}
+2026-12-08 08:50:26.554365+00:00 cycle 14851/24902 at 2021-10-19 13:16:00+00:00 decide=0 skip_open=1 bal=47.6 6849s
+2021-10-25 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1800.47, "lots": 0.01, "ticket": "SIM0000462"}
+2026-12-08 08:50:38.307893+00:00 cycle 14901/24902 at 2021-10-28 03:16:00+00:00 decide=0 skip_open=1 bal=89.05 6861s
+2021-11-01 10:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1786.37, "lots": 0.01, "ticket": "SIM0000463"}
+2026-12-08 08:50:52.167727+00:00 cycle 14951/24902 at 2021-11-05 06:16:00+00:00 decide=0 skip_open=1 bal=70.1 6875s
+2021-11-05 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1814.02, "lots": 0.01, "ticket": "SIM0000464"}
+2021-11-15 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1864.65, "lots": 0.01, "ticket": "SIM0000465"}
+2026-12-08 08:51:05.865341+00:00 cycle 15001/24902 at 2021-11-17 02:01:00+00:00 decide=0 skip_open=1 bal=101.79 6889s
+2021-11-23 06:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1807.76, "lots": 0.01, "ticket": "SIM0000466"}
+2026-12-08 08:51:23.805521+00:00 cycle 15051/24902 at 2021-11-25 14:16:00+00:00 decide=0 skip_open=1 bal=78.34 6906s
+2026-12-08 08:51:27.996701+00:00 cycle 15101/24902 at 2021-12-02 10:16:00+00:00 decide=0 skip_open=1 bal=78.34 6911s
+2021-12-08 06:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1790.92, "lots": 0.01, "ticket": "SIM0000467"}
+2026-12-08 08:51:43.384320+00:00 cycle 15151/24902 at 2021-12-10 14:16:00+00:00 decide=1 skip_open=0 bal=81.91 6926s
+2021-12-15 16:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1766.85, "lots": 0.01, "ticket": "SIM0000468"}
+2021-12-16 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1789.88, "lots": 0.01, "ticket": "SIM0000469"}
+2026-12-08 08:52:25.107562+00:00 cycle 15201/24902 at 2021-12-21 18:16:00+00:00 decide=0 skip_open=1 bal=75.39 6968s
+2021-12-28 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1818.55, "lots": 0.01, "ticket": "SIM0000470"}
+2021-12-30 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1802.51, "lots": 0.01, "ticket": "SIM0000471"}
+2026-12-08 08:52:56.505343+00:00 cycle 15251/24902 at 2021-12-30 18:16:00+00:00 decide=0 skip_open=1 bal=85.74 6999s
+2022-01-04 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1813.78, "lots": 0.01, "ticket": "SIM0000472"}
+2022-01-07 06:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1790.56, "lots": 0.01, "ticket": "SIM0000473"}
+2026-12-08 08:53:31.644507+00:00 cycle 15301/24902 at 2022-01-10 10:01:00+00:00 decide=0 skip_open=1 bal=92.21 7034s
+2022-01-11 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1818.16, "lots": 0.01, "ticket": "SIM0000474"}
+2026-12-08 08:53:42.368897+00:00 cycle 15351/24902 at 2022-01-18 18:01:00+00:00 decide=0 skip_open=1 bal=78.31 7045s
+2022-01-24 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1836.51, "lots": 0.01, "ticket": "SIM0000475"}
+2026-12-08 08:53:48.017788+00:00 cycle 15401/24902 at 2022-01-26 18:16:00+00:00 decide=0 skip_open=1 bal=92.01 7051s
+2022-01-27 02:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1814.89, "lots": 0.01, "ticket": "SIM0000476"}
+2026-12-08 08:53:57.064995+00:00 cycle 15451/24902 at 2022-02-04 18:01:00+00:00 decide=0 skip_open=1 bal=74.35 7060s
+2022-02-09 10:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1827.84, "lots": 0.01, "ticket": "SIM0000477"}
+2022-02-10 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1835.58, "lots": 0.01, "ticket": "SIM0000478"}
+2026-12-08 08:54:25.277634+00:00 cycle 15501/24902 at 2022-02-15 18:16:00+00:00 decide=1 skip_open=0 bal=96.2 7088s
+2022-02-16 06:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1854.34, "lots": 0.01, "ticket": "SIM0000479"}
+2022-02-24 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1954.38, "lots": 0.01, "ticket": "SIM0000480"}
+2026-12-08 08:54:39.095849+00:00 cycle 15551/24902 at 2022-02-24 18:01:00+00:00 decide=1 skip_open=0 bal=161.89 7102s
+2022-02-25 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1909.01, "lots": 0.01, "ticket": "SIM0000481"}
+2026-12-08 08:54:45.590630+00:00 cycle 15601/24902 at 2022-03-04 14:01:00+00:00 decide=0 skip_open=1 bal=161.89 7108s
+2022-03-09 11:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 2014.43, "lots": 0.01, "ticket": "SIM0000482"}
+2022-03-11 14:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1960.43, "lots": 0.01, "ticket": "SIM0000483"}
+2026-12-08 08:55:07.159751+00:00 cycle 15651/24902 at 2022-03-16 18:01:00+00:00 decide=0 skip_open=1 bal=283.61 7130s
+2022-03-21 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1931.65, "lots": 0.01, "ticket": "SIM0000484"}
+2026-12-08 08:55:26.592492+00:00 cycle 15701/24902 at 2022-03-24 06:01:00+00:00 decide=0 skip_open=1 bal=318.15 7149s
+2022-03-24 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1953.56, "lots": 0.01, "ticket": "SIM0000485"}
+2022-03-30 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1925.87, "lots": 0.01, "ticket": "SIM0000486"}
+2026-12-08 08:55:47.846059+00:00 cycle 15751/24902 at 2022-03-31 17:01:00+00:00 decide=0 skip_open=1 bal=268.69 7171s
+2026-12-08 08:55:51.388504+00:00 cycle 15801/24902 at 2022-04-07 17:01:00+00:00 decide=0 skip_open=1 bal=268.69 7174s
+2022-04-12 12:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1956.53, "lots": 0.01, "ticket": "SIM0000487"}
+2022-04-14 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1972.27, "lots": 0.01, "ticket": "SIM0000488"}
+2026-12-08 08:56:08.946888+00:00 cycle 15851/24902 at 2022-04-19 01:16:00+00:00 decide=0 skip_open=1 bal=254.53 7192s
+2022-04-20 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1946.88, "lots": 0.01, "ticket": "SIM0000489"}
+2026-12-08 08:56:16.004652+00:00 cycle 15901/24902 at 2022-04-27 13:16:00+00:00 decide=0 skip_open=1 bal=231.17 7199s
+2022-04-27 19:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1886.38, "lots": 0.01, "ticket": "SIM0000490"}
+2022-04-29 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1908.31, "lots": 0.01, "ticket": "SIM0000491"}
+2022-05-03 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1870.02, "lots": 0.01, "ticket": "SIM0000492"}
+2022-05-05 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1906.73, "lots": 0.01, "ticket": "SIM0000493"}
+2022-05-06 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1881.45, "lots": 0.01, "ticket": "SIM0000494"}
+2026-12-08 08:56:48.491029+00:00 cycle 15951/24902 at 2022-05-09 03:16:00+00:00 decide=0 skip_open=1 bal=262.57 7231s
+2026-12-08 08:56:54.169957+00:00 cycle 16001/24902 at 2022-05-18 13:16:00+00:00 decide=0 skip_open=1 bal=262.57 7237s
+2022-05-19 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1838.14, "lots": 0.01, "ticket": "SIM0000495"}
+2026-12-08 08:57:08.232444+00:00 cycle 16051/24902 at 2022-05-26 13:16:00+00:00 decide=0 skip_open=1 bal=322.55 7251s
+2026-12-08 08:58:04.680418+00:00 cycle 16101/24902 at 2022-06-06 04:16:00+00:00 decide=1 skip_open=0 bal=341.95 7307s
+2022-06-08 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1847.49, "lots": 0.01, "ticket": "SIM0000496"}
+2022-06-13 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1871.84, "lots": 0.01, "ticket": "SIM0000497"}
+2026-12-08 08:58:40.006282+00:00 cycle 16151/24902 at 2022-06-13 17:01:00+00:00 decide=1 skip_open=0 bal=301.79 7343s
+2022-06-15 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1811.01, "lots": 0.01, "ticket": "SIM0000498"}
+2022-06-20 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1843.11, "lots": 0.01, "ticket": "SIM0000499"}
+2026-12-08 08:59:08.014811+00:00 cycle 16201/24902 at 2022-06-21 19:01:00+00:00 decide=0 skip_open=1 bal=346.77 7371s
+2026-12-08 08:59:59.514767+00:00 cycle 16251/24902 at 2022-06-30 13:01:00+00:00 decide=1 skip_open=0 bal=324.0 7422s
+2022-06-30 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1809.7, "lots": 0.01, "ticket": "SIM0000500"}
+2022-07-07 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1744.39, "lots": 0.01, "ticket": "SIM0000501"}
+2026-12-08 09:00:25.623413+00:00 cycle 16301/24902 at 2022-07-13 01:16:00+00:00 decide=0 skip_open=1 bal=376.08 7448s
+2022-07-21 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1684.81, "lots": 0.01, "ticket": "SIM0000502"}
+2026-12-08 09:00:42.385591+00:00 cycle 16351/24902 at 2022-07-21 17:16:00+00:00 decide=1 skip_open=0 bal=415.37 7465s
+2022-07-22 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1717.42, "lots": 0.01, "ticket": "SIM0000503"}
+2022-07-25 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1726.7, "lots": 0.01, "ticket": "SIM0000504"}
+2026-12-08 09:00:55.470627+00:00 cycle 16401/24902 at 2022-08-01 12:16:00+00:00 decide=0 skip_open=1 bal=398.32 7478s
+2022-08-02 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1784.45, "lots": 0.01, "ticket": "SIM0000505"}
+2022-08-03 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1757.0, "lots": 0.01, "ticket": "SIM0000506"}
+2022-08-04 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1791.04, "lots": 0.01, "ticket": "SIM0000507"}
+2022-08-05 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1774.4, "lots": 0.01, "ticket": "SIM0000508"}
+2026-12-08 09:01:15.805404+00:00 cycle 16451/24902 at 2022-08-09 00:16:00+00:00 decide=0 skip_open=1 bal=385.06 7498s
+2026-12-08 09:01:38.898982+00:00 cycle 16501/24902 at 2022-08-17 13:01:00+00:00 decide=1 skip_open=0 bal=383.19 7522s
+2022-08-18 13:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1767.26, "lots": 0.01, "ticket": "SIM0000509"}
+2026-12-08 09:01:46.014104+00:00 cycle 16551/24902 at 2022-08-26 11:01:00+00:00 decide=0 skip_open=1 bal=383.19 7529s
+2022-09-02 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1697.73, "lots": 0.01, "ticket": "SIM0000510"}
+2022-09-02 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1713.78, "lots": 0.01, "ticket": "SIM0000511"}
+2026-12-08 09:02:16.558360+00:00 cycle 16601/24902 at 2022-09-05 01:01:00+00:00 decide=0 skip_open=1 bal=434.0 7559s
+2022-09-12 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1726.2, "lots": 0.01, "ticket": "SIM0000512"}
+2022-09-13 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1705.15, "lots": 0.01, "ticket": "SIM0000513"}
+2026-12-08 09:02:45.532613+00:00 cycle 16651/24902 at 2022-09-13 17:01:00+00:00 decide=1 skip_open=0 bal=400.2 7588s
+2026-12-08 09:02:52.931422+00:00 cycle 16701/24902 at 2022-09-22 01:16:00+00:00 decide=1 skip_open=0 bal=433.31 7596s
+2022-09-23 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1668.77, "lots": 0.01, "ticket": "SIM0000514"}
+2022-09-26 13:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1646.44, "lots": 0.01, "ticket": "SIM0000515"}
+2022-10-03 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1664.5, "lots": 0.01, "ticket": "SIM0000516"}
+2026-12-08 09:03:20.680537+00:00 cycle 16751/24902 at 2022-10-03 05:16:00+00:00 decide=0 skip_open=1 bal=449.06 7623s
+2022-10-05 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1723.33, "lots": 0.01, "ticket": "SIM0000517"}
+2022-10-06 08:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1724.7, "lots": 0.01, "ticket": "SIM0000518"}
+2022-10-06 13:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1714.21, "lots": 0.01, "ticket": "SIM0000519"}
+2022-10-11 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1680.83, "lots": 0.01, "ticket": "SIM0000520"}
+2026-12-08 09:03:53.328292+00:00 cycle 16801/24902 at 2022-10-12 09:01:00+00:00 decide=0 skip_open=1 bal=522.46 7656s
+2026-12-08 09:03:59.756081+00:00 cycle 16851/24902 at 2022-10-21 13:01:00+00:00 decide=0 skip_open=1 bal=522.46 7662s
+2022-10-26 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1656.18, "lots": 0.01, "ticket": "SIM0000521"}
+2026-12-08 09:04:13.476331+00:00 cycle 16901/24902 at 2022-10-31 10:01:00+00:00 decide=0 skip_open=1 bal=548.44 7676s
+2022-11-07 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1679.25, "lots": 0.01, "ticket": "SIM0000522"}
+2026-12-08 09:05:53.727016+00:00 cycle 16951/24902 at 2022-11-08 10:16:00+00:00 decide=0 skip_open=1 bal=524.27 7776s
+2022-11-08 16:31:00+00:00 BUY {"ok": true, "status": "filled", "price": 1714.82, "lots": 0.01, "ticket": "SIM0000523"}
+2022-11-09 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1710.65, "lots": 0.01, "ticket": "SIM0000524"}
+2022-11-16 19:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1772.63, "lots": 0.01, "ticket": "SIM0000525"}
+2026-12-08 09:07:20.284881+00:00 cycle 17001/24902 at 2022-11-17 14:01:00+00:00 decide=0 skip_open=1 bal=591.32 7863s
+2022-11-21 02:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1745.54, "lots": 0.01, "ticket": "SIM0000526"}
+2026-12-08 09:07:36.179037+00:00 cycle 17051/24902 at 2022-11-29 02:01:00+00:00 decide=0 skip_open=1 bal=615.36 7879s
+2022-12-01 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1801.87, "lots": 0.01, "ticket": "SIM0000527"}
+2022-12-02 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1796.43, "lots": 0.01, "ticket": "SIM0000528"}
+2022-12-06 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1778.4, "lots": 0.01, "ticket": "SIM0000529"}
+2026-12-08 09:08:17.806189+00:00 cycle 17101/24902 at 2022-12-07 02:01:00+00:00 decide=0 skip_open=1 bal=551.46 7920s
+2022-12-14 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1810.66, "lots": 0.01, "ticket": "SIM0000530"}
+2022-12-15 14:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1775.8, "lots": 0.01, "ticket": "SIM0000531"}
+2026-12-08 09:08:36.866811+00:00 cycle 17151/24902 at 2022-12-15 18:16:00+00:00 decide=0 skip_open=1 bal=561.79 7940s
+2022-12-20 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1818.4, "lots": 0.01, "ticket": "SIM0000532"}
+2022-12-27 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1804.76, "lots": 0.01, "ticket": "SIM0000533"}
+2026-12-08 09:09:12.455919+00:00 cycle 17201/24902 at 2022-12-27 06:01:00+00:00 decide=0 skip_open=1 bal=515.33 7975s
+2026-12-08 09:09:17.433051+00:00 cycle 17251/24902 at 2023-01-06 02:01:00+00:00 decide=0 skip_open=1 bal=515.33 7980s
+2023-01-10 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1876.91, "lots": 0.01, "ticket": "SIM0000534"}
+2023-01-13 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1917.24, "lots": 0.01, "ticket": "SIM0000535"}
+2026-12-08 09:09:30.119435+00:00 cycle 17301/24902 at 2023-01-16 14:01:00+00:00 decide=0 skip_open=1 bal=617.43 7993s
+2023-01-18 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1914.49, "lots": 0.01, "ticket": "SIM0000536"}
+2026-12-08 09:09:38.444956+00:00 cycle 17351/24902 at 2023-01-25 06:01:00+00:00 decide=0 skip_open=1 bal=597.37 8001s
+2023-02-01 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1927.4, "lots": 0.01, "ticket": "SIM0000537"}
+2026-12-08 09:09:45.424765+00:00 cycle 17401/24902 at 2023-02-02 06:01:00+00:00 decide=0 skip_open=1 bal=608.21 8008s
+2023-02-07 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1882.17, "lots": 0.01, "ticket": "SIM0000538"}
+2026-12-08 09:10:36.926176+00:00 cycle 17451/24902 at 2023-02-10 14:01:00+00:00 decide=0 skip_open=1 bal=589.65 8060s
+2026-12-08 09:10:44.245831+00:00 cycle 17501/24902 at 2023-02-17 18:16:00+00:00 decide=0 skip_open=1 bal=589.65 8067s
+2023-02-23 10:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1825.75, "lots": 0.01, "ticket": "SIM0000539"}
+2026-12-08 09:11:11.151509+00:00 cycle 17551/24902 at 2023-02-27 18:16:00+00:00 decide=0 skip_open=1 bal=633.56 8094s
+2023-03-07 14:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1834.75, "lots": 0.01, "ticket": "SIM0000540"}
+2023-03-08 21:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1813.91, "lots": 0.01, "ticket": "SIM0000541"}
+2026-12-08 09:11:38.788667+00:00 cycle 17601/24902 at 2023-03-09 10:01:00+00:00 decide=0 skip_open=1 bal=635.71 8121s
+2023-03-13 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1898.29, "lots": 0.01, "ticket": "SIM0000542"}
+2026-12-08 09:12:37.520473+00:00 cycle 17651/24902 at 2023-03-20 14:16:00+00:00 decide=1 skip_open=0 bal=691.99 8180s
+2023-03-21 14:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1951.17, "lots": 0.01, "ticket": "SIM0000543"}
+2023-03-23 22:02:00+00:00 BUY {"ok": true, "status": "filled", "price": 1993.93, "lots": 0.01, "ticket": "SIM0000544"}
+2023-03-28 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1950.39, "lots": 0.01, "ticket": "SIM0000545"}
+2026-12-08 09:13:06.856011+00:00 cycle 17701/24902 at 2023-03-28 17:16:00+00:00 decide=0 skip_open=1 bal=611.58 8210s
+2023-03-31 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1980.36, "lots": 0.01, "ticket": "SIM0000546"}
+2023-04-03 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1952.3, "lots": 0.01, "ticket": "SIM0000547"}
+2023-04-06 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 2013.51, "lots": 0.01, "ticket": "SIM0000548"}
+2026-12-08 09:13:54.032589+00:00 cycle 17751/24902 at 2023-04-10 01:16:00+00:00 decide=0 skip_open=1 bal=530.16 8257s
+2023-04-14 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 2035.24, "lots": 0.01, "ticket": "SIM0000549"}
+2023-04-17 13:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 2000.03, "lots": 0.01, "ticket": "SIM0000550"}
+2026-12-08 09:14:23.204344+00:00 cycle 17801/24902 at 2023-04-18 05:16:00+00:00 decide=0 skip_open=1 bal=546.49 8286s
+2026-12-08 09:14:27.236796+00:00 cycle 17851/24902 at 2023-04-25 09:16:00+00:00 decide=0 skip_open=1 bal=546.49 8290s
+2023-05-01 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1977.72, "lots": 0.01, "ticket": "SIM0000551"}
+2026-12-08 09:15:31.489437+00:00 cycle 17901/24902 at 2023-05-03 23:16:00+00:00 decide=1 skip_open=0 bal=538.95 8354s
+2023-05-05 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2016.89, "lots": 0.01, "ticket": "SIM0000552"}
+2026-12-08 09:15:57.071010+00:00 cycle 17951/24902 at 2023-05-11 13:16:00+00:00 decide=0 skip_open=1 bal=538.95 8380s
+2023-05-19 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1964.69, "lots": 0.01, "ticket": "SIM0000553"}
+2026-12-08 09:16:36.644903+00:00 cycle 18001/24902 at 2023-05-22 03:16:00+00:00 decide=1 skip_open=0 bal=497.38 8419s
+2023-05-22 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1981.4, "lots": 0.01, "ticket": "SIM0000554"}
+2023-05-23 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1963.31, "lots": 0.01, "ticket": "SIM0000555"}
+2026-12-08 09:16:44.879762+00:00 cycle 18051/24902 at 2023-05-30 13:16:00+00:00 decide=0 skip_open=1 bal=479.41 8428s
+2023-06-01 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1969.22, "lots": 0.01, "ticket": "SIM0000556"}
+2023-06-05 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1941.99, "lots": 0.01, "ticket": "SIM0000557"}
+2023-06-07 13:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1959.18, "lots": 0.01, "ticket": "SIM0000558"}
+2026-12-08 09:17:42.791469+00:00 cycle 18101/24902 at 2023-06-08 14:01:00+00:00 decide=0 skip_open=1 bal=443.96 8485s
+2026-12-08 09:17:58.394015+00:00 cycle 18151/24902 at 2023-06-20 01:01:00+00:00 decide=1 skip_open=0 bal=443.95 8501s
+2023-06-21 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1936.75, "lots": 0.01, "ticket": "SIM0000559"}
+2026-12-08 09:18:18.387451+00:00 cycle 18201/24902 at 2023-06-29 09:01:00+00:00 decide=0 skip_open=1 bal=443.95 8521s
+2023-06-30 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1902.1, "lots": 0.01, "ticket": "SIM0000560"}
+2023-07-03 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1916.89, "lots": 0.01, "ticket": "SIM0000561"}
+2023-07-04 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1924.45, "lots": 0.01, "ticket": "SIM0000562"}
+2023-07-07 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1915.3, "lots": 0.01, "ticket": "SIM0000563"}
+2026-12-08 09:19:05.572120+00:00 cycle 18251/24902 at 2023-07-07 09:01:00+00:00 decide=1 skip_open=0 bal=439.34 8568s
+2023-07-10 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1924.78, "lots": 0.01, "ticket": "SIM0000564"}
+2026-12-08 09:19:25.602702+00:00 cycle 18301/24902 at 2023-07-18 13:16:00+00:00 decide=1 skip_open=0 bal=466.37 8588s
+2023-07-18 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1977.65, "lots": 0.01, "ticket": "SIM0000565"}
+2023-07-24 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1959.63, "lots": 0.01, "ticket": "SIM0000566"}
+2026-12-08 09:19:46.426289+00:00 cycle 18351/24902 at 2023-07-26 17:16:00+00:00 decide=0 skip_open=1 bal=445.66 8609s
+2026-12-08 09:21:27.515738+00:00 cycle 18401/24902 at 2023-08-07 05:01:00+00:00 decide=1 skip_open=0 bal=427.49 8710s
+2023-08-07 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1934.42, "lots": 0.01, "ticket": "SIM0000567"}
+2023-08-16 12:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1903.19, "lots": 0.01, "ticket": "SIM0000568"}
+2026-12-08 09:21:43.542129+00:00 cycle 18451/24902 at 2023-08-17 13:01:00+00:00 decide=0 skip_open=1 bal=459.8 8726s
+2023-08-21 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1892.65, "lots": 0.01, "ticket": "SIM0000569"}
+2023-08-24 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1918.31, "lots": 0.01, "ticket": "SIM0000570"}
+2023-08-28 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1920.65, "lots": 0.01, "ticket": "SIM0000571"}
+2026-12-08 09:22:23.810477+00:00 cycle 18501/24902 at 2023-08-29 11:01:00+00:00 decide=0 skip_open=1 bal=445.97 8766s
+2023-09-04 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1941.34, "lots": 0.01, "ticket": "SIM0000572"}
+2023-09-07 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1918.02, "lots": 0.01, "ticket": "SIM0000573"}
+2026-12-08 09:22:50.732741+00:00 cycle 18551/24902 at 2023-09-07 17:01:00+00:00 decide=1 skip_open=0 bal=460.63 8793s
+2026-12-08 09:22:54.549267+00:00 cycle 18601/24902 at 2023-09-15 07:01:00+00:00 decide=0 skip_open=1 bal=460.63 8797s
+2023-09-19 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1930.94, "lots": 0.01, "ticket": "SIM0000574"}
+2023-09-21 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1924.54, "lots": 0.01, "ticket": "SIM0000575"}
+2026-12-08 09:23:23.303886+00:00 cycle 18651/24902 at 2023-09-25 17:16:00+00:00 decide=0 skip_open=1 bal=437.46 8826s
+2023-09-27 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1876.02, "lots": 0.01, "ticket": "SIM0000576"}
+2023-10-04 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1823.55, "lots": 0.01, "ticket": "SIM0000577"}
+2026-12-08 09:23:38.174069+00:00 cycle 18701/24902 at 2023-10-06 13:16:00+00:00 decide=0 skip_open=1 bal=521.88 8841s
+2023-10-10 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1858.32, "lots": 0.01, "ticket": "SIM0000578"}
+2023-10-12 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1880.59, "lots": 0.01, "ticket": "SIM0000579"}
+2023-10-17 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1919.84, "lots": 0.01, "ticket": "SIM0000580"}
+2026-12-08 09:24:02.370503+00:00 cycle 18751/24902 at 2023-10-17 09:16:00+00:00 decide=0 skip_open=1 bal=577.63 8865s
+2023-10-24 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1976.43, "lots": 0.01, "ticket": "SIM0000581"}
+2023-10-24 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1974.37, "lots": 0.01, "ticket": "SIM0000582"}
+2026-12-08 09:24:36.757794+00:00 cycle 18801/24902 at 2023-10-27 03:16:00+00:00 decide=0 skip_open=1 bal=582.97 8899s
+2026-12-08 09:24:41.183945+00:00 cycle 18851/24902 at 2023-11-03 10:16:00+00:00 decide=0 skip_open=1 bal=582.97 8904s
+2023-11-09 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1962.28, "lots": 0.01, "ticket": "SIM0000583"}
+2023-11-10 14:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1945.5, "lots": 0.01, "ticket": "SIM0000584"}
+2023-11-15 06:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 1967.15, "lots": 0.01, "ticket": "SIM0000585"}
+2026-12-08 09:25:34.166898+00:00 cycle 18901/24902 at 2023-11-15 06:16:00+00:00 decide=0 skip_open=1 bal=540.3 8957s
+2026-12-08 09:25:39.213363+00:00 cycle 18951/24902 at 2023-11-24 14:16:00+00:00 decide=0 skip_open=1 bal=540.3 8962s
+2023-11-27 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2009.91, "lots": 0.01, "ticket": "SIM0000586"}
+2023-11-30 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2037.93, "lots": 0.01, "ticket": "SIM0000587"}
+2023-12-04 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2057.35, "lots": 0.01, "ticket": "SIM0000588"}
+2026-12-08 09:26:35.668360+00:00 cycle 19001/24902 at 2023-12-04 18:01:00+00:00 decide=1 skip_open=0 bal=609.01 9018s
+2023-12-05 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 2017.34, "lots": 0.01, "ticket": "SIM0000589"}
+2026-12-08 09:26:52.025248+00:00 cycle 19051/24902 at 2023-12-15 14:01:00+00:00 decide=0 skip_open=1 bal=609.01 9035s
+2023-12-18 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2019.85, "lots": 0.01, "ticket": "SIM0000590"}
+2023-12-22 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2068.05, "lots": 0.01, "ticket": "SIM0000591"}
+2023-12-26 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2064.15, "lots": 0.01, "ticket": "SIM0000592"}
+2026-12-08 09:27:05.096938+00:00 cycle 19101/24902 at 2023-12-27 06:01:00+00:00 decide=0 skip_open=1 bal=627.4 9048s
+2024-01-05 00:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2044.19, "lots": 0.01, "ticket": "SIM0000593"}
+2026-12-08 09:27:27.546607+00:00 cycle 19151/24902 at 2024-01-05 10:16:00+00:00 decide=0 skip_open=1 bal=606.77 9070s
+2024-01-08 06:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 2030.69, "lots": 0.01, "ticket": "SIM0000594"}
+2024-01-15 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2054.81, "lots": 0.01, "ticket": "SIM0000595"}
+2026-12-08 09:27:53.812994+00:00 cycle 19201/24902 at 2024-01-16 01:16:00+00:00 decide=0 skip_open=1 bal=577.12 9096s
+2024-01-17 02:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 2029.95, "lots": 0.01, "ticket": "SIM0000596"}
+2026-12-08 09:28:04.104503+00:00 cycle 19251/24902 at 2024-01-24 07:01:00+00:00 decide=0 skip_open=1 bal=559.24 9107s
+2024-01-30 06:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2032.78, "lots": 0.01, "ticket": "SIM0000597"}
+2026-12-08 09:28:17.526500+00:00 cycle 19301/24902 at 2024-01-31 14:16:00+00:00 decide=0 skip_open=1 bal=560.08 9120s
+2026-12-08 09:28:21.861193+00:00 cycle 19351/24902 at 2024-02-08 10:16:00+00:00 decide=0 skip_open=1 bal=560.08 9125s
+2024-02-14 14:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 1989.48, "lots": 0.01, "ticket": "SIM0000598"}
+2024-02-15 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 2003.93, "lots": 0.01, "ticket": "SIM0000599"}
+2024-02-19 06:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2020.7, "lots": 0.01, "ticket": "SIM0000600"}
+2026-12-08 09:29:01.434880+00:00 cycle 19401/24902 at 2024-02-19 14:01:00+00:00 decide=0 skip_open=1 bal=523.63 9164s
+2026-12-08 09:29:06.916546+00:00 cycle 19451/24902 at 2024-02-29 02:01:00+00:00 decide=0 skip_open=1 bal=523.63 9170s
+2024-03-04 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2116.37, "lots": 0.01, "ticket": "SIM0000601"}
+2024-03-08 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2184.42, "lots": 0.01, "ticket": "SIM0000602"}
+2026-12-08 09:29:29.853161+00:00 cycle 19501/24902 at 2024-03-11 02:16:00+00:00 decide=0 skip_open=1 bal=634.52 9193s
+2024-03-13 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2158.71, "lots": 0.01, "ticket": "SIM0000603"}
+2026-12-08 09:29:38.707142+00:00 cycle 19551/24902 at 2024-03-18 10:16:00+00:00 decide=0 skip_open=1 bal=602.3 9201s
+2024-03-21 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2182.0, "lots": 0.01, "ticket": "SIM0000604"}
+2026-12-08 09:29:49.705154+00:00 cycle 19601/24902 at 2024-03-25 14:16:00+00:00 decide=0 skip_open=1 bal=661.34 9212s
+2026-12-08 09:29:55.068600+00:00 cycle 19651/24902 at 2024-04-03 13:16:00+00:00 decide=0 skip_open=1 bal=661.34 9218s
+2024-04-03 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2293.27, "lots": 0.01, "ticket": "SIM0000605"}
+2026-12-08 09:30:01.207593+00:00 cycle 19701/24902 at 2024-04-11 18:16:00+00:00 decide=0 skip_open=1 bal=772.96 9224s
+2024-04-15 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2355.22, "lots": 0.01, "ticket": "SIM0000606"}
+2026-12-08 09:30:27.488786+00:00 cycle 19751/24902 at 2024-04-19 01:16:00+00:00 decide=0 skip_open=1 bal=859.88 9250s
+2024-04-24 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 2320.29, "lots": 0.01, "ticket": "SIM0000607"}
+2026-12-08 09:30:52.075354+00:00 cycle 19801/24902 at 2024-04-29 13:01:00+00:00 decide=1 skip_open=0 bal=784.24 9275s
+2024-04-30 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 2295.64, "lots": 0.01, "ticket": "SIM0000608"}
+2024-05-06 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2325.65, "lots": 0.01, "ticket": "SIM0000609"}
+2026-12-08 09:31:16.770406+00:00 cycle 19851/24902 at 2024-05-08 01:01:00+00:00 decide=0 skip_open=1 bal=747.38 9299s
+2026-12-08 09:31:25.974759+00:00 cycle 19901/24902 at 2024-05-17 17:16:00+00:00 decide=1 skip_open=0 bal=832.24 9309s
+2024-05-20 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2426.57, "lots": 0.01, "ticket": "SIM0000610"}
+2024-05-23 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 2372.7, "lots": 0.01, "ticket": "SIM0000611"}
+2026-12-08 09:31:45.549071+00:00 cycle 19951/24902 at 2024-05-28 17:16:00+00:00 decide=0 skip_open=1 bal=801.87 9328s
+2024-06-04 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 2324.61, "lots": 0.01, "ticket": "SIM0000612"}
+2026-12-08 09:31:59.793582+00:00 cycle 20001/24902 at 2024-06-05 15:01:00+00:00 decide=0 skip_open=1 bal=823.3 9342s
+2024-06-07 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 2311.43, "lots": 0.01, "ticket": "SIM0000613"}
+2026-12-08 09:32:50.160134+00:00 cycle 20051/24902 at 2024-06-14 10:16:00+00:00 decide=1 skip_open=0 bal=761.82 9393s
+2024-06-24 13:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 2327.41, "lots": 0.01, "ticket": "SIM0000614"}
+2026-12-08 09:34:04.061837+00:00 cycle 20101/24902 at 2024-06-25 13:16:00+00:00 decide=0 skip_open=1 bal=761.82 9467s
+2024-07-04 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2359.49, "lots": 0.01, "ticket": "SIM0000615"}
+2026-12-08 09:34:19.130676+00:00 cycle 20151/24902 at 2024-07-05 01:01:00+00:00 decide=0 skip_open=1 bal=741.12 9482s
+2024-07-09 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2362.38, "lots": 0.01, "ticket": "SIM0000616"}
+2024-07-12 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2415.79, "lots": 0.01, "ticket": "SIM0000617"}
+2026-12-08 09:34:43.900720+00:00 cycle 20201/24902 at 2024-07-15 14:16:00+00:00 decide=0 skip_open=1 bal=826.71 9507s
+2024-07-18 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2459.61, "lots": 0.01, "ticket": "SIM0000618"}
+2024-07-19 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 2398.7, "lots": 0.01, "ticket": "SIM0000619"}
+2026-12-08 09:35:04.723341+00:00 cycle 20251/24902 at 2024-07-24 17:16:00+00:00 decide=0 skip_open=1 bal=857.48 9527s
+2024-08-05 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 2422.38, "lots": 0.01, "ticket": "SIM0000620"}
+2026-12-08 09:35:52.717152+00:00 cycle 20301/24902 at 2024-08-05 01:16:00+00:00 decide=0 skip_open=1 bal=834.14 9575s
+2026-12-08 09:36:17.522498+00:00 cycle 20351/24902 at 2024-08-14 11:16:00+00:00 decide=1 skip_open=0 bal=780.62 9600s
+2024-08-15 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2456.01, "lots": 0.01, "ticket": "SIM0000621"}
+2026-12-08 09:36:29.641605+00:00 cycle 20401/24902 at 2024-08-23 09:16:00+00:00 decide=0 skip_open=1 bal=780.62 9612s
+2026-12-08 09:37:10.642536+00:00 cycle 20451/24902 at 2024-09-02 01:16:00+00:00 decide=1 skip_open=0 bal=840.03 9653s
+2024-09-02 13:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 2501.7, "lots": 0.01, "ticket": "SIM0000622"}
+2026-12-08 09:37:22.793422+00:00 cycle 20501/24902 at 2024-09-09 13:16:00+00:00 decide=0 skip_open=1 bal=840.03 9665s
+2024-09-16 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2586.23, "lots": 0.01, "ticket": "SIM0000623"}
+2024-09-18 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2574.61, "lots": 0.01, "ticket": "SIM0000624"}
+2024-09-19 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2564.63, "lots": 0.01, "ticket": "SIM0000625"}
+2026-12-08 09:37:53.498122+00:00 cycle 20551/24902 at 2024-09-19 17:01:00+00:00 decide=0 skip_open=1 bal=761.45 9696s
+2024-09-20 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2610.0, "lots": 0.01, "ticket": "SIM0000626"}
+2026-12-08 09:38:01.449985+00:00 cycle 20601/24902 at 2024-09-30 09:01:00+00:00 decide=0 skip_open=1 bal=808.09 9704s
+2024-10-01 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2639.91, "lots": 0.01, "ticket": "SIM0000627"}
+2026-12-08 09:38:09.150405+00:00 cycle 20651/24902 at 2024-10-08 03:01:00+00:00 decide=0 skip_open=1 bal=836.44 9712s
+2024-10-10 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 2618.74, "lots": 0.01, "ticket": "SIM0000628"}
+2024-10-11 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2660.85, "lots": 0.01, "ticket": "SIM0000629"}
+2026-12-08 09:38:40.865127+00:00 cycle 20701/24902 at 2024-10-17 11:01:00+00:00 decide=0 skip_open=1 bal=786.5 9744s
+2024-10-22 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2734.72, "lots": 0.01, "ticket": "SIM0000630"}
+2024-10-24 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2720.96, "lots": 0.01, "ticket": "SIM0000631"}
+2026-12-08 09:38:59.265094+00:00 cycle 20751/24902 at 2024-10-28 02:01:00+00:00 decide=0 skip_open=1 bal=837.19 9762s
+2024-10-31 10:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 2777.45, "lots": 0.01, "ticket": "SIM0000632"}
+2024-11-04 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2746.61, "lots": 0.01, "ticket": "SIM0000633"}
+2026-12-08 09:39:17.100784+00:00 cycle 20801/24902 at 2024-11-05 10:16:00+00:00 decide=0 skip_open=1 bal=948.97 9780s
+2024-11-06 14:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 2664.15, "lots": 0.01, "ticket": "SIM0000634"}
+2024-11-08 06:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 2695.4, "lots": 0.01, "ticket": "SIM0000635"}
+2026-12-08 09:39:50.832403+00:00 cycle 20851/24902 at 2024-11-13 21:01:00+00:00 decide=1 skip_open=0 bal=951.09 9814s
+2024-11-15 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 2562.2, "lots": 0.01, "ticket": "SIM0000636"}
+2024-11-19 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2630.9, "lots": 0.01, "ticket": "SIM0000637"}
+2024-11-22 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2707.96, "lots": 0.01, "ticket": "SIM0000638"}
+2024-11-25 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2676.29, "lots": 0.01, "ticket": "SIM0000639"}
+2026-12-08 09:40:46.172190+00:00 cycle 20901/24902 at 2024-11-25 14:01:00+00:00 decide=1 skip_open=0 bal=964.79 9869s
+2024-11-26 06:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 2624.46, "lots": 0.01, "ticket": "SIM0000640"}
+2026-12-08 09:40:53.555898+00:00 cycle 20951/24902 at 2024-12-02 18:01:00+00:00 decide=0 skip_open=1 bal=926.58 9876s
+2026-12-08 09:41:17.231435+00:00 cycle 21001/24902 at 2024-12-09 10:01:00+00:00 decide=1 skip_open=0 bal=902.36 9900s
+2024-12-12 14:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 2697.12, "lots": 0.01, "ticket": "SIM0000641"}
+2024-12-18 06:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 2647.53, "lots": 0.01, "ticket": "SIM0000642"}
+2026-12-08 09:41:52.655430+00:00 cycle 21051/24902 at 2024-12-18 06:16:00+00:00 decide=0 skip_open=1 bal=965.78 9935s
+2026-12-08 09:42:05.884425+00:00 cycle 21101/24902 at 2024-12-30 10:01:00+00:00 decide=1 skip_open=0 bal=991.72 9949s
+2024-12-31 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2615.14, "lots": 0.01, "ticket": "SIM0000643"}
+2025-01-03 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2642.28, "lots": 0.01, "ticket": "SIM0000644"}
+2025-01-07 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2662.11, "lots": 0.01, "ticket": "SIM0000645"}
+2026-12-08 09:42:37.170445+00:00 cycle 21151/24902 at 2025-01-08 14:01:00+00:00 decide=0 skip_open=1 bal=1011.21 9980s
+2025-01-20 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2694.66, "lots": 0.01, "ticket": "SIM0000646"}
+2026-12-08 09:42:44.642385+00:00 cycle 21201/24902 at 2025-01-20 04:01:00+00:00 decide=0 skip_open=1 bal=1050.91 9987s
+2025-01-23 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2757.99, "lots": 0.01, "ticket": "SIM0000647"}
+2025-01-28 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2749.72, "lots": 0.01, "ticket": "SIM0000648"}
+2026-12-08 09:43:06.391198+00:00 cycle 21251/24902 at 2025-01-28 18:01:00+00:00 decide=0 skip_open=1 bal=1087.86 10009s
+2025-02-03 06:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2783.55, "lots": 0.01, "ticket": "SIM0000649"}
+2026-12-08 09:43:40.311597+00:00 cycle 21301/24902 at 2025-02-06 10:01:00+00:00 decide=1 skip_open=0 bal=1196.62 10043s
+2025-02-06 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2852.02, "lots": 0.01, "ticket": "SIM0000650"}
+2026-12-08 09:43:50.570036+00:00 cycle 21351/24902 at 2025-02-14 18:01:00+00:00 decide=0 skip_open=1 bal=1196.62 10053s
+2025-02-20 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2939.68, "lots": 0.01, "ticket": "SIM0000651"}
+2026-12-08 09:43:57.930116+00:00 cycle 21401/24902 at 2025-02-24 14:01:00+00:00 decide=0 skip_open=1 bal=1282.22 10061s
+2025-02-26 21:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2916.94, "lots": 0.01, "ticket": "SIM0000652"}
+2025-02-27 15:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 2873.22, "lots": 0.01, "ticket": "SIM0000653"}
+2025-03-03 14:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 2871.37, "lots": 0.01, "ticket": "SIM0000654"}
+2026-12-08 09:44:41.352684+00:00 cycle 21451/24902 at 2025-03-04 06:16:00+00:00 decide=0 skip_open=1 bal=1250.02 10104s
+2025-03-04 14:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2922.83, "lots": 0.01, "ticket": "SIM0000655"}
+2026-12-08 09:44:49.939066+00:00 cycle 21501/24902 at 2025-03-11 14:16:00+00:00 decide=0 skip_open=1 bal=1210.74 10113s
+2025-03-17 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 2996.35, "lots": 0.01, "ticket": "SIM0000656"}
+2026-12-08 09:45:03.357666+00:00 cycle 21551/24902 at 2025-03-21 10:16:00+00:00 decide=0 skip_open=1 bal=1270.93 10126s
+2025-03-28 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 3079.04, "lots": 0.01, "ticket": "SIM0000657"}
+2026-12-08 09:45:23.670874+00:00 cycle 21601/24902 at 2025-03-31 05:16:00+00:00 decide=0 skip_open=1 bal=1341.1 10146s
+2025-04-03 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 3128.7, "lots": 0.01, "ticket": "SIM0000658"}
+2025-04-03 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 3106.86, "lots": 0.01, "ticket": "SIM0000659"}
+2025-04-04 17:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 3031.62, "lots": 0.01, "ticket": "SIM0000660"}
+2026-12-08 09:45:46.816308+00:00 cycle 21651/24902 at 2025-04-08 17:16:00+00:00 decide=0 skip_open=1 bal=1309.48 10170s
+2025-04-10 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 3097.82, "lots": 0.01, "ticket": "SIM0000661"}
+2025-04-16 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 3306.07, "lots": 0.01, "ticket": "SIM0000662"}
+2026-12-08 09:45:57.383560+00:00 cycle 21701/24902 at 2025-04-16 17:16:00+00:00 decide=0 skip_open=1 bal=1455.8 10180s
+2025-04-22 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 3394.56, "lots": 0.01, "ticket": "SIM0000663"}
+2025-04-24 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 3338.94, "lots": 0.01, "ticket": "SIM0000664"}
+2026-12-08 09:46:14.861650+00:00 cycle 21751/24902 at 2025-04-28 09:16:00+00:00 decide=0 skip_open=1 bal=1525.35 10198s
+2025-05-02 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 3258.56, "lots": 0.01, "ticket": "SIM0000665"}
+2025-05-06 20:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 3422.05, "lots": 0.01, "ticket": "SIM0000666"}
+2026-12-08 09:46:48.734836+00:00 cycle 21801/24902 at 2025-05-07 20:01:00+00:00 decide=1 skip_open=0 bal=1367.19 10231s
+2025-05-08 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 3382.58, "lots": 0.01, "ticket": "SIM0000667"}
+2025-05-08 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 3339.49, "lots": 0.01, "ticket": "SIM0000668"}
+2026-12-08 09:47:03.596348+00:00 cycle 21851/24902 at 2025-05-15 13:01:00+00:00 decide=1 skip_open=0 bal=1523.24 10246s
+2025-05-16 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 3218.53, "lots": 0.01, "ticket": "SIM0000669"}
+2025-05-20 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 3278.97, "lots": 0.01, "ticket": "SIM0000670"}
+2026-12-08 09:47:17.796895+00:00 cycle 21901/24902 at 2025-05-26 09:01:00+00:00 decide=0 skip_open=1 bal=1464.71 10260s
+2026-12-08 09:47:30.728615+00:00 cycle 21951/24902 at 2025-06-02 06:01:00+00:00 decide=1 skip_open=0 bal=1495.38 10273s
+2025-06-04 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 3363.2, "lots": 0.01, "ticket": "SIM0000671"}
+2025-06-10 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 3315.7, "lots": 0.01, "ticket": "SIM0000672"}
+2026-12-08 09:48:14.621629+00:00 cycle 22001/24902 at 2025-06-10 09:16:00+00:00 decide=0 skip_open=1 bal=1457.28 10317s
+2025-06-12 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 3389.21, "lots": 0.01, "ticket": "SIM0000673"}
+2026-12-08 09:48:29.657407+00:00 cycle 22051/24902 at 2025-06-19 01:16:00+00:00 decide=0 skip_open=1 bal=1404.35 10332s
+2025-06-24 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 3328.04, "lots": 0.01, "ticket": "SIM0000674"}
+2026-12-08 09:48:36.717541+00:00 cycle 22101/24902 at 2025-06-27 05:16:00+00:00 decide=0 skip_open=1 bal=1343.61 10339s
+2025-07-07 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 3309.69, "lots": 0.01, "ticket": "SIM0000675"}
+2026-12-08 09:48:52.400625+00:00 cycle 22151/24902 at 2025-07-08 15:16:00+00:00 decide=0 skip_open=1 bal=1333.38 10355s
+2025-07-15 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 3347.68, "lots": 0.01, "ticket": "SIM0000676"}
+2026-12-08 09:49:17.935226+00:00 cycle 22201/24902 at 2025-07-17 13:16:00+00:00 decide=1 skip_open=0 bal=1256.37 10381s
+2025-07-21 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 3385.9, "lots": 0.01, "ticket": "SIM0000677"}
+2025-07-24 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 3392.33, "lots": 0.01, "ticket": "SIM0000678"}
+2025-07-25 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 3361.19, "lots": 0.01, "ticket": "SIM0000679"}
+2026-12-08 09:50:18.415551+00:00 cycle 22251/24902 at 2025-07-29 09:16:00+00:00 decide=0 skip_open=1 bal=1230.61 10441s
+2025-07-31 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 3287.6, "lots": 0.01, "ticket": "SIM0000680"}
+2025-08-01 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 3348.61, "lots": 0.01, "ticket": "SIM0000681"}
+2026-12-08 09:50:33.324709+00:00 cycle 22301/24902 at 2025-08-06 01:16:00+00:00 decide=0 skip_open=1 bal=1288.63 10456s
+2026-12-08 09:50:41.990741+00:00 cycle 22351/24902 at 2025-08-15 20:16:00+00:00 decide=0 skip_open=1 bal=1288.63 10465s
+2025-08-26 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 3383.33, "lots": 0.01, "ticket": "SIM0000682"}
+2026-12-08 09:51:51.625884+00:00 cycle 22401/24902 at 2025-08-27 13:01:00+00:00 decide=0 skip_open=1 bal=1272.19 10534s
+2025-08-29 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 3448.8, "lots": 0.01, "ticket": "SIM0000683"}
+2025-09-04 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 3531.96, "lots": 0.01, "ticket": "SIM0000684"}
+2026-12-08 09:52:20.478282+00:00 cycle 22451/24902 at 2025-09-05 17:01:00+00:00 decide=1 skip_open=0 bal=1376.4 10563s
+2025-09-08 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 3593.57, "lots": 0.01, "ticket": "SIM0000685"}
+2026-12-08 09:52:30.728835+00:00 cycle 22501/24902 at 2025-09-18 09:01:00+00:00 decide=0 skip_open=1 bal=1376.4 10573s
+2025-09-22 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 3691.34, "lots": 0.01, "ticket": "SIM0000686"}
+2026-12-08 09:52:36.599847+00:00 cycle 22551/24902 at 2025-09-26 09:16:00+00:00 decide=0 skip_open=1 bal=1466.25 10579s
+2025-09-30 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 3819.66, "lots": 0.01, "ticket": "SIM0000687"}
+2026-12-08 09:52:49.670857+00:00 cycle 22601/24902 at 2025-10-07 17:16:00+00:00 decide=0 skip_open=1 bal=1574.69 10592s
+2025-10-10 01:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 3989.84, "lots": 0.01, "ticket": "SIM0000688"}
+2025-10-14 17:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 4138.46, "lots": 0.01, "ticket": "SIM0000689"}
+2025-10-20 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 4266.02, "lots": 0.01, "ticket": "SIM0000690"}
+2026-12-08 09:53:14.973017+00:00 cycle 22651/24902 at 2025-10-20 12:16:00+00:00 decide=0 skip_open=1 bal=2166.13 10618s
+2025-10-22 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 4065.6, "lots": 0.01, "ticket": "SIM0000691"}
+2026-12-08 09:53:22.571950+00:00 cycle 22701/24902 at 2025-10-28 14:16:00+00:00 decide=0 skip_open=1 bal=2047.28 10625s
+2025-11-03 02:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 3996.82, "lots": 0.01, "ticket": "SIM0000692"}
+2026-12-08 09:53:27.120908+00:00 cycle 22751/24902 at 2025-11-05 02:16:00+00:00 decide=0 skip_open=1 bal=2126.65 10630s
+2025-11-10 12:16:00+00:00 BUY {"ok": true, "status": "filled", "price": 4088.63, "lots": 0.01, "ticket": "SIM0000693"}
+2025-11-12 04:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 4111.79, "lots": 0.01, "ticket": "SIM0000694"}
+2025-11-12 16:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 4181.69, "lots": 0.01, "ticket": "SIM0000695"}
+2026-12-08 09:53:39.206386+00:00 cycle 22801/24902 at 2025-11-12 18:01:00+00:00 decide=0 skip_open=1 bal=2066.18 10642s
+2025-11-17 06:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 4060.99, "lots": 0.01, "ticket": "SIM0000696"}
+2026-12-08 09:53:52.394210+00:00 cycle 22851/24902 at 2025-11-21 07:01:00+00:00 decide=0 skip_open=1 bal=2033.42 10655s
+2025-11-27 06:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 4149.14, "lots": 0.01, "ticket": "SIM0000697"}
+2025-12-02 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 4218.41, "lots": 0.01, "ticket": "SIM0000698"}
+2026-12-08 09:54:12.767304+00:00 cycle 22901/24902 at 2025-12-02 10:01:00+00:00 decide=0 skip_open=1 bal=1879.07 10675s
+2026-12-08 09:54:15.465474+00:00 cycle 22951/24902 at 2025-12-10 02:01:00+00:00 decide=0 skip_open=1 bal=1879.07 10678s
+2025-12-16 03:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 4288.94, "lots": 0.01, "ticket": "SIM0000699"}
+2026-12-08 09:54:26.371922+00:00 cycle 23001/24902 at 2025-12-17 14:16:00+00:00 decide=1 skip_open=0 bal=1935.49 10689s
+2025-12-17 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 4345.29, "lots": 0.01, "ticket": "SIM0000700"}
+2025-12-24 01:16:00+00:00 BUY {"ok": true, "status": "filled", "price": 4512.9, "lots": 0.01, "ticket": "SIM0000701"}
+2025-12-24 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 4494.85, "lots": 0.01, "ticket": "SIM0000702"}
+2026-12-08 09:54:38.257967+00:00 cycle 23051/24902 at 2025-12-29 01:16:00+00:00 decide=0 skip_open=1 bal=2006.24 10701s
+2025-12-31 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 4367.15, "lots": 0.01, "ticket": "SIM0000703"}
+2026-01-02 04:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 4374.28, "lots": 0.01, "ticket": "SIM0000704"}
+2026-01-05 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 4402.55, "lots": 0.01, "ticket": "SIM0000705"}
+2026-12-08 09:55:08.647234+00:00 cycle 23101/24902 at 2026-01-08 06:01:00+00:00 decide=0 skip_open=1 bal=1829.07 10731s
+2026-01-13 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 4590.57, "lots": 0.01, "ticket": "SIM0000706"}
+2026-12-08 09:55:24.723687+00:00 cycle 23151/24902 at 2026-01-19 00:01:00+00:00 decide=0 skip_open=1 bal=2032.83 10747s
+2026-01-22 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 4824.63, "lots": 0.01, "ticket": "SIM0000707"}
+2026-01-27 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 5032.52, "lots": 0.01, "ticket": "SIM0000708"}
+2026-12-08 09:55:46.733927+00:00 cycle 23201/24902 at 2026-01-28 06:01:00+00:00 decide=1 skip_open=0 bal=2371.76 10769s
+2026-01-29 16:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 5191.23, "lots": 0.01, "ticket": "SIM0000709"}
+2026-02-02 02:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 4738.41, "lots": 0.01, "ticket": "SIM0000710"}
+2026-02-04 06:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 5077.67, "lots": 0.01, "ticket": "SIM0000711"}
+2026-02-06 06:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 4897.76, "lots": 0.01, "ticket": "SIM0000712"}
+2026-12-08 09:56:21.255584+00:00 cycle 23251/24902 at 2026-02-09 06:01:00+00:00 decide=0 skip_open=1 bal=1689.22 10804s
+2026-12-08 09:56:24.582546+00:00 cycle 23301/24902 at 2026-02-17 06:01:00+00:00 decide=0 skip_open=1 bal=1689.22 10807s
+2026-02-18 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 5000.19, "lots": 0.01, "ticket": "SIM0000713"}
+2026-02-24 14:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 5116.64, "lots": 0.01, "ticket": "SIM0000714"}
+2026-12-08 09:56:45.090069+00:00 cycle 23351/24902 at 2026-02-25 18:01:00+00:00 decide=1 skip_open=0 bal=1896.85 10828s
+2026-03-03 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 5088.84, "lots": 0.01, "ticket": "SIM0000715"}
+2026-12-08 09:57:37.006365+00:00 cycle 23401/24902 at 2026-03-05 15:16:00+00:00 decide=0 skip_open=1 bal=1896.85 10880s
+2026-03-11 02:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 5206.33, "lots": 0.01, "ticket": "SIM0000716"}
+2026-03-13 06:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 5104.47, "lots": 0.01, "ticket": "SIM0000717"}
+2026-12-08 09:57:54.490524+00:00 cycle 23451/24902 at 2026-03-13 18:16:00+00:00 decide=0 skip_open=1 bal=1615.13 10897s
+2026-03-23 18:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 4421.79, "lots": 0.01, "ticket": "SIM0000718"}
+2026-12-08 09:58:29.632472+00:00 cycle 23501/24902 at 2026-03-24 06:16:00+00:00 decide=0 skip_open=1 bal=1907.67 10932s
+2026-12-08 09:58:32.626931+00:00 cycle 23551/24902 at 2026-03-31 02:16:00+00:00 decide=0 skip_open=1 bal=1907.67 10935s
+2026-04-02 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 4621.38, "lots": 0.01, "ticket": "SIM0000719"}
+2026-12-08 09:59:24.640729+00:00 cycle 23601/24902 at 2026-04-10 01:16:00+00:00 decide=1 skip_open=0 bal=1542.78 10987s
+2026-04-13 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 4725.15, "lots": 0.01, "ticket": "SIM0000720"}
+2026-12-08 09:59:50.172210+00:00 cycle 23651/24902 at 2026-04-17 09:16:00+00:00 decide=0 skip_open=1 bal=1542.78 11013s
+2026-12-08 09:59:56.565290+00:00 cycle 23701/24902 at 2026-04-27 09:16:00+00:00 decide=0 skip_open=1 bal=1542.78 11019s
+2026-04-29 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 4594.38, "lots": 0.01, "ticket": "SIM0000721"}
+2026-12-08 10:00:14.316951+00:00 cycle 23751/24902 at 2026-05-05 09:16:00+00:00 decide=0 skip_open=1 bal=1448.13 11037s
+2026-05-06 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 4703.39, "lots": 0.01, "ticket": "SIM0000722"}
+2026-12-08 10:00:28.728407+00:00 cycle 23801/24902 at 2026-05-12 16:16:00+00:00 decide=0 skip_open=1 bal=1377.28 11051s
+2026-05-18 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 4551.29, "lots": 0.01, "ticket": "SIM0000723"}
+2026-12-08 10:00:41.520661+00:00 cycle 23851/24902 at 2026-05-21 17:16:00+00:00 decide=0 skip_open=1 bal=1271.51 11064s
+2026-12-08 10:00:46.683031+00:00 cycle 23901/24902 at 2026-05-29 17:01:00+00:00 decide=0 skip_open=1 bal=1271.51 11069s
+2026-06-02 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 4516.35, "lots": 0.01, "ticket": "SIM0000724"}
+2026-12-08 10:01:12.633014+00:00 cycle 23951/24902 at 2026-06-09 05:16:00+00:00 decide=1 skip_open=0 bal=1239.95 11095s
+2026-06-10 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 4214.45, "lots": 0.01, "ticket": "SIM0000725"}
+2026-06-15 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 4335.07, "lots": 0.01, "ticket": "SIM0000726"}
+2026-12-08 10:01:48.193953+00:00 cycle 24001/24902 at 2026-06-18 13:16:00+00:00 decide=0 skip_open=1 bal=1156.82 11131s
+2026-06-22 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 4181.6, "lots": 0.01, "ticket": "SIM0000727"}
+2026-12-08 10:02:00.679850+00:00 cycle 24051/24902 at 2026-06-29 10:16:00+00:00 decide=0 skip_open=1 bal=1018.44 11143s
+2026-07-06 13:16:00+00:00 BUY {"ok": true, "status": "filled", "price": 4140.2, "lots": 0.01, "ticket": "SIM0000728"}
+2026-07-08 13:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 4070.46, "lots": 0.01, "ticket": "SIM0000729"}
+2026-12-08 10:02:23.842011+00:00 cycle 24101/24902 at 2026-07-08 13:16:00+00:00 decide=0 skip_open=1 bal=956.92 11167s
+2026-12-08 10:02:28.697834+00:00 cycle 24151/24902 at 2026-07-17 13:16:00+00:00 decide=0 skip_open=1 bal=956.92 11171s
+2026-07-23 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 4093.26, "lots": 0.01, "ticket": "SIM0000730"}
+2026-07-28 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 4056.83, "lots": 0.01, "ticket": "SIM0000731"}
+2026-12-08 10:03:16.118052+00:00 cycle 24201/24902 at 2026-07-29 07:16:00+00:00 decide=0 skip_open=1 bal=929.2 11219s
+2026-12-08 10:04:15.415963+00:00 cycle 24251/24902 at 2026-08-05 05:16:00+00:00 decide=1 skip_open=0 bal=868.82 11278s
+2026-08-11 13:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 4396.99, "lots": 0.01, "ticket": "SIM0000732"}
+2026-12-08 10:05:02.572374+00:00 cycle 24301/24902 at 2026-08-17 01:01:00+00:00 decide=1 skip_open=0 bal=780.41 11325s
+2026-08-17 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 4391.47, "lots": 0.01, "ticket": "SIM0000733"}
+2026-12-08 10:05:16.541728+00:00 cycle 24351/24902 at 2026-08-26 05:01:00+00:00 decide=0 skip_open=1 bal=780.41 11339s
+2026-09-04 05:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 4474.0, "lots": 0.01, "ticket": "SIM0000734"}
+2026-09-07 05:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 4397.57, "lots": 0.01, "ticket": "SIM0000735"}
+2026-12-08 10:05:56.916654+00:00 cycle 24401/24902 at 2026-09-07 13:01:00+00:00 decide=0 skip_open=1 bal=721.66 11380s
+2026-12-08 10:05:59.787484+00:00 cycle 24451/24902 at 2026-09-14 13:01:00+00:00 decide=0 skip_open=1 bal=721.66 11382s
+2026-12-08 10:06:35.722450+00:00 cycle 24501/24902 at 2026-09-22 06:01:00+00:00 decide=1 skip_open=0 bal=741.84 11418s
+2026-09-25 09:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 4296.47, "lots": 0.01, "ticket": "SIM0000736"}
+2026-12-08 10:07:06.605157+00:00 cycle 24551/24902 at 2026-10-01 17:16:00+00:00 decide=0 skip_open=1 bal=741.84 11449s
+2026-12-08 10:07:13.754804+00:00 cycle 24601/24902 at 2026-10-09 05:16:00+00:00 decide=0 skip_open=1 bal=741.84 11456s
+2026-10-09 09:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 4186.42, "lots": 0.01, "ticket": "SIM0000737"}
+2026-12-08 10:08:09.760377+00:00 cycle 24651/24902 at 2026-10-19 13:16:00+00:00 decide=1 skip_open=0 bal=774.68 11512s
+2026-10-22 01:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 4113.99, "lots": 0.01, "ticket": "SIM0000738"}
+2026-12-08 10:08:43.667046+00:00 cycle 24701/24902 at 2026-10-27 22:03:00+00:00 decide=0 skip_open=1 bal=774.68 11546s
+2026-10-30 14:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 3917.52, "lots": 0.01, "ticket": "SIM0000739"}
+2026-11-04 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 4044.0, "lots": 0.01, "ticket": "SIM0000740"}
+2026-12-08 10:08:57.938638+00:00 cycle 24751/24902 at 2026-11-04 18:01:00+00:00 decide=0 skip_open=1 bal=825.28 11561s
+2026-11-06 10:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 4072.3, "lots": 0.01, "ticket": "SIM0000741"}
+2026-11-13 18:01:00+00:00 BUY {"ok": true, "status": "filled", "price": 3884.56, "lots": 0.01, "ticket": "SIM0000742"}
+2026-11-18 06:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 3785.32, "lots": 0.01, "ticket": "SIM0000743"}
+2026-12-08 10:09:24.154155+00:00 cycle 24801/24902 at 2026-11-18 18:01:00+00:00 decide=0 skip_open=1 bal=542.96 11587s
+2026-11-20 02:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 3557.44, "lots": 0.01, "ticket": "SIM0000744"}
+2026-11-24 06:01:00+00:00 SELL {"ok": true, "status": "filled", "price": 3631.16, "lots": 0.01, "ticket": "SIM0000745"}
+2026-12-08 10:09:37.603238+00:00 cycle 24851/24902 at 2026-11-27 08:01:00+00:00 decide=0 skip_open=1 bal=648.66 11600s
+2026-12-08 10:10:03.144729+00:00 cycle 24901/24902 at 2026-12-04 18:01:00+00:00 decide=1 skip_open=0 bal=536.3 11626s
+2026-12-08 10:10:04.673131+00:00 finished 11627s

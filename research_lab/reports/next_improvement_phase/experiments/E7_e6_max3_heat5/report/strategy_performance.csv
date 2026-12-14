@@ -1,0 +1,4 @@
+strategy,trades,wins,losses,win_rate,net_usd,gross_profit,gross_loss,profit_factor,avg_win,avg_loss,exp_usd,exp_r,max_dd_usd_closed
+ema_stack_pullback H4,26,8,18,0.3077,-67.31,180.5,-247.81,0.728,22.56,-13.77,-2.589,-0.007,121.25
+atr_breakout H4,29,12,17,0.4138,229.81,780.94,-551.13,1.417,65.08,-32.42,7.924,0.5765,234.73
+ema_pullback H4,77,34,43,0.4416,298.91,838.35,-539.44,1.554,24.66,-12.55,3.882,0.4458,137.56

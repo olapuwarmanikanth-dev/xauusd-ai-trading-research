@@ -1,0 +1,58 @@
+{
+ "n": 3277,
+ "overall": [
+  {
+   "label": "INVALID_THESIS",
+   "n": 140,
+   "mean_r": -0.96,
+   "sum_r": -134.397
+  },
+  {
+   "label": "NORMAL_VARIANCE",
+   "n": 1399,
+   "mean_r": -1.004,
+   "sum_r": -1404.224
+  },
+  {
+   "label": "POOR_ENTRY",
+   "n": 14,
+   "mean_r": -1.008,
+   "sum_r": -14.112
+  },
+  {
+   "label": "STOP_TARGET_EFFECT",
+   "n": 476,
+   "mean_r": -0.926,
+   "sum_r": -440.809
+  },
+  {
+   "label": "WIN",
+   "n": 1248,
+   "mean_r": 2.295,
+   "sum_r": 2864.495
+  }
+ ],
+ "by_strategy": {
+  "atr_breakout H4": {
+   "INVALID_THESIS": 40,
+   "NORMAL_VARIANCE": 81,
+   "POOR_ENTRY": 0,
+   "STOP_TARGET_EFFECT": 36,
+   "WIN": 103
+  },
+  "ema_pullback H4": {
+   "INVALID_THESIS": 99,
+   "NORMAL_VARIANCE": 1000,
+   "POOR_ENTRY": 10,
+   "STOP_TARGET_EFFECT": 340,
+   "WIN": 826
+  },
+  "ema_stack_pullback H4": {
+   "INVALID_THESIS": 1,
+   "NORMAL_VARIANCE": 318,
+   "POOR_ENTRY": 4,
+   "STOP_TARGET_EFFECT": 100,
+   "WIN": 319
+  }
+ }
+}

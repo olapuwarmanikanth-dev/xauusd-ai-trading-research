@@ -1,0 +1,4 @@
+- 2026-12-09 16:10:01.632014+00:00 BLOCKED new entries: data: last M1 bar 48 min old while the market is open
+- 2026-12-09 20:10:02.103825+00:00 RESUMED: all safety checks pass
+- 2026-12-11 08:10:03.894621+00:00 BLOCKED new entries: data: G1 last bar 190 min old; data: last M1 bar 153 min old while the market is open
+- 2026-12-12 20:10:46.594105+00:00 RESUMED: all safety checks pass

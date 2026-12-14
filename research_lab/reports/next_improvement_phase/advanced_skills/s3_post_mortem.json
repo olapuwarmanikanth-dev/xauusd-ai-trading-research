@@ -1,0 +1,85 @@
+{
+ "trades": 3277,
+ "sl": 1956,
+ "sl_share_by_kind": {
+  "SMALL_DIP": 0.398,
+  "WRONG_FROM_START": 0.369,
+  "RIGHT_THEN_WRONG": 0.233
+ },
+ "fast_stop_share_of_sl": 0.051,
+ "mean_R_by_kind_all": {
+  "NOT_SL": 2.154,
+  "RIGHT_THEN_WRONG": -1.007,
+  "SMALL_DIP": -1.01,
+  "WRONG_FROM_START": -1.011
+ },
+ "winners_mfe_median": 2.65,
+ "by_period": {
+  "2022_26": {
+   "WRONG_FROM_START": 0.373,
+   "SMALL_DIP": 0.352,
+   "RIGHT_THEN_WRONG": 0.275
+  },
+  "train": {
+   "SMALL_DIP": 0.423,
+   "WRONG_FROM_START": 0.367,
+   "RIGHT_THEN_WRONG": 0.21
+  }
+ },
+ "predictability": [
+  {
+   "feature": "vol",
+   "kind": "WRONG_FROM_START",
+   "train_high": "mid",
+   "train_low": "high",
+   "train_gap_pts": 2.7,
+   "later_gap_pts": -6.6,
+   "predictable": false
+  },
+  {
+   "feature": "vol",
+   "kind": "RIGHT_THEN_WRONG",
+   "train_high": "mid",
+   "train_low": "low",
+   "train_gap_pts": 6.0,
+   "later_gap_pts": -3.2,
+   "predictable": false
+  },
+  {
+   "feature": "session",
+   "kind": "WRONG_FROM_START",
+   "train_high": "NewYork",
+   "train_low": "London",
+   "train_gap_pts": 5.9,
+   "later_gap_pts": 3.2,
+   "predictable": false
+  },
+  {
+   "feature": "session",
+   "kind": "RIGHT_THEN_WRONG",
+   "train_high": "London",
+   "train_low": "Asia",
+   "train_gap_pts": 0.9,
+   "later_gap_pts": 3.1,
+   "predictable": false
+  },
+  {
+   "feature": "side",
+   "kind": "WRONG_FROM_START",
+   "train_high": "BUY",
+   "train_low": "SELL",
+   "train_gap_pts": 7.8,
+   "later_gap_pts": 11.3,
+   "predictable": false
+  },
+  {
+   "feature": "side",
+   "kind": "RIGHT_THEN_WRONG",
+   "train_high": "SELL",
+   "train_low": "BUY",
+   "train_gap_pts": 8.3,
+   "later_gap_pts": 13.3,
+   "predictable": false
+  }
+ ]
+}

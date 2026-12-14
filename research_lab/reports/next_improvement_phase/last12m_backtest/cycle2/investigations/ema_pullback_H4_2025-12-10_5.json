@@ -1,0 +1,321 @@
+{
+ "id": "ema_pullback H4|2025-12-10|5",
+ "strategy": "ema_pullback H4",
+ "entry_utc": "2025-12-16 06:00:00+00:00",
+ "exit_utc": "2025-12-22 21:05:00+00:00",
+ "actual": {
+  "decision_utc": "2025-12-16 06:00:00+00:00",
+  "market_conditions_at_decision": {
+   "avail": "2025-12-16 06:00:00+00:00",
+   "direction": "weak_up",
+   "vol": "mid",
+   "vol_pct": 0.5551,
+   "vol_change": "steady",
+   "abnormal": 0.0,
+   "atr": 29.1774,
+   "adx": 21.1797,
+   "er": 0.1576,
+   "ext_atr": 4.7097
+  },
+  "price_action_evidence": {
+   "engine_why": "ema_pullback H4 (UNPROVEN) signal, regime weak_up / mid vol / steady, RR 2.89, supports 6 vs 5",
+   "events_next_24h": [],
+   "higher_tf": {
+    "d1_vs_ema50": "up",
+    "h4_regime": "weak_up",
+    "playbook_bias": "BULLISH"
+   },
+   "levels": {
+    "above": [
+     [
+      4296.82,
+      4300.0,
+      2
+     ],
+     [
+      4310.07,
+      4317.86,
+      5
+     ],
+     [
+      4325.41,
+      4329.3,
+      2
+     ]
+    ],
+    "below": [
+     [
+      4271.54,
+      4276.83,
+      2
+     ],
+     [
+      4260.39,
+      4263.91,
+      2
+     ],
+     [
+      4241.31,
+      4250.0,
+      3
+     ]
+    ],
+    "nearest": 4299.49,
+    "touches": 11
+   },
+   "liquidity_h1": {
+    "eq": 4308.67,
+    "range_hi": 4317.86,
+    "range_lo": 4299.49,
+    "zone": "discount"
+   },
+   "matching": {
+    "blocked_max_hold": {},
+    "eligible": [
+     "ema_stack_pullback H4 (UNPROVEN)",
+     "ema_pullback H4 (UNPROVEN)",
+     "atr_breakout H4 (UNPROVEN)"
+    ],
+    "signals_now": [
+     {
+      "calibration": {
+       "exp_r": 0.21,
+       "n": 91,
+       "win_rate": 0.385
+      },
+      "expire": "2025-12-27 02:00:00+00:00",
+      "max_hold": 65,
+      "rr": 2.89,
+      "side": 1,
+      "signal_close": "2025-12-16 06:00:00+00:00",
+      "status": "UNPROVEN",
+      "stop": 4228.97,
+      "strategy": "ema_pullback H4",
+      "target": 4443.12,
+      "tf": "H4"
+     }
+    ]
+   },
+   "regime": "weak_up / mid vol / steady",
+   "supports_buy": [
+    "D1 above EMA50",
+    "H4 weak_up",
+    "price action: rejection_up",
+    "price action: rejection_up",
+    "H1 price in discount",
+    "signal ema_pullback H4"
+   ],
+   "supports_sell": [
+    "price action: momentum_fade_dn",
+    "price action: inducement_dn",
+    "price action: failed_breakout_dn",
+    "price action: mss_dn",
+    "price action: momentum_fade_dn"
+   ]
+  },
+  "strategy": "ema_pullback H4",
+  "engine_decision_at_signal": {
+   "engine": "BUY",
+   "policy": "BUY"
+  },
+  "selection_reason": "ema_pullback H4 (UNPROVEN) signal, regime weak_up / mid vol / steady, RR 2.89, supports 6 vs 5",
+  "side": "BUY",
+  "entry": 4284.36,
+  "stop": 4228.97,
+  "target": 4443.12,
+  "stop_distance_usd": 55.39,
+  "costs_model": {
+   "spread_entry_usd": 0.2,
+   "slippage_entry_usd": 0.05,
+   "slippage_stop_usd": 0.1,
+   "swap_usd_per_0.01lot": -0.76,
+   "fills": "model (no real fills exist)"
+  },
+  "exit": {
+   "utc": "2025-12-22 21:05:00+00:00",
+   "reason": "TP",
+   "r": 2.8662,
+   "r_after_swap": 2.8524
+  },
+  "scenarios": {
+   "A_2500": {
+    "taken": false,
+    "skip_reason": "below_min_lot",
+    "lots": 0.0,
+    "pnl_usd": 0.0,
+    "equity_after": 2500.0
+   },
+   "B_10000": {
+    "taken": true,
+    "skip_reason": null,
+    "lots": 0.01,
+    "pnl_usd": 158.0,
+    "equity_after": 10378.61
+   }
+  }
+ },
+ "diagnosis": {
+  "outcome": "WIN",
+  "decision_quality": "GOOD_DECISION_GOOD_OUTCOME",
+  "factors": [],
+  "not_assessed": [
+   "real fills",
+   "liquidity / order-book depth"
+  ],
+  "rca": {
+   "1_known_before_entry": {
+    "strategy": "ema_pullback H4",
+    "side": 1,
+    "regime_dir": "weak_up",
+    "vol": "mid",
+    "vol_change": "steady",
+    "cost_r": 0.006318581462084734,
+    "data_ok": null,
+    "strategy_health": null,
+    "entry": 4284.36,
+    "stop": 4228.967820267854,
+    "target": 4443.1233669022995
+   },
+   "2_why_chosen": "ema_pullback H4 (UNPROVEN) signal, regime weak_up / mid vol / steady, RR 2.89, supports 6 vs 5",
+   "3_supporting_evidence": {
+    "engine_why": "ema_pullback H4 (UNPROVEN) signal, regime weak_up / mid vol / steady, RR 2.89, supports 6 vs 5",
+    "events_next_24h": [],
+    "higher_tf": {
+     "d1_vs_ema50": "up",
+     "h4_regime": "weak_up",
+     "playbook_bias": "BULLISH"
+    },
+    "levels": {
+     "above": [
+      [
+       4296.82,
+       4300.0,
+       2
+      ],
+      [
+       4310.07,
+       4317.86,
+       5
+      ],
+      [
+       4325.41,
+       4329.3,
+       2
+      ]
+     ],
+     "below": [
+      [
+       4271.54,
+       4276.83,
+       2
+      ],
+      [
+       4260.39,
+       4263.91,
+       2
+      ],
+      [
+       4241.31,
+       4250.0,
+       3
+      ]
+     ],
+     "nearest": 4299.49,
+     "touches": 11
+    },
+    "liquidity_h1": {
+     "eq": 4308.67,
+     "range_hi": 4317.86,
+     "range_lo": 4299.49,
+     "zone": "discount"
+    },
+    "matching": {
+     "blocked_max_hold": {},
+     "eligible": [
+      "ema_stack_pullback H4 (UNPROVEN)",
+      "ema_pullback H4 (UNPROVEN)",
+      "atr_breakout H4 (UNPROVEN)"
+     ],
+     "signals_now": [
+      {
+       "calibration": {
+        "exp_r": 0.21,
+        "n": 91,
+        "win_rate": 0.385
+       },
+       "expire": "2025-12-27 02:00:00+00:00",
+       "max_hold": 65,
+       "rr": 2.89,
+       "side": 1,
+       "signal_close": "2025-12-16 06:00:00+00:00",
+       "status": "UNPROVEN",
+       "stop": 4228.97,
+       "strategy": "ema_pullback H4",
+       "target": 4443.12,
+       "tf": "H4"
+      }
+     ]
+    },
+    "regime": "weak_up / mid vol / steady",
+    "supports_buy": [
+     "D1 above EMA50",
+     "H4 weak_up",
+     "price action: rejection_up",
+     "price action: rejection_up",
+     "H1 price in discount",
+     "signal ema_pullback H4"
+    ],
+    "supports_sell": [
+     "price action: momentum_fade_dn",
+     "price action: inducement_dn",
+     "price action: failed_breakout_dn",
+     "price action: mss_dn",
+     "price action: momentum_fade_dn"
+    ]
+   },
+   "4_assumptions_invalidated": [],
+   "5_contributing_causes": [
+    {
+     "code": "UNKNOWN"
+    }
+   ],
+   "6_normal_variance": false,
+   "7_avoidable_with_entry_information": false,
+   "8_decision_correct_despite_loss": false,
+   "9_decision_incorrect_despite_profit": false
+  }
+ },
+ "preventability": null,
+ "counterfactual": {
+  "label": "diagnostic replay on the same M1 path; not knowable at the decision time",
+  "alternatives": {
+   "WAIT": {
+    "r": 0.0,
+    "delta_r": -2.8662
+   },
+   "DELAY_1BAR": {
+    "r": 3.1381,
+    "delta_r": 0.2719
+   },
+   "BE_1R": {
+    "r": 2.8662,
+    "delta_r": 0.0
+   },
+   "WIDE_1_5": {
+    "r": 1.9108,
+    "delta_r": -0.9554
+   },
+   "INVALIDATION_diag": {
+    "r": 2.8662,
+    "delta_r": 0.0
+   },
+   "HALF_SIZE": {
+    "r": 1.4331,
+    "delta_r": -1.4331
+   }
+  }
+ },
+ "verdict": "NOT_A_LOSS",
+ "cause": null,
+ "investigated_at": "2026-12-10 05:13:34.432133+00:00"
+}

@@ -1,0 +1,6 @@
+component,usd
+"spread (one per round trip, 0.01 lot)",136.73
+slippage (entry fixed 0.05; SL 0.10; EXPIRE 0.05),60.2
+"swap (broker rates, per rollover)",224.04
+commission (MetaQuotes-Demo: none),0.0
+TOTAL,420.97

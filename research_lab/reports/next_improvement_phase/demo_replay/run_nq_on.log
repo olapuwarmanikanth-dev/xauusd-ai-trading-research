@@ -1,0 +1,2 @@
+<HOME>/XAUUSD_AI_RESEARCH\data\historical\M1\year=2026\part.parquet unreadable (FileNotFoundError: <HOME>/XAUUSD_AI_RESEARCH/data/historical/M1/year=2026/part.parquet) - using the previous copy part.parquet.prev
+done gate=True cycles=2058 balance=10270.31 2924s

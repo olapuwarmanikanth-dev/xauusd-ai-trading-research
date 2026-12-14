@@ -1,0 +1,30 @@
+{
+ "manifest_files": 453,
+ "identical": 450,
+ "changed_unexpected": [],
+ "missing": [],
+ "changed_by_running_production (expected)": [
+  "data/historical/M1/year=2026/part.parquet",
+  "data/historical/M15/year=2026/part.parquet",
+  "docs/TRADING_SKILLS.md"
+ ],
+ "research_db_counts": {
+  "backtest_runs": 9126,
+  "trades": 426886,
+  "validations": 3003,
+  "edge_proofs": 20,
+  "walkforward_runs": 35,
+  "orders": 1
+ },
+ "xr_paper_7": [
+  "xr-paper-7",
+  -1,
+  0.01,
+  3750.81,
+  3858.37,
+  3327.44,
+  "open"
+ ],
+ "LIVE_TRADING_false": true,
+ "demo_orders_enabled_false": true
+}

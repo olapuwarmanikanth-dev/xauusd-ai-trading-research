@@ -1,0 +1,19 @@
+{
+ "engine_trades": 238,
+ "matched": 205,
+ "by_kept": [
+  {
+   "kept": false,
+   "size": 93,
+   "mean": 0.682,
+   "sum": 63.383
+  },
+  {
+   "kept": true,
+   "size": 112,
+   "mean": 0.35,
+   "sum": 39.232
+  }
+ ],
+ "useful": false
+}

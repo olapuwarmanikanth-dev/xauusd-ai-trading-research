@@ -1,0 +1,53 @@
+{
+ "final": true,
+ "tfs_done": [
+  "D1",
+  "H4",
+  "H1",
+  "M30",
+  "M15",
+  "M5",
+  "M1"
+ ],
+ "n_screened": 616,
+ "errors": 0,
+ "stage_A": 2,
+ "stage_B": 0,
+ "stage_C": 0,
+ "expected_lucky_A": 30.8,
+ "survivors": [],
+ "account": {},
+ "candidates": [],
+ "combos": {
+  "ESP_alone": {
+   "D": {
+    "net": 52.69,
+    "taken": 191,
+    "win_pct": 38.2,
+    "max_dd_pct": 13.41,
+    "dd_latch_utc": null
+   },
+   "V": {
+    "net": 35.42,
+    "taken": 88,
+    "win_pct": 37.5,
+    "max_dd_pct": 10.4,
+    "dd_latch_utc": null
+   },
+   "O": {
+    "net": 527.28,
+    "taken": 106,
+    "win_pct": 35.8,
+    "max_dd_pct": 9.03,
+    "dd_latch_utc": null
+   },
+   "FULL": {
+    "net": -459.98,
+    "taken": 285,
+    "win_pct": 37.2,
+    "max_dd_pct": 15.25,
+    "dd_latch_utc": "2020-04-17 05:57:00+00:00"
+   }
+  }
+ }
+}

@@ -1,0 +1,5 @@
+strategy,trades,wins,losses,win_rate,net_usd,gross_profit,gross_loss,profit_factor,avg_win,avg_loss,exp_usd,exp_r,max_dd_usd_closed
+awesome_macd H4,1,0,1,0.0,-21.54,0.0,-21.54,0.0,,-21.54,-21.54,-1.005,21.54
+simple_momentum H4,1,0,1,0.0,-17.7,0.0,-17.7,0.0,,-17.7,-17.7,-1.006,17.7
+dual_thrust H1,1,0,1,0.0,-7.05,0.0,-7.05,0.0,,-7.05,-7.05,-1.014,7.05
+macd_cross H4,2,1,1,0.5,9.55,26.56,-17.01,1.561,26.56,-17.01,4.775,0.026,17.01

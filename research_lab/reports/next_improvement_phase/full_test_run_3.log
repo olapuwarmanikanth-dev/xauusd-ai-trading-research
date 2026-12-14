@@ -1,0 +1,20 @@
+........................................................................ [ 32%]
+....................F................................................... [ 65%]
+........................................................................ [ 98%]
+....                                                                     [100%]
+================================== FAILURES ===================================
+__________________________ test_local_ai_is_optional __________________________
+
+    def test_local_ai_is_optional():
+>       assert local_ai.ask("hi") is None or isinstance(local_ai.ask("hi"), str)
+E       AssertionError: assert ('Hello! How can I help you today?' is None or False)
+E        +  where 'Hello! How can I help you today?' = <function ask at 0x000001B330BA4930>('hi')
+E        +    where <function ask at 0x000001B330BA4930> = local_ai.ask
+E        +  and   False = isinstance(None, str)
+E        +    where None = <function ask at 0x000001B330BA4930>('hi')
+E        +      where <function ask at 0x000001B330BA4930> = local_ai.ask
+
+tests\test_phase2_8.py:160: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_phase2_8.py::test_local_ai_is_optional - AssertionError: as...
+1 failed, 219 passed in 86.54s (0:01:26)

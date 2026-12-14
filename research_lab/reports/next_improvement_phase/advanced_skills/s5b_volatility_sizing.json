@@ -1,0 +1,148 @@
+{
+ "vol_counts": {
+  "low": 2114,
+  "mid": 1619,
+  "high": 1605
+ },
+ "BASE": {
+  "2004_13": {
+   "trades": 434,
+   "net": 511.89,
+   "final": 3011.89,
+   "max_dd%": 14.6,
+   "pf": 1.09
+  },
+  "train": {
+   "trades": 370,
+   "net": 476.7,
+   "final": 2976.7,
+   "max_dd%": 20.8,
+   "pf": 1.09
+  },
+  "validation": {
+   "trades": 89,
+   "net": 640.61,
+   "final": 3140.61,
+   "max_dd%": 9.9,
+   "pf": 1.65
+  },
+  "oos": {
+   "trades": 43,
+   "net": 598.51,
+   "final": 3098.51,
+   "max_dd%": 4.2,
+   "pf": 2.063
+  },
+  "forward": {
+   "trades": 1,
+   "net": -21.74,
+   "final": 2478.26,
+   "max_dd%": 0.9,
+   "pf": 0.0
+  },
+  "WHOLE_2004_26": {
+   "trades": 972,
+   "net": 2987.5,
+   "final": 5487.5,
+   "max_dd%": 18.8,
+   "pf": 1.202,
+   "mc_P(dd>30%)": 0.148
+  }
+ },
+ "SKIP_HIGH": {
+  "2004_13": {
+   "trades": 336,
+   "net": 1019.52,
+   "final": 3519.52,
+   "max_dd%": 9.1,
+   "pf": 1.204
+  },
+  "train": {
+   "trades": 292,
+   "net": 677.19,
+   "final": 3177.19,
+   "max_dd%": 18.9,
+   "pf": 1.149
+  },
+  "validation": {
+   "trades": 68,
+   "net": 65.57,
+   "final": 2565.57,
+   "max_dd%": 8.9,
+   "pf": 1.083
+  },
+  "oos": {
+   "trades": 36,
+   "net": 282.15,
+   "final": 2782.15,
+   "max_dd%": 4.1,
+   "pf": 1.591
+  },
+  "forward": {
+   "trades": 1,
+   "net": -21.74,
+   "final": 2478.26,
+   "max_dd%": 0.9,
+   "pf": 0.0
+  },
+  "WHOLE_2004_26": {
+   "trades": 757,
+   "net": 3632.64,
+   "final": 6132.64,
+   "max_dd%": 17.7,
+   "pf": 1.247,
+   "mc_P(dd>30%)": 0.064
+  },
+  "periods_net_ge_base": "2/4",
+  "opportunity_cost_base_high_vol_pnl": 1180.52,
+  "ACTIVATE": false
+ },
+ "HALF_HIGH": {
+  "2004_13": {
+   "trades": 378,
+   "net": 898.94,
+   "final": 3398.94,
+   "max_dd%": 10.7,
+   "pf": 1.185
+  },
+  "train": {
+   "trades": 324,
+   "net": 670.99,
+   "final": 3170.99,
+   "max_dd%": 11.9,
+   "pf": 1.156
+  },
+  "validation": {
+   "trades": 68,
+   "net": 65.57,
+   "final": 2565.57,
+   "max_dd%": 8.9,
+   "pf": 1.083
+  },
+  "oos": {
+   "trades": 36,
+   "net": 282.15,
+   "final": 2782.15,
+   "max_dd%": 4.1,
+   "pf": 1.591
+  },
+  "forward": {
+   "trades": 1,
+   "net": -21.74,
+   "final": 2478.26,
+   "max_dd%": 0.9,
+   "pf": 0.0
+  },
+  "WHOLE_2004_26": {
+   "trades": 847,
+   "net": 2628.65,
+   "final": 5128.65,
+   "max_dd%": 14.0,
+   "pf": 1.207,
+   "mc_P(dd>30%)": 0.088
+  },
+  "periods_net_ge_base": "2/4",
+  "opportunity_cost_base_high_vol_pnl": 1180.52,
+  "ACTIVATE": false
+ }
+}

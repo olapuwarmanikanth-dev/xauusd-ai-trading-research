@@ -1,0 +1,12 @@
+{
+ "blocked": false,
+ "windows": [],
+ "latches": {},
+ "last": {
+  "ts": "2026-12-10 05:13:34.432133+00:00",
+  "ok": true,
+  "reasons": [],
+  "latches": {},
+  "execution": "NO_EVIDENCE (no fills)"
+ }
+}

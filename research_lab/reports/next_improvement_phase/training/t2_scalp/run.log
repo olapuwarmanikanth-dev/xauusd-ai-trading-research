@@ -1,0 +1,195 @@
+{
+ "setups": 844,
+ "variants": {
+  "SL5_K1.5": {
+   "n": 258,
+   "net": -96.77,
+   "win%": 36.0,
+   "pf": 0.742,
+   "exp_r": -0.124,
+   "max_dd%": 22.7,
+   "min_equity": 393.89,
+   "sl%": 59.3,
+   "by_split": {
+    "oos": -23.11,
+    "train": -42.79,
+    "validation": -30.87
+   },
+   "trades_by_split": {
+    "oos": 33,
+    "train": 176,
+    "validation": 49
+   }
+  },
+  "SL5_K2.0": {
+   "n": 298,
+   "net": -107.92,
+   "win%": 31.2,
+   "pf": 0.764,
+   "exp_r": -0.132,
+   "max_dd%": 26.5,
+   "min_equity": 368.75,
+   "sl%": 65.1,
+   "by_split": {
+    "forward": 3.92,
+    "oos": -16.14,
+    "train": -56.82,
+    "validation": -38.88
+   },
+   "trades_by_split": {
+    "forward": 2,
+    "oos": 38,
+    "train": 198,
+    "validation": 60
+   }
+  },
+  "SL5_K3.0": {
+   "n": 330,
+   "net": -140.73,
+   "win%": 25.8,
+   "pf": 0.737,
+   "exp_r": -0.184,
+   "max_dd%": 34.2,
+   "min_equity": 329.23,
+   "sl%": 70.9,
+   "by_split": {
+    "forward": -1.53,
+    "oos": -23.51,
+    "train": -101.16,
+    "validation": -14.53
+   },
+   "trades_by_split": {
+    "forward": 4,
+    "oos": 45,
+    "train": 214,
+    "validation": 67
+   }
+  },
+  "SL8_K1.5": {
+   "n": 297,
+   "net": -65.56,
+   "win%": 37.0,
+   "pf": 0.868,
+   "exp_r": -0.092,
+   "max_dd%": 18.6,
+   "min_equity": 415.2,
+   "sl%": 57.6,
+   "by_split": {
+    "forward": 1.77,
+    "oos": -41.22,
+    "train": -33.94,
+    "validation": 7.83
+   },
+   "trades_by_split": {
+    "forward": 10,
+    "oos": 47,
+    "train": 185,
+    "validation": 55
+   }
+  },
+  "SL8_K2.0": {
+   "n": 340,
+   "net": -84.72,
+   "win%": 32.1,
+   "pf": 0.863,
+   "exp_r": -0.103,
+   "max_dd%": 23.5,
+   "min_equity": 383.67,
+   "sl%": 63.8,
+   "by_split": {
+    "forward": 10.34,
+    "oos": -45.86,
+    "train": -62.2,
+    "validation": 13.0
+   },
+   "trades_by_split": {
+    "forward": 13,
+    "oos": 55,
+    "train": 206,
+    "validation": 66
+   }
+  },
+  "SL8_K3.0": {
+   "n": 373,
+   "net": -160.44,
+   "win%": 26.3,
+   "pf": 0.778,
+   "exp_r": -0.164,
+   "max_dd%": 32.1,
+   "min_equity": 339.56,
+   "sl%": 70.0,
+   "by_split": {
+    "forward": -51.58,
+    "oos": -52.25,
+    "train": -111.2,
+    "validation": 54.59
+   },
+   "trades_by_split": {
+    "forward": 14,
+    "oos": 64,
+    "train": 222,
+    "validation": 73
+   }
+  }
+ },
+ "primary": "SL5_K2.0",
+ "train_selected": "SL8_K1.5",
+ "SL5_K2.0_cost_stress": {
+  "n": 287,
+  "net": -174.95,
+  "win%": 27.9,
+  "pf": 0.635,
+  "exp_r": -0.265,
+  "max_dd%": 40.9,
+  "min_equity": 295.32,
+  "sl%": 69.3,
+  "by_split": {
+   "forward": 3.82,
+   "oos": -11.81,
+   "train": -128.72,
+   "validation": -38.24
+  },
+  "trades_by_split": {
+   "forward": 2,
+   "oos": 39,
+   "train": 187,
+   "validation": 59
+  }
+ },
+ "SL5_K2.0_random_direction": {
+  "runs": 200,
+  "agent_net": -107.92,
+  "random_mean": -665.82,
+  "random_p95": -589.7,
+  "p_random_ge_agent": 0.0
+ },
+ "SL8_K1.5_cost_stress": {
+  "n": 283,
+  "net": -131.74,
+  "win%": 33.6,
+  "pf": 0.745,
+  "exp_r": -0.203,
+  "max_dd%": 29.5,
+  "min_equity": 360.93,
+  "sl%": 62.2,
+  "by_split": {
+   "forward": -10.54,
+   "oos": -36.05,
+   "train": -80.22,
+   "validation": -4.93
+  },
+  "trades_by_split": {
+   "forward": 9,
+   "oos": 46,
+   "train": 175,
+   "validation": 53
+  }
+ },
+ "SL8_K1.5_random_direction": {
+  "runs": 200,
+  "agent_net": -65.56,
+  "random_mean": -871.78,
+  "random_p95": -760.57,
+  "p_random_ge_agent": 0.0
+ }
+}

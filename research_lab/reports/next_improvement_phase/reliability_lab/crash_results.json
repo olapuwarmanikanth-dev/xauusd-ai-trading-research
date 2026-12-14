@@ -1,0 +1,101 @@
+{
+ "C1_interrupted_write_before_renames": {
+  "PASS": true,
+  "read_during": "old data intact",
+  "doctor": "1 parquet files (full read), 0 damaged, 0 damaged .prev, 1 leftover .tmp, M1 3-day gaps 0",
+  "next_write_ok": "True"
+ },
+ "C1_interrupted_write_between_renames": {
+  "PASS": true,
+  "read_during": "old data intact",
+  "doctor": "0 parquet files (full read), 0 damaged, 0 damaged .prev, 1 leftover .tmp, M1 3-day gaps 0",
+  "next_write_ok": "True"
+ },
+ "C2_truncated_detect_report_only": {
+  "PASS": true,
+  "store_read": "fell back to .prev (older copy)",
+  "doctor_detected": true,
+  "file_untouched": true
+ },
+ "C3_truncated_auto_repair_from_prev": {
+  "PASS": true,
+  "repaired_to_prev": "True",
+  "broken_copy_kept": true,
+  "note": "1 parquet files (full read), 1 damaged, 0 damaged .prev, 0 leftover .tmp, M1 3-day gaps 0, 1 AUTO-REPAIRED"
+ },
+ "C2_zero_filled_detect_report_only": {
+  "PASS": true,
+  "store_read": "fell back to .prev (older copy)",
+  "doctor_detected": true,
+  "file_untouched": true
+ },
+ "C3_zero_filled_auto_repair_from_prev": {
+  "PASS": true,
+  "repaired_to_prev": "True",
+  "broken_copy_kept": true,
+  "note": "1 parquet files (full read), 1 damaged, 0 damaged .prev, 0 leftover .tmp, M1 3-day gaps 0, 1 AUTO-REPAIRED"
+ },
+ "C2_flipped_bytes_in_data_detect_report_only": {
+  "PASS": true,
+  "store_read": "fell back to .prev (older copy)",
+  "doctor_detected": true,
+  "file_untouched": true
+ },
+ "C3_flipped_bytes_in_data_auto_repair_from_prev": {
+  "PASS": true,
+  "repaired_to_prev": "True",
+  "broken_copy_kept": true,
+  "note": "1 parquet files (full read), 1 damaged, 0 damaged .prev, 0 leftover .tmp, M1 3-day gaps 0, 1 AUTO-REPAIRED"
+ },
+ "C3_no_prev_uses_newest_VALID_backup": {
+  "PASS": true,
+  "note": "1 parquet files (full read), 1 damaged, 0 damaged .prev, 0 leftover .tmp, M1 3-day gaps 0, 1 AUTO-REPAIRED"
+ },
+ "C3_no_valid_copy_reported_not_touched": {
+  "PASS": true,
+  "bugs": [
+   "ArrowInvalid; NO valid .prev - restore from backup"
+  ]
+ },
+ "C4_power_cut_with_open_trade_repair_restart_same_outcome": {
+  "PASS": true,
+  "read_error_before_repair": true,
+  "doctor": "2 parquet files (full read), 1 damaged, 0 damaged .prev, 0 leftover .tmp, M1 3-day gaps 0, 1 AUTO-REPAIRED",
+  "restored": true,
+  "orders": [
+   {
+    "client_id": "xr-paper-1",
+    "status": "closed"
+   }
+  ],
+  "exit": [
+   "SL",
+   "2026-07-30 14:01:00+00:00",
+   4117.03
+  ],
+  "reference": [
+   "SL",
+   "2026-07-30 14:01:00+00:00",
+   4117.03
+  ]
+ },
+ "C5_feed_outage_over_stop_hit_exit_at_true_bar": {
+  "PASS": true,
+  "exit": [
+   "SL",
+   "2026-07-30 14:01:00+00:00",
+   4117.03
+  ],
+  "reference": [
+   "SL",
+   "2026-07-30 14:01:00+00:00",
+   4117.03
+  ],
+  "orders": [
+   {
+    "client_id": "xr-paper-1",
+    "status": "closed"
+   }
+  ]
+ }
+}

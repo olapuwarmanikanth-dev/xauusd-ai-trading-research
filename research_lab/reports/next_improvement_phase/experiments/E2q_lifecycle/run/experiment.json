@@ -1,0 +1,26 @@
+{
+ "execution_fix": "symmetric exec_ref (code in research copy)",
+ "lifecycle": true,
+ "stable": {
+  "dual_thrust M15": true,
+  "ema_stack_pullback H4": true,
+  "triangle_breakout H1": true,
+  "rsi_reversion H4": true,
+  "bos_choch H4": true,
+  "ichimoku H4": true,
+  "adx_momentum H4": true,
+  "force_index H4": true,
+  "dual_thrust H1": true,
+  "ema_pullback H4": true,
+  "macd_cross H4": true,
+  "atr_breakout H4": true,
+  "asian_range_breakout H4": true,
+  "adx_smas H4": true,
+  "awesome_macd H4": true,
+  "simple_momentum H4": true,
+  "trend_rider H4": true,
+  "power_tower H4": true,
+  "obv_trend H4": true,
+  "trendline_break H4": true
+ }
+}

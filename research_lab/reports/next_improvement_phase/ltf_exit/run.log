@@ -1,0 +1,165 @@
+2004
+2005
+2006
+2007
+2008
+2009
+2010
+2011
+2012
+2013
+2014
+2015
+2016
+2017
+2018
+2019
+2020
+2021
+2022
+2023
+2024
+2025
+2026
+{
+ "prereg_sha256": "4e0133316e1301089e6bf99b33c3fa03ab5be62defcbbb8a7d6a0018516a5481",
+ "trades": 5340,
+ "X_M1": {
+  "exited": 5095,
+  "exited_pct": 95.4,
+  "exited_that_were_winners_pct": 33.8,
+  "exited_that_hit_sl_pct": 64.0,
+  "r_saved_on_losers": 2913.2,
+  "r_lost_on_winners": -4076.2,
+  "mean_delta_r_all": -0.2178,
+  "p_bootstrap": 1.0,
+  "periods": {
+   "2004_2013": {
+    "n": 2063,
+    "mean_delta_r": -0.1174,
+    "total_r_lab": 238.7,
+    "total_r_variant": -3.4
+   },
+   "train": {
+    "n": 2088,
+    "mean_delta_r": -0.2405,
+    "total_r_lab": 458.6,
+    "total_r_variant": -43.6
+   },
+   "validation": {
+    "n": 476,
+    "mean_delta_r": -0.2877,
+    "total_r_lab": 127.9,
+    "total_r_variant": -9.0
+   },
+   "oos": {
+    "n": 507,
+    "mean_delta_r": -0.4872,
+    "total_r_lab": 248.1,
+    "total_r_variant": 1.1
+   },
+   "forward": {
+    "n": 206,
+    "mean_delta_r": -0.1687,
+    "total_r_lab": 36.4,
+    "total_r_variant": 1.6
+   }
+  },
+  "total_r_lab_all": 1109.7,
+  "total_r_variant_all": -53.3,
+  "p_holm": 1.0,
+  "PASS": false
+ },
+ "X_M5": {
+  "exited": 4926,
+  "exited_pct": 92.2,
+  "exited_that_were_winners_pct": 32.2,
+  "exited_that_hit_sl_pct": 65.6,
+  "r_saved_on_losers": 2699.5,
+  "r_lost_on_winners": -3781.0,
+  "mean_delta_r_all": -0.2025,
+  "p_bootstrap": 1.0,
+  "periods": {
+   "2004_2013": {
+    "n": 2063,
+    "mean_delta_r": -0.1005,
+    "total_r_lab": 238.7,
+    "total_r_variant": 31.4
+   },
+   "train": {
+    "n": 2088,
+    "mean_delta_r": -0.238,
+    "total_r_lab": 458.6,
+    "total_r_variant": -38.3
+   },
+   "validation": {
+    "n": 476,
+    "mean_delta_r": -0.2165,
+    "total_r_lab": 127.9,
+    "total_r_variant": 24.9
+   },
+   "oos": {
+    "n": 507,
+    "mean_delta_r": -0.4856,
+    "total_r_lab": 248.1,
+    "total_r_variant": 1.9
+   },
+   "forward": {
+    "n": 206,
+    "mean_delta_r": -0.1361,
+    "total_r_lab": 36.4,
+    "total_r_variant": 8.3
+   }
+  },
+  "total_r_lab_all": 1109.7,
+  "total_r_variant_all": 28.2,
+  "p_holm": 1.0,
+  "PASS": false
+ },
+ "X_M15": {
+  "exited": 4651,
+  "exited_pct": 87.1,
+  "exited_that_were_winners_pct": 30.1,
+  "exited_that_hit_sl_pct": 67.6,
+  "r_saved_on_losers": 2407.3,
+  "r_lost_on_winners": -3322.3,
+  "mean_delta_r_all": -0.1714,
+  "p_bootstrap": 1.0,
+  "periods": {
+   "2004_2013": {
+    "n": 2063,
+    "mean_delta_r": -0.0543,
+    "total_r_lab": 238.7,
+    "total_r_variant": 126.8
+   },
+   "train": {
+    "n": 2088,
+    "mean_delta_r": -0.2051,
+    "total_r_lab": 458.6,
+    "total_r_variant": 30.4
+   },
+   "validation": {
+    "n": 476,
+    "mean_delta_r": -0.2618,
+    "total_r_lab": 127.9,
+    "total_r_variant": 3.3
+   },
+   "oos": {
+    "n": 507,
+    "mean_delta_r": -0.4546,
+    "total_r_lab": 248.1,
+    "total_r_variant": 17.6
+   },
+   "forward": {
+    "n": 206,
+    "mean_delta_r": -0.0961,
+    "total_r_lab": 36.4,
+    "total_r_variant": 16.5
+   }
+  },
+  "total_r_lab_all": 1109.7,
+  "total_r_variant_all": 194.7,
+  "p_holm": 1.0,
+  "PASS": false
+ }
+}

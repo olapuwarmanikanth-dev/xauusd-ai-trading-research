@@ -1,0 +1,29 @@
+{
+ "policy": "risk_pct",
+ "risk_pct": 0.5,
+ "trades": 1,
+ "expected_basis": "0.5% of balance",
+ "actual_risk_usd": {
+  "mean": 2.32,
+  "median": 2.32,
+  "p90": 2.32,
+  "max": 2.32,
+  "min": 2.32
+ },
+ "actual_risk_pct_of_balance": {
+  "mean": 0.46,
+  "median": 0.46,
+  "max": 0.46
+ },
+ "stop_distance_price": {
+  "mean": 1.97,
+  "median": 1.97,
+  "max": 1.97
+ },
+ "trades_above_expected": 0,
+ "trades_above_2x_expected": 0,
+ "trades_above_5pct_of_balance": 0,
+ "sl_exits": 1,
+ "avg_sl_loss_usd": -2.07,
+ "largest_single_loss_usd": -2.07
+}

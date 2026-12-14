@@ -1,0 +1,13 @@
+{
+ "period": "2015-2025 (H1/H4, broker days)",
+ "days": 2838,
+ "pdh_taken_pct": 50.4,
+ "pdl_taken_pct": 44.9,
+ "pdh_taken_pct_uptrend": 54.6,
+ "pdl_taken_pct_downtrend": 50.4,
+ "close_beyond_pdh_when_taken_pct": 51.8,
+ "close_beyond_pdl_when_taken_pct": 47.7,
+ "h1_fvg_filled_24h_pct": 76.3,
+ "h4_swing_high_taken_30bars_pct": 74.9,
+ "h4_swing_low_taken_30bars_pct": 69.2
+}

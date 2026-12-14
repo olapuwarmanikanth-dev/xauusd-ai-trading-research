@@ -1,0 +1,27 @@
+{
+ "N": 878,
+ "per_variant": {
+  "ADX_H1": {
+   "A": 1,
+   "B": 0,
+   "C": 0,
+   "D_pf_gt1": 10,
+   "all3_pf_gt1": 3
+  },
+  "ADX_H4": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D_pf_gt1": 4,
+   "all3_pf_gt1": 1
+  }
+ },
+ "main_sweep_same_tfs": {
+  "A": 0,
+  "B": 0,
+  "C": 0,
+  "D_pf_gt1": 19,
+  "all3_pf_gt1": 7
+ },
+ "survivors_C": []
+}
